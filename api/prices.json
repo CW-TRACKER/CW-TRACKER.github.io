@@ -1,0 +1,382 @@
+{
+  "success": true,
+  "updatedAt": "2026-12-18T23:02:11.029Z",
+  "baseSymbol": "COIN",
+  "resourceCount": 53,
+  "batchSize": 30,
+  "totalParts": 2,
+  "graphqlRequests": 110,
+  "resources": {
+    "EARTH": {
+      "symbol": "EARTH",
+      "spot": 0.003766202636339007,
+      "buy": 0.003944344086330118,
+      "sell": 0.003616966856956764,
+      "recommendation": "HOLD"
+    },
+    "WATER": {
+      "symbol": "WATER",
+      "spot": 2.653698422547724,
+      "buy": 2.779020398236106,
+      "sell": 2.5485456953311796,
+      "recommendation": "HOLD"
+    },
+    "FIRE": {
+      "symbol": "FIRE",
+      "spot": 13.627425444575831,
+      "buy": 13.932159697653713,
+      "sell": 13.095703127513309,
+      "recommendation": "HOLD"
+    },
+    "DUST": {
+      "symbol": "DUST",
+      "spot": 5.61565681095605,
+      "buy": 5.964758855313404,
+      "sell": 5.393136609723118,
+      "recommendation": "HOLD"
+    },
+    "LUMBER": {
+      "symbol": "LUMBER",
+      "spot": 0.010240901526819925,
+      "buy": 0.010877504049240478,
+      "sell": 0.009835105811186025,
+      "recommendation": "HOLD"
+    },
+    "MUD": {
+      "symbol": "MUD",
+      "spot": 0.011163629747385008,
+      "buy": 0.011857590981099876,
+      "sell": 0.01072127091986833,
+      "recommendation": "HOLD"
+    },
+    "CLAY": {
+      "symbol": "CLAY",
+      "spot": 0.1105576688094523,
+      "buy": 0.1157879575870331,
+      "sell": 0.10617683159043864,
+      "recommendation": "HOLD"
+    },
+    "SAND": {
+      "symbol": "SAND",
+      "spot": 0.2913205972432925,
+      "buy": 0.3051043635732901,
+      "sell": 0.27977706776399724,
+      "recommendation": "BUY"
+    },
+    "COPPER": {
+      "symbol": "COPPER",
+      "spot": 8.102422970183143,
+      "buy": 8.485744943534376,
+      "sell": 7.78136534403815,
+      "recommendation": "BUY"
+    },
+    "WIRE": {
+      "symbol": "WIRE",
+      "spot": 11.913634173436646,
+      "buy": 12.655277698266765,
+      "sell": 11.441568339675257,
+      "recommendation": "BUY"
+    },
+    "STEEL": {
+      "symbol": "STEEL",
+      "spot": 37.03313802141336,
+      "buy": 38.7892933256497,
+      "sell": 35.56956115718621,
+      "recommendation": "BUY"
+    },
+    "SCREWS": {
+      "symbol": "SCREWS",
+      "spot": 84.68669370140469,
+      "buy": 88.83401122138896,
+      "sell": 81.33260197178014,
+      "recommendation": "BUY"
+    },
+    "BOLTS": {
+      "symbol": "BOLTS",
+      "spot": 106.34371521310072,
+      "buy": 110.66117340671815,
+      "sell": 102.15945674975072,
+      "recommendation": "BUY"
+    },
+    "SEAWATER": {
+      "symbol": "SEAWATER",
+      "spot": 13.98356458097058,
+      "buy": 14.648165219119287,
+      "sell": 13.429529969870366,
+      "recommendation": "BUY"
+    },
+    "HEAT": {
+      "symbol": "HEAT",
+      "spot": 83.68103718120379,
+      "buy": 87.32349321846705,
+      "sell": 80.36574674726678,
+      "recommendation": "BUY"
+    },
+    "SALT": {
+      "symbol": "SALT",
+      "spot": 155.76150673803315,
+      "buy": 165.7096392736532,
+      "sell": 149.59243884048882,
+      "recommendation": "BUY"
+    },
+    "CERAMICS": {
+      "symbol": "CERAMICS",
+      "spot": 67.02572666694968,
+      "buy": 71.20341527191954,
+      "sell": 64.36995806249311,
+      "recommendation": "BUY"
+    },
+    "ALGAE": {
+      "symbol": "ALGAE",
+      "spot": 48.291465607840216,
+      "buy": 51.297559632700214,
+      "sell": 46.377963140683136,
+      "recommendation": "BUY"
+    },
+    "LAVA": {
+      "symbol": "LAVA",
+      "spot": 269.4364293089309,
+      "buy": 286.191208728249,
+      "sell": 258.76007702369697,
+      "recommendation": "BUY"
+    },
+    "OXYGEN": {
+      "symbol": "OXYGEN",
+      "spot": 127.08916682838645,
+      "buy": 135.0039665476815,
+      "sell": 122.05342272015302,
+      "recommendation": "BUY"
+    },
+    "GLASS": {
+      "symbol": "GLASS",
+      "spot": 546.0359459937924,
+      "buy": 575.8824832305373,
+      "sell": 524.4449535421159,
+      "recommendation": "BUY"
+    },
+    "GAS": {
+      "symbol": "GAS",
+      "spot": 219.3855216262486,
+      "buy": 233.09139389686868,
+      "sell": 210.6931379477659,
+      "recommendation": "BUY"
+    },
+    "STONE": {
+      "symbol": "STONE",
+      "spot": 215.7710394917396,
+      "buy": 229.2564780886044,
+      "sell": 207.22192745266378,
+      "recommendation": "HOLD"
+    },
+    "STEAM": {
+      "symbol": "STEAM",
+      "spot": 1094.575947163183,
+      "buy": 1164.3504039009956,
+      "sell": 1051.2228312155876,
+      "recommendation": "BUY"
+    },
+    "FUEL": {
+      "symbol": "FUEL",
+      "spot": 593.6119097864776,
+      "buy": 630.8637867522922,
+      "sell": 570.0939869656057,
+      "recommendation": "BUY"
+    },
+    "CEMENT": {
+      "symbol": "CEMENT",
+      "spot": 1051.0445920595364,
+      "buy": 1118.0508217172628,
+      "sell": 1009.4157074992968,
+      "recommendation": "BUY"
+    },
+    "OIL": {
+      "symbol": "OIL",
+      "spot": 1326.1962184333227,
+      "buy": 1410.2647732277546,
+      "sell": 1273.663987038922,
+      "recommendation": "BUY"
+    },
+    "ACID": {
+      "symbol": "ACID",
+      "spot": 1094.3869161397288,
+      "buy": 1162.6659201333391,
+      "sell": 1051.024633880416,
+      "recommendation": "BUY"
+    },
+    "SULFUR": {
+      "symbol": "SULFUR",
+      "spot": 2615.7052926100846,
+      "buy": 2779.750658049536,
+      "sell": 2512.07422410793,
+      "recommendation": "BUY"
+    },
+    "PLASTICS": {
+      "symbol": "PLASTICS",
+      "spot": 5115.305613729168,
+      "buy": 5473.865911864559,
+      "sell": 4913.064613905665,
+      "recommendation": "HOLD"
+    },
+    "FIBERGLASS": {
+      "symbol": "FIBERGLASS",
+      "spot": 8587.258042440568,
+      "buy": 9224.06988559121,
+      "sell": 8248.13348984465,
+      "recommendation": "BUY"
+    },
+    "ENERGY": {
+      "symbol": "ENERGY",
+      "spot": 7804.543246462429,
+      "buy": 8400.06785190028,
+      "sell": 7496.513295252033,
+      "recommendation": "BUY"
+    },
+    "HYDROGEN": {
+      "symbol": "HYDROGEN",
+      "spot": 17674.132651538494,
+      "buy": 18886.693668180687,
+      "sell": 16975.068243010646,
+      "recommendation": "BUY"
+    },
+    "DYNAMITE": {
+      "symbol": "DYNAMITE",
+      "spot": 30348.28435698931,
+      "buy": 32440.071764421344,
+      "sell": 29148.027344076192,
+      "recommendation": "BUY"
+    },
+    "NEST": {
+      "symbol": "NEST",
+      "spot": 11.278196701278876,
+      "buy": 11.981693296915417,
+      "sell": 10.831325294224868,
+      "recommendation": "BUY"
+    },
+    "WETNEST": {
+      "symbol": "WETNEST",
+      "spot": 227.04486500306618,
+      "buy": 242.19764251611215,
+      "sell": 218.0598472918974,
+      "recommendation": "BUY"
+    },
+    "WARMNEST": {
+      "symbol": "WARMNEST",
+      "spot": 480.9715752756491,
+      "buy": 514.6026828856949,
+      "sell": 461.95475049421964,
+      "recommendation": "BUY"
+    },
+    "DYNONEST": {
+      "symbol": "DYNONEST",
+      "spot": 1097.9096860354384,
+      "buy": 1191.6902218926714,
+      "sell": 1054.6860486713615,
+      "recommendation": "BUY"
+    },
+    "PAPERWRAP": {
+      "symbol": "PAPERWRAP",
+      "spot": 9.680829448480736,
+      "buy": 10.140816790554632,
+      "sell": 9.297250428271772,
+      "recommendation": "BUY"
+    },
+    "SANDWRAP": {
+      "symbol": "SANDWRAP",
+      "spot": 46.71716449024867,
+      "buy": 49.635861863121825,
+      "sell": 44.866161355647996,
+      "recommendation": "BUY"
+    },
+    "STEAMWRAP": {
+      "symbol": "STEAMWRAP",
+      "spot": 3722.4503223153215,
+      "buy": 4124.640273234967,
+      "sell": 3576.790264831415,
+      "recommendation": "BUY"
+    },
+    "BOOK": {
+      "symbol": "BOOK",
+      "spot": 23.984810430908563,
+      "buy": 25.479689404691097,
+      "sell": 23.03445638039217,
+      "recommendation": "BUY"
+    },
+    "ARTICLE": {
+      "symbol": "ARTICLE",
+      "spot": 367.5402655444709,
+      "buy": 390.85441593499945,
+      "sell": 352.98172635547155,
+      "recommendation": "HOLD"
+    },
+    "DIPLOMA": {
+      "symbol": "DIPLOMA",
+      "spot": 480.86793648951397,
+      "buy": 511.92328216044086,
+      "sell": 461.82659690866853,
+      "recommendation": "BUY"
+    },
+    "KEY": {
+      "symbol": "KEY",
+      "spot": 109.07590073905409,
+      "buy": 116.23994193860918,
+      "sell": 104.75806771934852,
+      "recommendation": "BUY"
+    },
+    "CERAMICKEY": {
+      "symbol": "CERAMICKEY",
+      "spot": 291.5067804878869,
+      "buy": 313.1422815406881,
+      "sell": 279.99490963583975,
+      "recommendation": "BUY"
+    },
+    "GLASSKEY": {
+      "symbol": "GLASSKEY",
+      "spot": 1366.3797421124339,
+      "buy": 1492.6086193728831,
+      "sell": 1312.6885863382618,
+      "recommendation": "BUY"
+    },
+    "DYNOKEY": {
+      "symbol": "DYNOKEY",
+      "spot": 3023.9825500393085,
+      "buy": 3444.3208870572976,
+      "sell": 2906.5959707556553,
+      "recommendation": "BUY"
+    },
+    "BEAM": {
+      "symbol": "BEAM",
+      "spot": 0.02029187112199815,
+      "buy": 0.0215532803021264,
+      "sell": 0.019487805865115653,
+      "recommendation": "BUY"
+    },
+    "BRICK": {
+      "symbol": "BRICK",
+      "spot": 0.5423576198669973,
+      "buy": 0.5760836737124011,
+      "sell": 0.5208668302029863,
+      "recommendation": "BUY"
+    },
+    "TILE": {
+      "symbol": "TILE",
+      "spot": 189.5742245366062,
+      "buy": 199.27362770955872,
+      "sell": 182.10478636390442,
+      "recommendation": "BUY"
+    },
+    "NAIL": {
+      "symbol": "NAIL",
+      "spot": 92.27607159193535,
+      "buy": 98.09657980592381,
+      "sell": 88.62058033455276,
+      "recommendation": "HOLD"
+    },
+    "PAINT": {
+      "symbol": "PAINT",
+      "spot": 941.5201868562522,
+      "buy": 1004.7252237783082,
+      "sell": 904.2648089444147,
+      "recommendation": "BUY"
+    }
+  }
+}
