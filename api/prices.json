@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-18T23:11:43.762Z",
+  "updatedAt": "2026-12-18T23:12:46.271Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003761128278885925,
+      "spot": 0.003767053666101361,
       "buy": 0.003945235369815802,
       "sell": 0.003617784164664813,
       "recommendation": "HOLD"
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 5.61565681095605,
+      "spot": 5.619864209205567,
       "buy": 5.96922781668851,
       "sell": 5.397177290041698,
       "recommendation": "HOLD"
@@ -66,13 +66,13 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.087984559957558,
-      "buy": 8.470623389907884,
-      "sell": 7.767499053455764,
+      "buy": 8.405795402053084,
+      "sell": 8.089292381206818,
       "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 11.913634173436646,
+      "spot": 11.860562778818057,
       "buy": 12.598900167651179,
       "sell": 11.390599819505683,
       "recommendation": "BUY"
@@ -164,8 +164,8 @@
     "STONE": {
       "symbol": "STONE",
       "spot": 215.7710394917396,
-      "buy": 229.2564780886044,
-      "sell": 207.22192745266378,
+      "buy": 229.04548128314994,
+      "sell": 207.0312399806651,
       "recommendation": "HOLD"
     },
     "STEAM": {
