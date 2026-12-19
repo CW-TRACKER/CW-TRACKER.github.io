@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T15:13:36.392Z",
+  "updatedAt": "2026-12-19T15:14:35.711Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.653598146421956,
+      "spot": 2.653255371610996,
       "buy": 2.778760748695185,
       "sell": 2.5481202002695946,
       "recommendation": "HOLD"
@@ -345,14 +345,14 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.02683036977337148,
+      "spot": 0.02682563999923519,
       "buy": 0.028493212056204177,
       "sell": 0.02576267422148128,
       "recommendation": "BUY"
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5999952223024566,
+      "spot": 0.5991046977627391,
       "buy": 0.636360177662578,
       "sell": 0.5753653262294458,
       "recommendation": "BUY"
