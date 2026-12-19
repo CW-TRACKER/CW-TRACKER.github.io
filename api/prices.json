@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T15:39:35.434Z",
+  "updatedAt": "2026-12-19T15:42:38.111Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -25,7 +25,7 @@
       "symbol": "FIRE",
       "spot": 13.328568819588332,
       "buy": 13.668004765628332,
-      "sell": 12.808313691060015,
+      "sell": 12.53264923952506,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -345,9 +345,9 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.02682563999923519,
-      "buy": 0.028493212056204177,
-      "sell": 0.02576267422148128,
+      "spot": 0.026825421214331027,
+      "buy": 0.028492979670818964,
+      "sell": 0.02576246410592641,
       "recommendation": "BUY"
     },
     "BRICK": {
