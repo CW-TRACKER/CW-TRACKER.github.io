@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T17:28:36.433Z",
+  "updatedAt": "2026-12-19T17:29:39.297Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.640916682609733,
-      "buy": 2.7658383952209493,
-      "sell": 2.536270431313062,
+      "buy": 2.7623386424729914,
+      "sell": 2.533061165929711,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -52,8 +52,8 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.1121270819113234,
-      "buy": 0.11743162338407807,
-      "sell": 0.10768405692054218,
+      "buy": 0.11743441393551352,
+      "sell": 0.10768661582858961,
       "recommendation": "HOLD"
     },
     "SAND": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.142239916124703,
-      "buy": 8.527445186085828,
-      "sell": 7.819604542975524,
+      "buy": 8.528063722808735,
+      "sell": 7.820171734067612,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 67.59440162416904,
-      "buy": 71.80758330497248,
-      "sell": 64.91610087910308,
+      "buy": 71.46794494677046,
+      "sell": 64.6090819714448,
       "recommendation": "BUY"
     },
     "ALGAE": {
