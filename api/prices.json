@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T11:10:38.106Z",
+  "updatedAt": "2026-12-19T11:11:38.286Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003776543771584188,
+      "spot": 0.003770822423518601,
       "buy": 0.003949182389527832,
       "sell": 0.003621403585069519,
       "recommendation": "HOLD"
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.188431740902661,
+      "spot": 13.237130760081554,
       "buy": 13.863615300037345,
       "sell": 12.712613666052688,
       "recommendation": "HOLD"
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.11070019597352564,
-      "buy": 0.11565820435870763,
+      "buy": 0.11566184116181229,
       "sell": 0.10631370087408322,
       "recommendation": "HOLD"
     },
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.153020926271113,
-      "buy": 8.538736908395402,
-      "sell": 7.829958364410092,
+      "buy": 8.536567040895093,
+      "sell": 7.827968620987686,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.82493198676385,
-      "buy": 10.188695159805214,
+      "buy": 10.194210798742354,
       "sell": 9.435643259056596,
       "recommendation": "BUY"
     },
@@ -352,9 +352,9 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.3069702142055666,
-      "buy": 1.3363150725516555,
-      "sell": 1.2082184517231416,
+      "spot": 1.2580689718452402,
+      "buy": 1.1569827658479022,
+      "sell": 1.0460788109977242,
       "recommendation": "SELL"
     },
     "TILE": {
@@ -366,17 +366,17 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 109.90186771738713,
-      "buy": 105.81808181176082,
-      "sell": 95.59305935481879,
-      "recommendation": "SELL"
+      "spot": 99.53611581130642,
+      "buy": 103.78017454480279,
+      "sell": 93.75287216144507,
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
       "spot": 1025.7320891956738,
       "buy": 1094.814178574011,
       "sell": 985.146991339124,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     }
   }
 }
