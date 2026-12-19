@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T11:12:44.229Z",
+  "updatedAt": "2026-12-19T11:13:35.437Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003770822423518601,
+      "spot": 0.003770827619684927,
       "buy": 0.003949187831472921,
       "sell": 0.003621408575337755,
       "recommendation": "HOLD"
@@ -345,14 +345,14 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.0304060345666006,
+      "spot": 0.030675893280860855,
       "buy": 0.03258281150033795,
       "sell": 0.029460361262999103,
       "recommendation": "BUY"
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.0892395554734846,
+      "spot": 1.0311009320871722,
       "buy": 1.095227470575314,
       "sell": 0.9902439011088386,
       "recommendation": "SELL"
@@ -366,9 +366,9 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 97.62003441154229,
-      "buy": 102.18557480119823,
-      "sell": 92.31296578727775,
+      "spot": 96.1207422586772,
+      "buy": 115.02596469335415,
+      "sell": 103.90729378595024,
       "recommendation": "HOLD"
     },
     "PAINT": {
