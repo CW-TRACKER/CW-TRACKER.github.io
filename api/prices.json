@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T02:29:36.549Z",
+  "updatedAt": "2026-12-19T02:30:40.014Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,30 +16,30 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6406937329464357,
+      "spot": 2.641582330482644,
       "buy": 2.766535530635395,
       "sell": 2.5369097029163274,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.801543953069839,
+      "spot": 13.827378692250923,
       "buy": 13.898303262499246,
-      "sell": 13.263028050299768,
+      "sell": 13.287812942508523,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 5.756709649643197,
+      "spot": 5.756639549406751,
       "buy": 6.114506131992489,
       "sell": 5.52853291473763,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006268398124790401,
-      "buy": 0.006647904715832027,
-      "sell": 0.006010831791802053,
+      "spot": 0.003848860720348079,
+      "buy": 0.004088116378917362,
+      "sell": 0.003696349616190073,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -58,16 +58,16 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2921390468478436,
+      "spot": 0.2919385650744107,
       "buy": 0.3057515749741248,
       "sell": 0.2803705487763964,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.12430864843784,
-      "buy": 8.507548369608989,
-      "sell": 7.80135883443443,
+      "spot": 8.123241386933762,
+      "buy": 8.5000045625771,
+      "sell": 7.79444125037798,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -86,7 +86,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.04718501126898,
+      "spot": 85.69031710688634,
       "buy": 89.65034083512782,
       "sell": 82.29638594601285,
       "recommendation": "BUY"
@@ -108,7 +108,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.7381677800348,
-      "buy": 86.52915200229803,
+      "buy": 86.53634787811028,
       "sell": 79.45988669064387,
       "recommendation": "BUY"
     },
@@ -348,7 +348,7 @@
       "spot": 0.02092623639362683,
       "buy": 0.022227079990978928,
       "sell": 0.020097034419298523,
-      "recommendation": "BUY"
+      "recommendation": "SELL"
     },
     "BRICK": {
       "symbol": "BRICK",
