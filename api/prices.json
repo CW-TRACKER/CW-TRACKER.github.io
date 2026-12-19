@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T10:39:35.605Z",
+  "updatedAt": "2026-12-19T10:40:38.292Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003779820324897958,
+      "spot": 0.00377981122928636,
       "buy": 0.003956356925160242,
-      "sell": 0.003630044944607016,
+      "sell": 0.003630036209409027,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.009521921139916274,
+      "spot": 0.009456575937713504,
       "buy": 0.010044422606440565,
       "sell": 0.009081859122711334,
       "recommendation": "HOLD"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 48.69056870953744,
-      "buy": 51.721523819073056,
-      "sell": 46.76125236404924,
+      "buy": 51.71743100705566,
+      "sell": 46.757552215770886,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.615900803249904,
-      "buy": 22.96295598105784,
-      "sell": 20.759408432809646,
+      "buy": 22.956451372447113,
+      "sell": 20.753528436651507,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.2298000519493522,
+      "spot": 1.12952356823004,
       "buy": 1.199772797341799,
       "sell": 1.0847665906261932,
       "recommendation": "SELL"
