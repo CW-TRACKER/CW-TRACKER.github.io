@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T14:23:34.950Z",
+  "updatedAt": "2026-12-19T14:24:36.426Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.075611069040642,
+      "spot": 13.065168186556702,
       "buy": 13.684171573901875,
       "sell": 12.54747257886351,
       "recommendation": "HOLD"
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.170212079677118,
-      "buy": 8.556740831553084,
-      "sell": 7.846468314104034,
+      "buy": 8.556818543716162,
+      "sell": 7.8465395752660765,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -121,9 +121,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 68.26680579685997,
-      "buy": 72.5219554478867,
-      "sell": 65.56186294242787,
+      "spot": 68.29946387730593,
+      "buy": 72.55665189715675,
+      "sell": 65.59322703924774,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.130165359678166,
+      "spot": 22.16306251328677,
       "buy": 23.5442588427007,
       "sell": 21.284890300493508,
       "recommendation": "BUY"
