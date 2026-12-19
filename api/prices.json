@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T13:30:41.979Z",
+  "updatedAt": "2026-12-19T13:31:38.393Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003774912499439153,
-      "buy": 0.003953463505175937,
-      "sell": 0.003625329371729364,
+      "spot": 0.003774910187839527,
+      "buy": 0.003953430332192496,
+      "sell": 0.003625298952075571,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 5.670893545660514,
+      "spot": 5.668422986825452,
       "buy": 6.020805369135678,
       "sell": 5.443811928697789,
       "recommendation": "HOLD"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.50368997008969,
+      "spot": 37.4973237966576,
       "buy": 39.27123311134992,
       "sell": 36.01149560677321,
       "recommendation": "BUY"
@@ -303,9 +303,9 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 370.1646557307446,
-      "buy": 393.32625968020204,
-      "sell": 355.49858064225714,
+      "spot": 370.88071211790674,
+      "buy": 394.0872669673985,
+      "sell": 356.1862682283443,
       "recommendation": "HOLD"
     },
     "DIPLOMA": {
