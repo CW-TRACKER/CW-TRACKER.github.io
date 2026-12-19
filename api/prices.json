@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T14:37:36.739Z",
+  "updatedAt": "2026-12-19T14:38:39.587Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003792273150469731,
+      "spot": 0.003788814557116327,
       "buy": 0.003967461343975158,
       "sell": 0.00363868278037403,
       "recommendation": "HOLD"
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00985632610690208,
+      "spot": 0.009846852471691465,
       "buy": 0.010458959811372284,
       "sell": 0.009456670949438788,
       "recommendation": "HOLD"
@@ -79,16 +79,16 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.49805543220559,
-      "buy": 39.271999361621305,
-      "sell": 36.012198251358186,
+      "spot": 37.47172065034673,
+      "buy": 39.24441864364773,
+      "sell": 35.9869069817909,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.72583015724287,
       "buy": 88.50419821128432,
-      "sell": 81.36857032156907,
+      "sell": 81.373451322729,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 67.97823495084451,
-      "buy": 72.215373408199,
-      "sell": 65.28472589705622,
+      "buy": 72.22686287911824,
+      "sell": 65.29511188962375,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -352,9 +352,9 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5865012743374758,
-      "buy": 0.6229728670694846,
-      "sell": 0.5632613086826461,
+      "spot": 0.5865136721764793,
+      "buy": 0.6229860360068297,
+      "sell": 0.5632732152619511,
       "recommendation": "BUY"
     },
     "TILE": {
