@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T17:48:34.714Z",
+  "updatedAt": "2026-12-19T17:49:36.892Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -59,8 +59,8 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2922148255306583,
-      "buy": 0.30604090867529216,
-      "sell": 0.28063586248212147,
+      "buy": 0.3087854220124714,
+      "sell": 0.2833951011421768,
       "recommendation": "BUY"
     },
     "COPPER": {
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.15459158462663,
+      "spot": 126.96815207574465,
       "buy": 134.87539851053126,
       "sell": 121.93720283209724,
       "recommendation": "BUY"
