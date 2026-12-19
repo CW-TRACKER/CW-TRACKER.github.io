@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T11:59:39.632Z",
+  "updatedAt": "2026-12-19T12:00:37.671Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,7 +17,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.662340729324441,
-      "buy": 2.7760773795183664,
+      "buy": 2.77611811700949,
       "sell": 2.556845551057678,
       "recommendation": "HOLD"
     },
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.11657060692986813,
-      "buy": 0.12062610713883755,
+      "buy": 0.12009808827745792,
       "sell": 0.1117362414008539,
       "recommendation": "SELL"
     },
@@ -367,8 +367,8 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 96.97884902739,
-      "buy": 103.09822803959328,
-      "sell": 93.13708360182481,
+      "buy": 121.92357172369992,
+      "sell": 110.13516854198352,
       "recommendation": "HOLD"
     },
     "PAINT": {
