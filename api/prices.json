@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T21:24:35.133Z",
+  "updatedAt": "2026-12-19T21:25:37.991Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.649927507638481,
+      "spot": 2.649750569788306,
       "buy": 2.7750901571003403,
       "sell": 2.544754276075011,
       "recommendation": "HOLD"
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 5.675818739643138,
+      "spot": 5.676247603930447,
       "buy": 6.02911642273723,
       "sell": 5.451326495769902,
       "recommendation": "HOLD"
@@ -44,7 +44,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.01121332396941218,
+      "spot": 0.011218201830210581,
       "buy": 0.011915555411488265,
       "sell": 0.010773680583920179,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.169193780374796,
+      "spot": 8.160426864940932,
       "buy": 8.546492636651507,
       "sell": 7.837070836906801,
       "recommendation": "BUY"
@@ -94,8 +94,8 @@
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 104.84665696785162,
-      "buy": 111.35907762727787,
-      "sell": 100.69412533853998,
+      "buy": 110.84912514000918,
+      "sell": 100.06745524985676,
       "recommendation": "BUY"
     },
     "SEAWATER": {
