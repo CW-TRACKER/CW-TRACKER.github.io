@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T15:36:42.494Z",
+  "updatedAt": "2026-12-19T15:37:36.240Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -58,9 +58,9 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2940173618735314,
-      "buy": 0.30792874502460793,
-      "sell": 0.28236697378032155,
+      "spot": 0.29389588595369404,
+      "buy": 0.3078015205917094,
+      "sell": 0.28225031131290396,
       "recommendation": "BUY"
     },
     "COPPER": {
