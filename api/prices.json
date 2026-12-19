@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T00:42:35.193Z",
+  "updatedAt": "2026-12-19T00:43:38.752Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003764577604771314,
+      "spot": 0.003764970750838436,
       "buy": 0.0039430539326228324,
       "sell": 0.003615783784919113,
       "recommendation": "HOLD"
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.789754247999939,
+      "spot": 13.789666490173692,
       "buy": 13.901985000862894,
       "sell": 13.251572328770841,
       "recommendation": "HOLD"
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00598435866680448,
+      "spot": 0.005976915169969397,
       "buy": 0.00634845651682,
       "sell": 0.005740079909640386,
       "recommendation": "HOLD"
@@ -66,7 +66,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.480301170419096,
-      "buy": 8.385203518126625,
+      "buy": 8.37000908478316,
       "sell": 8.153025521990527,
       "recommendation": "HOLD"
     },
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.00341138891755,
+      "spot": 36.99769204123871,
       "buy": 38.74796308260092,
       "sell": 35.531661694613,
       "recommendation": "BUY"
@@ -87,14 +87,14 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.56205537018762,
-      "buy": 89.60480524489219,
+      "buy": 89.61248391919538,
       "sell": 82.17330259046773,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 104.01762400508514,
-      "buy": 108.95016676497399,
+      "buy": 110.66117340671815,
       "sell": 99.89791893254113,
       "recommendation": "BUY"
     },
@@ -212,10 +212,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 5115.305613729168,
+      "spot": 4866.801866549764,
       "buy": 5206.970997153415,
       "sell": 4674.375046823065,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
