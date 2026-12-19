@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T11:28:34.936Z",
+  "updatedAt": "2026-12-19T11:29:35.841Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.676377104987285,
-      "buy": 2.7892062818722096,
-      "sell": 2.5703257359139977,
+      "buy": 2.7739690594540853,
+      "sell": 2.559060278675498,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.169998866080904,
-      "buy": 8.55651814868504,
-      "sell": 7.846263556143706,
+      "buy": 8.518574321152704,
+      "sell": 7.811469504779215,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -121,9 +121,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 67.73062256252184,
-      "buy": 71.95230637778283,
-      "sell": 65.04692444813917,
+      "spot": 67.7202432943709,
+      "buy": 71.94127929366562,
+      "sell": 65.03695642911238,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 48.371513864064056,
-      "buy": 51.39383421854192,
-      "sell": 46.4549659505834,
+      "buy": 51.1701686754337,
+      "sell": 46.252824173356096,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 1.0095744146963967,
-      "buy": 1.0723618557347325,
-      "sell": 0.9695703612704333,
+      "buy": 1.067897508245001,
+      "sell": 0.9655339996727006,
       "recommendation": "SELL"
     },
     "TILE": {
