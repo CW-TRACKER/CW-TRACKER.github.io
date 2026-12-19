@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T02:07:39.214Z",
+  "updatedAt": "2026-12-19T02:08:35.890Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003758344870847915,
-      "buy": 0.0039414382732318376,
-      "sell": 0.003614302223894979,
+      "spot": 0.003763428060718344,
+      "buy": 0.003935957169706045,
+      "sell": 0.003609276031564959,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006297517124319589,
+      "spot": 0.006291728191053806,
       "buy": 0.006682839181819105,
       "sell": 0.006042418465026935,
       "recommendation": "HOLD"
@@ -86,7 +86,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.29981993080946,
+      "spot": 84.43230404282531,
       "buy": 88.55840442842472,
       "sell": 81.08818769749878,
       "recommendation": "BUY"
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 128.24536040908407,
+      "spot": 128.27334464785696,
       "buy": 136.261950532477,
       "sell": 123.1906796804434,
       "recommendation": "BUY"
@@ -282,9 +282,9 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 46.73689951924045,
-      "buy": 49.656832948496664,
-      "sell": 44.885114488366014,
+      "spot": 46.76461550465983,
+      "buy": 49.686284861741186,
+      "sell": 44.91173237430964,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
