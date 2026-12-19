@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T13:53:36.320Z",
+  "updatedAt": "2026-12-19T13:54:38.026Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -87,7 +87,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.96801841644638,
-      "buy": 89.95892654942146,
+      "buy": 89.96696677387068,
       "sell": 82.56309086972671,
       "recommendation": "BUY"
     },
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 21.49199862988383,
+      "spot": 22.13506752525825,
       "buy": 23.514517017598244,
       "sell": 21.258004539732458,
       "recommendation": "BUY"
