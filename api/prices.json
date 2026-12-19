@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T02:13:37.619Z",
+  "updatedAt": "2026-12-19T02:14:35.384Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00377172733800442,
-      "buy": 0.003943251040843383,
-      "sell": 0.003615964533323593,
+      "spot": 0.003764694778044634,
+      "buy": 0.003942764906310834,
+      "sell": 0.003615518747547256,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006291728191053806,
+      "spot": 0.006281790044911928,
       "buy": 0.006672283253149137,
       "sell": 0.006032874117917535,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.134110796268915,
+      "spot": 8.1329553566295,
       "buy": 8.500966381041833,
       "sell": 7.810687889673314,
       "recommendation": "BUY"
@@ -79,15 +79,15 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.02727434018941,
+      "spot": 37.03396845645881,
       "buy": 38.78595578420048,
       "sell": 35.566500661588336,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.94065577399903,
-      "buy": 89.62751483566502,
+      "spot": 85.5466939335514,
+      "buy": 89.62781732970862,
       "sell": 82.1584499520434,
       "recommendation": "BUY"
     },
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.693301528407192,
-      "buy": 10.133800036254454,
+      "buy": 10.135987951502624,
       "sell": 9.309228172874542,
       "recommendation": "BUY"
     },
@@ -353,15 +353,15 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.5489939077344023,
-      "buy": 0.5831327055149136,
-      "sell": 0.527240157575783,
+      "buy": 0.6476683604939819,
+      "sell": 0.5855895158171953,
       "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
       "spot": 185.85909419412064,
       "buy": 194.76840839823424,
-      "sell": 178.4958603964775,
+      "sell": 178.1609996047659,
       "recommendation": "BUY"
     },
     "NAIL": {
