@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T08:49:37.308Z",
+  "updatedAt": "2026-12-19T08:50:34.846Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.009026839470401865,
+      "spot": 0.009046938261369528,
       "buy": 0.009609320717674648,
       "sell": 0.008688453338872837,
       "recommendation": "HOLD"
@@ -142,9 +142,9 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 128.0761426905026,
-      "buy": 136.05245587637737,
-      "sell": 123.00129146727326,
+      "spot": 127.94147932279672,
+      "buy": 135.90939820437498,
+      "sell": 122.8719638738862,
       "recommendation": "BUY"
     },
     "GLASS": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.767453047383569,
-      "buy": 10.12126956813222,
+      "buy": 10.12236140891024,
       "sell": 9.380441710577307,
       "recommendation": "BUY"
     },
