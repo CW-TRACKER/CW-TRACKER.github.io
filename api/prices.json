@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T19:40:35.330Z",
+  "updatedAt": "2026-12-19T19:41:35.592Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003728127694105107,
+      "spot": 0.003718240324086889,
       "buy": 0.0038941131799812676,
       "sell": 0.003570905051602464,
       "recommendation": "HOLD"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.3594907136489,
+      "spot": 37.356325765559916,
       "buy": 39.123564263415595,
       "sell": 35.8760846042563,
       "recommendation": "BUY"
