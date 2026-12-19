@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T01:28:36.101Z",
+  "updatedAt": "2026-12-19T01:29:37.866Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,8 +65,8 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.495900754998155,
-      "buy": 8.391904357949148,
+      "spot": 8.53152893421434,
+      "buy": 8.376643570817237,
       "sell": 8.202276291101088,
       "recommendation": "HOLD"
     },
@@ -233,7 +233,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17674.132651538494,
+      "spot": 17675.435366715414,
       "buy": 18888.089974742717,
       "sell": 16976.31947878948,
       "recommendation": "BUY"
