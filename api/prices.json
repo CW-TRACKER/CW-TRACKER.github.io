@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T07:52:36.099Z",
+  "updatedAt": "2026-12-19T07:54:34.629Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -135,9 +135,9 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 270.3790679607085,
-      "buy": 287.19247525675047,
-      "sell": 259.66536396674496,
+      "spot": 270.39027172781226,
+      "buy": 287.20437584801005,
+      "sell": 259.6761237887153,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.767453047383569,
-      "buy": 10.197099638287632,
+      "buy": 10.208149057527171,
       "sell": 9.380441710577307,
       "recommendation": "BUY"
     },
