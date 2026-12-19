@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T09:51:34.634Z",
+  "updatedAt": "2026-12-19T09:52:37.884Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.672035203120977,
-      "buy": 2.7984289341381094,
-      "sell": 2.5661558817298404,
+      "buy": 2.798191270876763,
+      "sell": 2.5659379450592943,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.71029553583274,
-      "buy": 89.74446812219303,
-      "sell": 82.31557327092548,
+      "spot": 85.33417644857931,
+      "buy": 89.50506406080335,
+      "sell": 81.95434772407182,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -226,9 +226,9 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 6954.300005082986,
-      "buy": 7479.383347617443,
-      "sell": 6679.766484593607,
+      "spot": 7131.567039763362,
+      "buy": 7671.251483686114,
+      "sell": 6850.0489292922875,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
