@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T01:53:39.483Z",
+  "updatedAt": "2026-12-19T01:55:36.444Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003753249908785554,
+      "spot": 0.003755651876985443,
       "buy": 0.003933294293267906,
       "sell": 0.003606834171641406,
       "recommendation": "HOLD"
@@ -23,16 +23,16 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.883414367218657,
-      "buy": 13.702399516837037,
+      "spot": 13.79362989891161,
+      "buy": 13.903485717429911,
       "sell": 13.255422778859387,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
       "spot": 5.745982364190701,
-      "buy": 6.103186416389227,
-      "sell": 5.518298019909887,
+      "buy": 6.109697144535192,
+      "sell": 5.524184794827215,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -80,20 +80,20 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.01685576462655,
-      "buy": 38.768033467694984,
-      "sell": 35.55006605794858,
+      "buy": 38.76773159499039,
+      "sell": 35.549789243383096,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.54653470439476,
-      "buy": 89.62957476806875,
-      "sell": 82.15829702803246,
+      "buy": 89.33430098213233,
+      "sell": 81.79810631270212,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 104.01038880554633,
+      "spot": 105.0243324870064,
       "buy": 111.35907762727787,
       "sell": 100.86476559423757,
       "recommendation": "BUY"
@@ -121,9 +121,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 68.54593033658996,
-      "buy": 72.81850173532177,
-      "sell": 65.82992796623547,
+      "spot": 67.98921638602847,
+      "buy": 72.22704024852067,
+      "sell": 65.29527222401084,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -151,7 +151,7 @@
       "symbol": "GLASS",
       "spot": 543.1239601580415,
       "buy": 572.0811426824847,
-      "sell": 521.6031808588822,
+      "sell": 521.563587799052,
       "recommendation": "BUY"
     },
     "GAS": {
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.69329422866802,
+      "spot": 9.693301528407192,
       "buy": 10.126651222511786,
-      "sell": 9.309221337614753,
+      "sell": 9.309228172874542,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -338,7 +338,7 @@
     },
     "DYNOKEY": {
       "symbol": "DYNOKEY",
-      "spot": 3023.9825500393085,
+      "spot": 2845.609089325075,
       "buy": 3234.2637765677136,
       "sell": 2735.0790778859023,
       "recommendation": "BUY"
