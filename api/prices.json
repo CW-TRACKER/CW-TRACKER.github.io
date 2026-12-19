@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T11:37:36.870Z",
+  "updatedAt": "2026-12-19T11:38:34.622Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -59,15 +59,15 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2938707374821964,
-      "buy": 0.3067088965161019,
+      "buy": 0.3068434344262157,
       "sell": 0.2822261593431924,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.133769220976705,
-      "buy": 8.518574321152704,
-      "sell": 7.811469504779215,
+      "spot": 8.147208224035579,
+      "buy": 8.532649181889655,
+      "sell": 7.824375989546517,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -101,7 +101,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.191727662502673,
-      "buy": 14.676075390814555,
+      "buy": 14.511342447494817,
       "sell": 13.629719156932328,
       "recommendation": "BUY"
     },
@@ -275,7 +275,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.700321210597522,
+      "spot": 9.65228825542222,
       "buy": 10.110901167585618,
       "sell": 9.26983990046669,
       "recommendation": "BUY"
@@ -345,16 +345,16 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.030231389360427505,
+      "spot": 0.026637375281404693,
       "buy": 0.02829324410563815,
       "sell": 0.02558186949091726,
       "recommendation": "BUY"
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.2650527641426847,
-      "buy": 1.3400765202839884,
-      "sell": 1.211619282392562,
+      "spot": 1.2160665160901423,
+      "buy": 1.2916995874640016,
+      "sell": 1.1678803202907253,
       "recommendation": "SELL"
     },
     "TILE": {
