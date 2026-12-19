@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T17:04:38.449Z",
+  "updatedAt": "2026-12-19T17:06:37.774Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,22 +17,22 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6481514687412067,
-      "buy": 2.7734154128066404,
-      "sell": 2.5432185393411793,
+      "buy": 2.7725455034236157,
+      "sell": 2.5424208344015784,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.327116630557422,
-      "buy": 13.5868955302166,
-      "sell": 12.806918183328206,
+      "buy": 13.611478689258144,
+      "sell": 12.788046358673933,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
       "spot": 5.699851482771851,
-      "buy": 6.05418769470402,
-      "sell": 5.473995072180657,
+      "buy": 6.047703504809211,
+      "sell": 5.468132292111708,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.126943298694101,
-      "buy": 8.511424820976304,
-      "sell": 7.804914051521991,
+      "buy": 8.494961451013449,
+      "sell": 7.789817329495136,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -303,9 +303,9 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 376.4575380306958,
-      "buy": 400.01419619346075,
-      "sell": 361.54215099853207,
+      "spot": 370.58132709032316,
+      "buy": 393.76908780063235,
+      "sell": 355.8987442692876,
       "recommendation": "SELL"
     },
     "DIPLOMA": {
@@ -352,17 +352,17 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6547125559619561,
-      "buy": 0.6954266956931333,
-      "sell": 0.6287697447102238,
-      "recommendation": "BUY"
+      "spot": 1.0853895203992057,
+      "buy": 1.152893226612521,
+      "sell": 1.0423813315878807,
+      "recommendation": "SELL"
     },
     "TILE": {
       "symbol": "TILE",
-      "spot": 200.2676825282553,
+      "spot": 202.7861387508385,
       "buy": 213.2423870393634,
       "sell": 194.7523709317029,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "NAIL": {
       "symbol": "NAIL",
