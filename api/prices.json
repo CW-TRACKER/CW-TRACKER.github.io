@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T18:40:42.023Z",
+  "updatedAt": "2026-12-19T18:41:39.736Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 5.683366153726486,
-      "buy": 6.036677514647713,
-      "sell": 5.458162973412538,
+      "buy": 6.0351502759723274,
+      "sell": 5.456782097056151,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -58,9 +58,9 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.29494568864889337,
-      "buy": 0.3089010023241193,
-      "sell": 0.28325851584358913,
+      "spot": 0.2950503805260143,
+      "buy": 0.30901064845986315,
+      "sell": 0.28335905933176014,
       "recommendation": "BUY"
     },
     "COPPER": {
