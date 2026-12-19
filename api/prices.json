@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T05:42:38.718Z",
+  "updatedAt": "2026-12-19T05:43:37.219Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.647651399068739,
-      "buy": 2.7728916880355468,
-      "sell": 2.542738284908935,
+      "buy": 2.7724968966651597,
+      "sell": 2.542376262113837,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.011117384903542362,
-      "buy": 0.011808471433164753,
-      "sell": 0.01067685852795462,
+      "buy": 0.011804229929505654,
+      "sell": 0.010673023490154364,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.176818416239755,
+      "spot": 37.19648890878462,
       "buy": 38.956165301907,
       "sell": 35.72258126211259,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 67.55791015945799,
+      "spot": 67.59006081106183,
       "buy": 71.80297156362296,
       "sell": 64.91193205844158,
       "recommendation": "BUY"
@@ -276,8 +276,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.675518623394256,
-      "buy": 10.135237772240705,
-      "sell": 9.292149850237028,
+      "buy": 10.18719645912002,
+      "sell": 9.339781598875936,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.5891391617005485,
-      "buy": 0.6257748210731784,
-      "sell": 0.565794670754107,
+      "buy": 0.6324566960200528,
+      "sell": 0.5718360285114641,
       "recommendation": "BUY"
     },
     "TILE": {
