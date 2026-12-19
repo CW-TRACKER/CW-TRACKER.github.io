@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T10:32:35.858Z",
+  "updatedAt": "2026-12-19T10:33:37.542Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,7 +17,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.683239115451022,
-      "buy": 2.804251682726174,
+      "buy": 2.8042723026690832,
       "sell": 2.5769158394967775,
       "recommendation": "HOLD"
     },
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.009287502360228971,
+      "spot": 0.009206567343735646,
       "buy": 0.009778872785782924,
       "sell": 0.008841757119012625,
       "recommendation": "HOLD"
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.383880308685114,
-      "buy": 39.15242245082006,
-      "sell": 35.902547302203544,
+      "buy": 39.20937558616838,
+      "sell": 35.95477281407908,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -157,8 +157,8 @@
     "GAS": {
       "symbol": "GAS",
       "spot": 215.09119747696997,
-      "buy": 228.5281279342993,
-      "sell": 206.56895396571585,
+      "buy": 231.89656891802295,
+      "sell": 209.6132819144739,
       "recommendation": "BUY"
     },
     "STONE": {
