@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T07:06:35.961Z",
+  "updatedAt": "2026-12-19T07:07:40.125Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -31,15 +31,15 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 5.723441868969501,
-      "buy": 6.079244635457304,
-      "sell": 5.49665069059557,
+      "buy": 6.0794652330642505,
+      "sell": 5.49685014731426,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.015405680390552396,
-      "buy": 0.016363339952416286,
-      "sell": 0.014795230318654123,
+      "buy": 0.016270038521399865,
+      "sell": 0.014710870028219324,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -108,8 +108,8 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.52111469190886,
-      "buy": 86.44341146398527,
-      "sell": 79.25143347068877,
+      "buy": 86.48158117831181,
+      "sell": 79.28642370642744,
       "recommendation": "BUY"
     },
     "SALT": {
