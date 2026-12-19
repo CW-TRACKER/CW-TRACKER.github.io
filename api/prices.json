@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T05:29:33.575Z",
+  "updatedAt": "2026-12-19T05:30:37.375Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -185,8 +185,8 @@
     "CEMENT": {
       "symbol": "CEMENT",
       "spot": 1064.349006860547,
-      "buy": 1132.2141049648887,
-      "sell": 1022.1932921005123,
+      "buy": 1141.7347357154752,
+      "sell": 1030.7823490501735,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1097.0733706592507,
-      "buy": 1165.5202892589666,
-      "sell": 1053.6046479531276,
+      "buy": 1166.4458631768157,
+      "sell": 1054.4412577303249,
       "recommendation": "BUY"
     },
     "SULFUR": {
