@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T05:25:38.501Z",
+  "updatedAt": "2026-12-19T05:26:39.932Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -157,8 +157,8 @@
     "GAS": {
       "symbol": "GAS",
       "spot": 216.40938274984038,
-      "buy": 229.92886545737014,
-      "sell": 207.8349130078041,
+      "buy": 229.86396934901182,
+      "sell": 207.77626121734912,
       "recommendation": "BUY"
     },
     "STONE": {
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1094.7130015220275,
-      "buy": 1163.0123871513456,
-      "sell": 1051.3377993806364,
+      "buy": 1165.5202892589666,
+      "sell": 1053.6046479531276,
       "recommendation": "BUY"
     },
     "SULFUR": {
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 47.48718109251141,
-      "buy": 50.454108064340495,
-      "sell": 45.60567013393129,
+      "buy": 50.41048200679593,
+      "sell": 45.56624215029355,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
