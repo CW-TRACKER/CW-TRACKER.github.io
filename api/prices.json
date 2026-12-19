@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T10:48:35.531Z",
+  "updatedAt": "2026-12-19T10:49:36.342Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.407586237186614,
-      "buy": 39.177249940310155,
-      "sell": 35.92531388638072,
+      "buy": 39.29218771912602,
+      "sell": 36.03071079300378,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -275,16 +275,16 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.6197981900761,
-      "buy": 10.076863931166134,
-      "sell": 9.238637135069693,
+      "spot": 9.828864691530057,
+      "buy": 10.18161401929276,
+      "sell": 9.439420144929116,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 46.90016708399277,
-      "buy": 49.83032646212855,
-      "sell": 45.041913439167644,
+      "spot": 48.32424622725647,
+      "buy": 51.34360570417038,
+      "sell": 46.40957103990037,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -352,9 +352,9 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.12952356823004,
-      "buy": 1.199772797341799,
-      "sell": 1.0847665906261932,
+      "spot": 2.2649821520828337,
+      "buy": 2.4058789488599124,
+      "sell": 2.1752333524941085,
       "recommendation": "SELL"
     },
     "TILE": {
