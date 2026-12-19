@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T13:14:35.804Z",
+  "updatedAt": "2026-12-19T13:16:36.372Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.119127749095853,
-      "buy": 8.503240097745584,
-      "sell": 7.797408198821815,
+      "buy": 8.42302772995105,
+      "sell": 7.7704013029081676,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.69524819875457,
+      "spot": 84.69476752420807,
       "buy": 87.94549524725264,
-      "sell": 81.33920017254471,
+      "sell": 81.33873854471703,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -121,9 +121,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 69.88855176436428,
-      "buy": 73.83052222147438,
-      "sell": 66.74474976888283,
+      "spot": 69.4984947837405,
+      "buy": 72.73811817336552,
+      "sell": 65.75726471400682,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -205,7 +205,7 @@
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2613.0667680193137,
+      "spot": 2601.2426714204908,
       "buy": 2764.3770229263932,
       "sell": 2498.1845496711603,
       "recommendation": "BUY"
