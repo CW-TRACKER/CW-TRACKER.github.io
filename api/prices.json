@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T17:45:38.025Z",
+  "updatedAt": "2026-12-19T17:48:34.714Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003725839881315349,
-      "buy": 0.003918323331574983,
-      "sell": 0.003593105787232813,
+      "spot": 0.003768571677319747,
+      "buy": 0.003945927522464676,
+      "sell": 0.003619242024688721,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -114,10 +114,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 144.73282597116736,
-      "buy": 153.9676746108509,
-      "sell": 139.00045856937157,
-      "recommendation": "BUY"
+      "spot": 159.64698373853534,
+      "buy": 169.59051661930854,
+      "sell": 153.32119069099835,
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -143,8 +143,8 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 127.15459158462663,
-      "buy": 135.07345969434388,
-      "sell": 122.11625503631508,
+      "buy": 134.87539851053126,
+      "sell": 121.93720283209724,
       "recommendation": "BUY"
     },
     "GLASS": {
@@ -296,17 +296,17 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.753369480752266,
-      "buy": 24.171400872933408,
-      "sell": 21.851807928417035,
+      "spot": 22.897464468758084,
+      "buy": 24.324487644258188,
+      "sell": 21.99019353988092,
       "recommendation": "BUY"
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 370.58132709032316,
-      "buy": 393.76908780063235,
-      "sell": 355.8987442692876,
-      "recommendation": "SELL"
+      "spot": 356.2926187300518,
+      "buy": 378.88631314311135,
+      "sell": 342.17952870744114,
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
