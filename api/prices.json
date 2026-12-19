@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T04:42:35.224Z",
+  "updatedAt": "2026-12-19T04:43:34.108Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.11202148389843,
-      "buy": 38.867701606858176,
-      "sell": 35.641460847953994,
+      "spot": 37.152351529102496,
+      "buy": 38.9099397218895,
+      "sell": 35.68019282035951,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 48.3281076733567,
+      "spot": 48.34371824177303,
       "buy": 51.35306719577612,
       "sell": 46.428145340068106,
       "recommendation": "BUY"
@@ -240,7 +240,7 @@
     },
     "DYNAMITE": {
       "symbol": "DYNAMITE",
-      "spot": 29971.155916132615,
+      "spot": 29614.379811881186,
       "buy": 31651.10680026261,
       "sell": 28443.098591445298,
       "recommendation": "BUY"
