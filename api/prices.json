@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T07:38:41.320Z",
+  "updatedAt": "2026-12-20T07:39:42.981Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -18,14 +18,14 @@
       "symbol": "WATER",
       "spot": 2.6413363018694684,
       "buy": 2.7648512465918302,
-      "sell": 2.5366733555369487,
+      "sell": 2.536633638684142,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.235303485625181,
       "buy": 13.767344799180458,
-      "sell": 12.710858795892047,
+      "sell": 12.688180793336542,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -38,8 +38,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.007035941903040732,
-      "buy": 0.007473315266577324,
-      "sell": 0.006757142709296992,
+      "buy": 0.007468589688156131,
+      "sell": 0.006752869986167287,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -81,14 +81,14 @@
       "symbol": "STEEL",
       "spot": 36.82691609025304,
       "buy": 38.56007598406778,
-      "sell": 35.36767388312548,
+      "sell": 35.359370905926184,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.99252822051764,
       "buy": 89.0523208865614,
-      "sell": 81.62470047968287,
+      "sell": 81.62395798490441,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -101,8 +101,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.990666586898605,
-      "buy": 14.648059597308167,
-      "sell": 13.436350607678092,
+      "buy": 14.52779439952318,
+      "sell": 13.48995745977833,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 46.70303982359609,
+      "spot": 46.556470224554516,
       "buy": 49.46510296904667,
       "sell": 44.71183375218647,
       "recommendation": "BUY"
@@ -373,9 +373,9 @@
     },
     "PAINT": {
       "symbol": "PAINT",
-      "spot": 1031.135853669036,
-      "buy": 1100.5960015175274,
-      "sell": 990.337102555794,
+      "spot": 1026.2738186975052,
+      "buy": 1095.393803565409,
+      "sell": 985.6673019626834,
       "recommendation": "HOLD"
     }
   }
