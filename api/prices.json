@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T03:01:39.504Z",
+  "updatedAt": "2026-12-20T03:03:43.392Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.90592885855108,
-      "buy": 38.65185846024881,
-      "sell": 35.44353461613972,
+      "buy": 38.648330508957805,
+      "sell": 35.44029951636199,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -192,8 +192,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1354.5787989064147,
-      "buy": 1440.464268389996,
-      "sell": 1300.922498107622,
+      "buy": 1490.3500204951783,
+      "sell": 1345.949035939201,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -290,8 +290,8 @@
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
       "spot": 3744.3054838023954,
-      "buy": 4149.376679652518,
-      "sell": 3597.7956078026646,
+      "buy": 3982.0653267705125,
+      "sell": 3455.643727671477,
       "recommendation": "BUY"
     },
     "BOOK": {
