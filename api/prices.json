@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T15:05:35.335Z",
+  "updatedAt": "2026-12-20T15:06:35.310Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.122341309971786,
+      "spot": 13.12172766777295,
       "buy": 13.72217446186242,
-      "sell": 12.602368745445602,
+      "sell": 12.601779418804174,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -37,9 +37,9 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006510720350163663,
-      "buy": 0.006916047439917353,
-      "sell": 0.006253278224687046,
+      "spot": 0.006505479321111708,
+      "buy": 0.006908600301378438,
+      "sell": 0.00624654475031878,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.97252815352506,
+      "spot": 7.984136810853094,
       "buy": 8.361989154858488,
       "sell": 7.6677677079084425,
       "recommendation": "BUY"
@@ -80,13 +80,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.893539276227955,
-      "buy": 38.638882710211476,
-      "sell": 35.43163596941063,
+      "buy": 38.64613453837148,
+      "sell": 35.43828583097561,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.11494951417973,
+      "spot": 85.11456211233936,
       "buy": 88.85523412587432,
       "sell": 81.7418987811048,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 66.19167188784856,
+      "spot": 66.1425686890722,
       "buy": 70.2651365193973,
       "sell": 63.52179273130811,
       "recommendation": "BUY"
