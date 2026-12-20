@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T09:57:43.186Z",
+  "updatedAt": "2026-12-20T09:58:43.663Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -18,14 +18,14 @@
       "symbol": "WATER",
       "spot": 2.6540614084638885,
       "buy": 2.7636079959823183,
-      "sell": 2.548894297945349,
+      "sell": 2.5482358045895825,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.975063675888313,
-      "buy": 13.589794182223157,
-      "sell": 12.460938334274097,
+      "buy": 13.564268938866801,
+      "sell": 12.44000620688411,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -51,7 +51,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.10681665016294108,
+      "spot": 0.10667035869090861,
       "buy": 0.11171673010417166,
       "sell": 0.10244355559128704,
       "recommendation": "HOLD"
@@ -65,14 +65,14 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.234251045503568,
+      "spot": 8.233428360154823,
       "buy": 8.622932859870302,
       "sell": 7.907179484850596,
       "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 13.444481979188891,
+      "spot": 13.443321403780208,
       "buy": 14.280264984073423,
       "sell": 12.910644081514516,
       "recommendation": "BUY"
@@ -86,7 +86,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 86.3237807857868,
+      "spot": 85.18040914497558,
       "buy": 89.34365983108428,
       "sell": 81.80666929511119,
       "recommendation": "BUY"
@@ -94,8 +94,8 @@
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 104.33699529501227,
-      "buy": 109.19756546720122,
-      "sell": 100.23142043471194,
+      "buy": 106.91643974093316,
+      "sell": 98.57770282613416,
       "recommendation": "BUY"
     },
     "SEAWATER": {
@@ -108,8 +108,8 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 81.5392267678438,
-      "buy": 85.4147412750583,
-      "sell": 78.30844897734504,
+      "buy": 85.53104173437481,
+      "sell": 78.4150619867369,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 67.0631713975437,
+      "spot": 61.24276230663672,
       "buy": 65.05954904172336,
       "sell": 58.81612773000187,
       "recommendation": "BUY"
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.947096631450426,
-      "buy": 10.410721971955263,
+      "buy": 10.412658404891342,
       "sell": 9.552967582492151,
       "recommendation": "BUY"
     },
