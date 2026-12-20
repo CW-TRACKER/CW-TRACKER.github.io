@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T16:41:34.909Z",
+  "updatedAt": "2026-12-20T16:42:38.211Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 48.389852892611195,
+      "spot": 48.409633102294855,
       "buy": 51.423088040186556,
       "sell": 46.491448420262216,
       "recommendation": "BUY"
