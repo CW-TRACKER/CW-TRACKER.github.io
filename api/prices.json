@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T05:57:44.777Z",
+  "updatedAt": "2026-12-20T05:58:39.924Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -59,15 +59,15 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.29113229670817686,
-      "buy": 0.30467280645196415,
+      "buy": 0.3047114647850315,
       "sell": 0.27959618021284244,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.16078906178015,
-      "buy": 8.54725878872707,
-      "sell": 7.8377735525498755,
+      "spot": 8.161158576599032,
+      "buy": 8.548419940821068,
+      "sell": 7.838838315740212,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.8739251115371,
+      "spot": 36.94987128325416,
       "buy": 38.69787986003962,
       "sell": 35.48573582796046,
       "recommendation": "BUY"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 48.58099561021614,
-      "buy": 51.60512512868548,
-      "sell": 46.656020938742735,
+      "buy": 51.609351490990136,
+      "sell": 46.6598418250161,
       "recommendation": "BUY"
     },
     "LAVA": {
