@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T07:28:39.882Z",
+  "updatedAt": "2026-12-20T07:29:39.961Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00374870287802323,
+      "spot": 0.003745968310078372,
       "buy": 0.003923152693401761,
       "sell": 0.003597534316071941,
       "recommendation": "HOLD"
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.105246691225537,
-      "buy": 6.484785328483539,
-      "sell": 5.863326517690669,
+      "buy": 6.480981273777131,
+      "sell": 5.859887023629385,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.167350227716843,
-      "buy": 8.55374339300688,
-      "sell": 7.843719860498959,
+      "spot": 8.161948785323212,
+      "buy": 8.54808638556122,
+      "sell": 7.838532449381833,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,13 +80,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.82691609025304,
-      "buy": 38.56325719779338,
+      "buy": 38.56409138793683,
       "sell": 35.36767388312548,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 86.92239859223433,
+      "spot": 84.99252822051764,
       "buy": 89.0523208865614,
       "sell": 81.62470047968287,
       "recommendation": "BUY"
@@ -108,7 +108,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.21887976743805,
-      "buy": 85.75602350566845,
+      "buy": 85.75716918598329,
       "sell": 78.96117340885829,
       "recommendation": "BUY"
     },
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.95198027332212,
-      "buy": 10.408432633706061,
+      "buy": 10.419827417758736,
       "sell": 9.557657728213641,
       "recommendation": "BUY"
     },
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.914951534236675,
-      "buy": 23.280666328744356,
-      "sell": 21.046610063603982,
+      "buy": 23.31510739599918,
+      "sell": 21.077743838725045,
       "recommendation": "BUY"
     },
     "ARTICLE": {
