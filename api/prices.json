@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T03:14:41.086Z",
+  "updatedAt": "2026-12-20T03:15:40.648Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -157,8 +157,8 @@
     "GAS": {
       "symbol": "GAS",
       "spot": 223.4515773101892,
-      "buy": 237.4121136574017,
-      "sell": 214.5980976136071,
+      "buy": 238.26105741170164,
+      "sell": 215.36535015010458,
       "recommendation": "BUY"
     },
     "STONE": {
@@ -374,8 +374,8 @@
     "PAINT": {
       "symbol": "PAINT",
       "spot": 1081.523677510044,
-      "buy": 1154.514372314199,
-      "sell": 1038.7327588770777,
+      "buy": 1143.3775586587712,
+      "sell": 1028.7373511544554,
       "recommendation": "SELL"
     }
   }
