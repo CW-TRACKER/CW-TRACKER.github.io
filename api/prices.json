@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T00:11:36.083Z",
+  "updatedAt": "2026-12-20T00:12:38.880Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,8 +24,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.056877892960422,
-      "buy": 13.67548777912564,
-      "sell": 12.539510772470809,
+      "buy": 13.594469559990934,
+      "sell": 12.465324705838157,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -59,14 +59,14 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.29305412395822183,
-      "buy": 0.3069199245454318,
-      "sell": 0.2814419039225316,
+      "buy": 0.3060774032568438,
+      "sell": 0.28066932734493355,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.27264981842166,
-      "buy": 8.636498199259151,
+      "buy": 8.636883337524537,
       "sell": 7.944846799800967,
       "recommendation": "BUY"
     },
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.00670972956638,
-      "buy": 38.7574074099687,
-      "sell": 35.54032205821089,
+      "buy": 38.70680217568918,
+      "sell": 35.500288931046065,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -101,8 +101,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.89970632957078,
-      "buy": 14.562718067735586,
-      "sell": 13.348994025643387,
+      "buy": 14.652735469706728,
+      "sell": 13.431493346378748,
       "recommendation": "BUY"
     },
     "HEAT": {
