@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T14:09:37.398Z",
+  "updatedAt": "2026-12-20T14:10:35.338Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003744751438580754,
+      "spot": 0.003741246807409502,
       "buy": 0.0039182078635098165,
       "sell": 0.003592999902945477,
       "recommendation": "HOLD"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.94815273701856,
+      "spot": 36.961499885402816,
       "buy": 38.71005862701219,
       "sell": 35.49690364825703,
       "recommendation": "BUY"
@@ -101,7 +101,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.029982344736649,
-      "buy": 14.65697364388323,
+      "buy": 14.65863174259485,
       "sell": 13.47410874934399,
       "recommendation": "BUY"
     },
@@ -297,13 +297,13 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.88597382149233,
-      "buy": 23.24988049708167,
-      "sell": 21.018780516423462,
+      "buy": 23.95209060440436,
+      "sell": 21.653558195265603,
       "recommendation": "BUY"
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 358.62628915040625,
+      "spot": 357.8064744829079,
       "buy": 380.49711799516075,
       "sell": 343.6334298556458,
       "recommendation": "HOLD"
@@ -367,8 +367,8 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 105.77713247131122,
-      "buy": 112.45608798853522,
-      "sell": 101.58687716717822,
+      "buy": 111.85527563271945,
+      "sell": 101.04438096753871,
       "recommendation": "SELL"
     },
     "PAINT": {
