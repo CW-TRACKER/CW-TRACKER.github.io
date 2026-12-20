@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T23:27:40.137Z",
+  "updatedAt": "2026-12-20T23:29:35.967Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -87,8 +87,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.51781613529118,
-      "buy": 89.69782472992314,
-      "sell": 82.13071565501019,
+      "buy": 90.37852549149997,
+      "sell": 82.75352493523802,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -289,9 +289,9 @@
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 3723.025436484832,
-      "buy": 4125.291147184659,
-      "sell": 3577.343015598534,
+      "spot": 3772.386409228218,
+      "buy": 4181.166430020586,
+      "sell": 3624.7846999459557,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -325,8 +325,8 @@
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
       "spot": 279.6469321358603,
-      "buy": 300.3323227450324,
-      "sell": 268.60264895234883,
+      "buy": 293.97568852828596,
+      "sell": 262.948045171082,
       "recommendation": "BUY"
     },
     "GLASSKEY": {
