@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T16:52:40.896Z",
+  "updatedAt": "2026-12-20T16:53:35.131Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -11,21 +11,21 @@
       "symbol": "EARTH",
       "spot": 0.003718226033678674,
       "buy": 0.003870954638420278,
-      "sell": 0.003570891327149569,
+      "sell": 0.003560646971535843,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6316599099814315,
-      "buy": 2.756143743942823,
-      "sell": 2.527380457920612,
+      "buy": 2.753486309531051,
+      "sell": 2.5249435965395914,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.223994716245139,
+      "spot": 13.222478337238982,
       "buy": 13.830107304219998,
-      "sell": 12.69999413779593,
+      "sell": 12.698537845271398,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -37,14 +37,14 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006515474525964799,
+      "spot": 0.006509089809323489,
       "buy": 0.006913712594828443,
       "sell": 0.006251167129334424,
       "recommendation": "HOLD"
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.01112519434397071,
+      "spot": 0.0111251667011266,
       "buy": 0.01181673696818149,
       "sell": 0.010684331971810174,
       "recommendation": "HOLD"
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.126342101666426,
+      "spot": 8.124700554605473,
       "buy": 8.478476071714246,
-      "sell": 7.804336674782134,
+      "sell": 7.802760173757178,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -101,8 +101,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.964738989649268,
-      "buy": 14.63086581118879,
-      "sell": 13.41145021313771,
+      "buy": 14.64208118057268,
+      "sell": 13.421728890598411,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -275,7 +275,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.26887189471376,
+      "spot": 9.291148058919081,
       "buy": 9.726150929848142,
       "sell": 8.92300857407262,
       "recommendation": "BUY"
