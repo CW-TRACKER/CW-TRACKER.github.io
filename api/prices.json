@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T06:18:42.533Z",
+  "updatedAt": "2026-12-20T06:19:38.975Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -38,8 +38,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006438638561336288,
-      "buy": 0.006838881903240788,
-      "sell": 0.006183507511988731,
+      "buy": 0.005183128897906742,
+      "sell": 0.004686426373677999,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.169993414105509,
-      "buy": 8.556511639716042,
-      "sell": 7.846258311056894,
+      "buy": 8.558450168424306,
+      "sell": 7.848035919698389,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 66.56029181708429,
-      "buy": 70.70893138698536,
-      "sell": 63.92296476033821,
+      "buy": 70.53734468428307,
+      "sell": 63.7678572814981,
       "recommendation": "BUY"
     },
     "ALGAE": {
