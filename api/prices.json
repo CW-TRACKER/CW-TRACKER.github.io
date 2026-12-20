@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T11:08:41.372Z",
+  "updatedAt": "2026-12-20T11:09:43.927Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.994740463889018,
-      "buy": 8.373094764489371,
-      "sell": 7.677951195812481,
+      "buy": 8.404282524477242,
+      "sell": 7.706653758788828,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,15 +80,15 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.843016202648506,
-      "buy": 38.58596932267625,
-      "sell": 35.38311486607745,
+      "buy": 38.586023736840104,
+      "sell": 35.38316476337943,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.11372385261367,
-      "buy": 89.24674798750829,
-      "sell": 81.74109373740313,
+      "buy": 89.65116822631055,
+      "sell": 82.08802694902533,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 61.613132331539646,
-      "buy": 65.4530310473763,
-      "sell": 59.171822840920335,
+      "buy": 66.37358711656896,
+      "sell": 60.00397506675071,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -150,8 +150,8 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 542.8081529295848,
-      "buy": 572.4663694322737,
-      "sell": 521.3446575389651,
+      "buy": 575.8564657150939,
+      "sell": 528.7008060429098,
       "recommendation": "BUY"
     },
     "GAS": {
