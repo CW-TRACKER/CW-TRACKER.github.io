@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T05:27:41.126Z",
+  "updatedAt": "2026-12-20T05:28:39.193Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 49.385248734752466,
-      "buy": 52.47107279478361,
-      "sell": 47.4285370539139,
+      "buy": 51.70786639244013,
+      "sell": 46.73877787390795,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.6992252149340745,
-      "buy": 0.742707983270594,
-      "sell": 0.6715186075907144,
+      "buy": 0.7601515859532609,
+      "sell": 0.6872900398197019,
       "recommendation": "BUY"
     },
     "TILE": {
