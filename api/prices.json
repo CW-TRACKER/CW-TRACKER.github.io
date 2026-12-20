@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T23:13:36.315Z",
+  "updatedAt": "2026-12-20T23:14:35.653Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003705447874053988,
+      "spot": 0.003705418986880852,
       "buy": 0.003880685393166276,
       "sell": 0.003558591759881369,
       "recommendation": "HOLD"
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.145355883973185,
-      "buy": 8.530708404128903,
-      "sell": 7.822597039051407,
+      "spot": 8.14521261966215,
+      "buy": 8.530558361380669,
+      "sell": 7.822459451565429,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.97298023365844,
-      "buy": 38.72208212602078,
-      "sell": 35.50792908920208,
+      "spot": 36.973247374805474,
+      "buy": 38.722361905975866,
+      "sell": 35.50818564491581,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.61670888063633,
+      "spot": 22.667720221164718,
       "buy": 24.08040699894063,
       "sell": 21.76955229107733,
       "recommendation": "BUY"
