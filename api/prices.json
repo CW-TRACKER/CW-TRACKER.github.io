@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T22:34:36.304Z",
+  "updatedAt": "2026-12-20T22:35:37.355Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.10783763190536487,
-      "buy": 0.11284042932095462,
+      "buy": 0.1128404711282067,
       "sell": 0.10356457576696415,
       "recommendation": "HOLD"
     },
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.187028511038292,
-      "buy": 8.573521212509577,
-      "sell": 7.861855894563735,
+      "spot": 8.186234549978115,
+      "buy": 8.56860105103292,
+      "sell": 7.857344162842559,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.991207999427836,
-      "buy": 38.74117227200361,
-      "sell": 35.52543458211757,
+      "buy": 38.73817861103035,
+      "sell": 35.52268942181614,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -108,8 +108,8 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 81.54146365858854,
-      "buy": 85.41708474064346,
-      "sell": 78.31059724010291,
+      "buy": 85.52847439717968,
+      "sell": 78.4127085006324,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 66.07362895922829,
+      "spot": 65.99603588658964,
       "buy": 70.1094584143002,
       "sell": 63.38106588152802,
       "recommendation": "BUY"
@@ -219,7 +219,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 8550.862555265132,
+      "spot": 8555.80861644087,
       "buy": 9190.098548245336,
       "sell": 8217.923965573373,
       "recommendation": "BUY"
