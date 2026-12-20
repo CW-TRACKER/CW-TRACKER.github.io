@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T17:59:35.301Z",
+  "updatedAt": "2026-12-20T18:00:36.322Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -163,9 +163,9 @@
     },
     "STONE": {
       "symbol": "STONE",
-      "spot": 169.21169705161557,
-      "buy": 179.780720153612,
-      "sell": 162.5072498352392,
+      "spot": 169.2995775408854,
+      "buy": 179.87410277761336,
+      "sell": 162.59164850131694,
       "recommendation": "BUY"
     },
     "STEAM": {
