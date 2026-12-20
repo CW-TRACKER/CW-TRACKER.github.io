@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T10:14:39.293Z",
+  "updatedAt": "2026-12-20T10:17:41.428Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -67,7 +67,7 @@
       "symbol": "COPPER",
       "spot": 7.748603596014396,
       "buy": 8.112826665509921,
-      "sell": 7.441566021683696,
+      "sell": 7.515773905320743,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.74756223924609,
-      "buy": 38.48599930609985,
-      "sell": 35.29144325362284,
+      "spot": 36.7608008335884,
+      "buy": 38.49986423575485,
+      "sell": 35.30415727037648,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -205,9 +205,9 @@
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2601.3840885160657,
-      "buy": 2764.527347855164,
-      "sell": 2498.320364428765,
+      "spot": 2604.099360703525,
+      "buy": 2764.6275712865863,
+      "sell": 2498.410913753612,
       "recommendation": "BUY"
     },
     "PLASTICS": {
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.952254263566008,
-      "buy": 10.425152326265476,
-      "sell": 9.557920862613033,
+      "spot": 9.95431625361221,
+      "buy": 10.427312518676642,
+      "sell": 9.559901153972245,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
