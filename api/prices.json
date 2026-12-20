@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T22:23:35.853Z",
+  "updatedAt": "2026-12-20T22:24:35.461Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.636783554541813,
-      "buy": 2.7615097553178356,
-      "sell": 2.532301078275285,
+      "buy": 2.7583730121921386,
+      "sell": 2.529424691890226,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -108,7 +108,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 80.8911190839419,
-      "buy": 84.24860551421813,
+      "buy": 84.32207978705871,
       "sell": 77.68582134587827,
       "recommendation": "BUY"
     },
@@ -150,7 +150,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 549.0305450147739,
-      "buy": 576.8695236023036,
+      "buy": 577.0029241390758,
       "sell": 527.3212676792065,
       "recommendation": "BUY"
     },
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6680373281491937,
+      "spot": 0.6649928816231014,
       "buy": 0.7063464393410853,
       "sell": 0.6386427165760752,
       "recommendation": "BUY"
@@ -366,7 +366,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 104.86367492689493,
+      "spot": 104.4914609134407,
       "buy": 111.08861277499088,
       "sell": 100.35212919692268,
       "recommendation": "SELL"
