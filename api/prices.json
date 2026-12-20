@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T08:13:43.285Z",
+  "updatedAt": "2026-12-20T08:14:44.664Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.8870123969688,
-      "buy": 38.632047035572526,
-      "sell": 35.42536771689643,
+      "buy": 38.615520264539036,
+      "sell": 35.41046117822226,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -100,7 +100,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.046204846000578,
+      "spot": 14.0657093973341,
       "buy": 14.52779439952318,
       "sell": 13.508689837713954,
       "recommendation": "BUY"
@@ -177,7 +177,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 574.2873385122368,
+      "spot": 573.6773335791244,
       "buy": 609.6724714560629,
       "sell": 550.9491211011356,
       "recommendation": "BUY"
@@ -185,8 +185,8 @@
     "CEMENT": {
       "symbol": "CEMENT",
       "spot": 1056.6477566210892,
-      "buy": 1124.0156749454732,
-      "sell": 1014.7969968418275,
+      "buy": 1132.5349284253177,
+      "sell": 1022.4827249646564,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.7591527719190011,
-      "buy": 0.8063630367712576,
-      "sell": 0.7290715603083799,
+      "buy": 0.794808245431638,
+      "sell": 0.718624440461851,
       "recommendation": "HOLD"
     },
     "TILE": {
