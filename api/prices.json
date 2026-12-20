@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T10:08:39.880Z",
+  "updatedAt": "2026-12-20T10:09:41.179Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -25,7 +25,7 @@
       "symbol": "FIRE",
       "spot": 12.951967696491666,
       "buy": 13.560879892036246,
-      "sell": 12.438746183606797,
+      "sell": 12.438116243756122,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.76260022599091,
-      "buy": 38.501748759780966,
-      "sell": 35.30588536208778,
+      "spot": 36.75736131459221,
+      "buy": 38.48045543129272,
+      "sell": 35.3008751465185,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 61.24276230663672,
+      "spot": 61.27050929704854,
       "buy": 65.08902750182196,
       "sell": 58.84277532060032,
       "recommendation": "BUY"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 48.37096858038546,
-      "buy": 51.38201501814129,
-      "sell": 46.45431592370159,
+      "buy": 51.39461351128063,
+      "sell": 46.46570572381065,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.947096631450426,
-      "buy": 10.418128897537635,
+      "buy": 10.419749062001825,
       "sell": 9.552967582492151,
       "recommendation": "BUY"
     },
@@ -317,10 +317,10 @@
     },
     "KEY": {
       "symbol": "KEY",
-      "spot": 298.836648796482,
+      "spot": 283.59745728531453,
       "buy": 302.83724571618626,
       "sell": 272.37792474611325,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
@@ -346,8 +346,8 @@
     "BEAM": {
       "symbol": "BEAM",
       "spot": 0.02365225081385353,
-      "buy": 0.025122553328631933,
-      "sell": 0.02271503054691078,
+      "buy": 0.025588921448279355,
+      "sell": 0.023136705952461225,
       "recommendation": "BUY"
     },
     "BRICK": {
@@ -366,9 +366,9 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 103.71015041721844,
-      "buy": 110.25759533712136,
-      "sell": 99.60176534071813,
+      "spot": 102.79853773247164,
+      "buy": 109.28799130814092,
+      "sell": 98.72626044821202,
       "recommendation": "SELL"
     },
     "PAINT": {
