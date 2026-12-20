@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T09:37:38.970Z",
+  "updatedAt": "2026-12-20T09:38:37.854Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,9 +16,9 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6802326290757668,
-      "buy": 2.8059270648592523,
-      "sell": 2.574028485019812,
+      "spot": 2.6766364365647233,
+      "buy": 2.803247822596829,
+      "sell": 2.5705747914883936,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -135,7 +135,7 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 268.19249822967896,
+      "spot": 268.1979869018024,
       "buy": 284.8756929799482,
       "sell": 257.5707069024015,
       "recommendation": "BUY"
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.793616005483539,
-      "buy": 10.182174506630469,
-      "sell": 9.40554524408555,
+      "spot": 9.820592034023077,
+      "buy": 10.287219821443447,
+      "sell": 9.431475260908957,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
