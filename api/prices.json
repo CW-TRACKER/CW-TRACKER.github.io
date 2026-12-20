@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T09:06:40.938Z",
+  "updatedAt": "2026-12-20T09:08:41.634Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,16 +16,16 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.680779124400553,
-      "buy": 2.8051545659936017,
-      "sell": 2.572323270843753,
+      "spot": 2.674810602941131,
+      "buy": 2.8013356204250193,
+      "sell": 2.5688213064467162,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.93586972976525,
-      "buy": 13.531112105714996,
-      "sell": 12.423286098425951,
+      "spot": 13.17684937312453,
+      "buy": 13.740016419856333,
+      "sell": 12.654728543888856,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -94,8 +94,8 @@
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 105.4661449724445,
-      "buy": 108.86935250756405,
-      "sell": 101.28908403261377,
+      "buy": 109.09536777486242,
+      "sell": 100.23142043471194,
       "recommendation": "BUY"
     },
     "SEAWATER": {
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.6289538159818,
+      "spot": 127.615548429131,
       "buy": 135.56315030600805,
       "sell": 122.55894735922712,
       "recommendation": "BUY"
@@ -276,8 +276,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.958167910844564,
-      "buy": 10.43134761143693,
-      "sell": 9.5636002036133,
+      "buy": 10.435672520487177,
+      "sell": 9.567564933357547,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
