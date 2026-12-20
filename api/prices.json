@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T13:32:37.677Z",
+  "updatedAt": "2026-12-20T13:33:36.913Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003710735794803865,
+      "spot": 0.003709258090727622,
       "buy": 0.0038648255129453734,
       "sell": 0.003562278738937753,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.025033354137747,
+      "spot": 8.025413315780726,
       "buy": 8.405104315188659,
       "sell": 7.70740732976984,
       "recommendation": "BUY"
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 47.248247975678346,
-      "buy": 50.200209175338,
-      "sell": 45.376203471069395,
+      "buy": 50.29009975212283,
+      "sell": 45.45744407101866,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
