@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T05:11:38.821Z",
+  "updatedAt": "2026-12-20T05:12:40.579Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,13 +10,13 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003741425841838974,
-      "buy": 0.003918395366300051,
-      "sell": 0.003593171843136019,
+      "buy": 0.003941169638528535,
+      "sell": 0.003614055885645494,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6671668206423274,
+      "spot": 2.6671370415203777,
       "buy": 2.793299071760466,
       "sell": 2.5614518095805665,
       "recommendation": "HOLD"
@@ -87,8 +87,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.31213166381765,
-      "buy": 90.29304964574118,
-      "sell": 82.89357797553139,
+      "buy": 89.8681219146886,
+      "sell": 82.28653008782688,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 49.91814356194956,
+      "spot": 49.65354554141089,
       "buy": 52.75617744449938,
       "sell": 47.686204058611516,
       "recommendation": "BUY"
