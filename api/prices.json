@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T18:30:39.090Z",
+  "updatedAt": "2026-12-20T18:31:35.004Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -58,9 +58,9 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2903381347844396,
-      "buy": 0.30218710474490856,
-      "sell": 0.2788334869522186,
+      "spot": 0.2905712722890431,
+      "buy": 0.3043195789665922,
+      "sell": 0.2790574346214086,
       "recommendation": "BUY"
     },
     "COPPER": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.95757711047386,
+      "spot": 22.6260709913025,
       "buy": 24.036158822142458,
       "sell": 21.7295533004251,
       "recommendation": "BUY"
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.2164763983023603,
+      "spot": 1.1993930017941277,
       "buy": 1.2739888010635791,
       "sell": 1.1518674849825632,
       "recommendation": "SELL"
