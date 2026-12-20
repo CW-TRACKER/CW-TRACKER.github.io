@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T10:22:39.098Z",
+  "updatedAt": "2026-12-20T10:23:39.079Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003731012995037121,
+      "spot": 0.003747125095235619,
       "buy": 0.003924364194526133,
       "sell": 0.003598645263617462,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.825873316460713,
+      "spot": 7.824508586101432,
       "buy": 8.112826665509921,
       "sell": 7.514463252187717,
       "recommendation": "BUY"
@@ -79,14 +79,14 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.7608008335884,
+      "spot": 36.760245782698384,
       "buy": 38.499282924676564,
       "sell": 35.30362421330619,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.58434673283737,
+      "spot": 85.33387864815832,
       "buy": 89.50475146966566,
       "sell": 81.95406171594237,
       "recommendation": "BUY"
@@ -102,7 +102,7 @@
       "symbol": "SEAWATER",
       "spot": 14.0657093973341,
       "buy": 14.538697524421938,
-      "sell": 13.508689837713954,
+      "sell": 13.326979607825264,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 61.3150147887193,
+      "spot": 61.2971379791552,
       "buy": 65.117317870275,
       "sell": 58.86834891286614,
       "recommendation": "BUY"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 48.38282830479784,
-      "buy": 51.39461351128063,
-      "sell": 46.46570572381065,
+      "buy": 51.37434795365103,
+      "sell": 46.447384433400465,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -142,16 +142,16 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.99132258726067,
-      "buy": 135.9623484707209,
-      "sell": 122.91983219581616,
+      "spot": 127.96439967630239,
+      "buy": 135.93374730802094,
+      "sell": 122.89397605290458,
       "recommendation": "BUY"
     },
     "GLASS": {
       "symbol": "GLASS",
       "spot": 542.6059980514217,
-      "buy": 568.4770445831739,
-      "sell": 521.1057422747574,
+      "buy": 572.4663694322737,
+      "sell": 521.3446575389651,
       "recommendation": "BUY"
     },
     "GAS": {
