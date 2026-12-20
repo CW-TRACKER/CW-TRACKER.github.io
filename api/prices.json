@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-19T23:59:38.398Z",
+  "updatedAt": "2026-12-20T00:00:37.819Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00377863584046496,
+      "spot": 0.003752737559772062,
       "buy": 0.003930242128776774,
       "sell": 0.003604035334247278,
       "recommendation": "HOLD"
@@ -58,30 +58,30 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.29330775094192535,
-      "buy": 0.3071942502256325,
-      "sell": 0.281693455537893,
+      "spot": 0.29332435850363114,
+      "buy": 0.30720294718796254,
+      "sell": 0.28170143049273755,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.278725332038578,
+      "spot": 8.277834552747013,
       "buy": 8.636498199259151,
       "sell": 7.949826089715464,
       "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 13.915516889622323,
+      "spot": 13.864327087453278,
       "buy": 14.727501667655117,
       "sell": 13.314968091399788,
       "recommendation": "BUY"
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.06261978386037,
+      "spot": 37.0566321202714,
       "buy": 38.75088513770196,
-      "sell": 35.58828764357496,
+      "sell": 35.534341192967304,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 48.309977301785565,
+      "spot": 48.293385763685535,
       "buy": 51.29959939912525,
       "sell": 46.37980721314781,
       "recommendation": "BUY"
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.03691328939149,
+      "spot": 127.0507069712407,
       "buy": 134.96309944842727,
       "sell": 122.01648664962119,
       "recommendation": "BUY"
@@ -247,7 +247,7 @@
     },
     "NEST": {
       "symbol": "NEST",
-      "spot": 9.856440741701014,
+      "spot": 9.815152966375878,
       "buy": 10.427248737314997,
       "sell": 9.426249562040528,
       "recommendation": "BUY"
