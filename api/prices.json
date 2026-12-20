@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T08:48:41.997Z",
+  "updatedAt": "2026-12-20T08:49:44.162Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.242296698900885,
+      "spot": 8.21347946115027,
       "buy": 8.602040148040485,
       "sell": 7.888021058341345,
       "recommendation": "BUY"
@@ -93,7 +93,7 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 104.547309178893,
+      "spot": 102.63433414569471,
       "buy": 108.86935250756405,
       "sell": 98.5694023095065,
       "recommendation": "BUY"
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 267.85416440381204,
-      "buy": 284.5104864032575,
-      "sell": 257.2405082454968,
+      "buy": 284.57276800999733,
+      "sell": 257.2968196713388,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -366,9 +366,9 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 103.87709654696248,
-      "buy": 110.43516221337016,
-      "sell": 99.76209895859306,
+      "spot": 103.60168036558936,
+      "buy": 110.14222476361788,
+      "sell": 99.49759164325599,
       "recommendation": "SELL"
     },
     "PAINT": {
