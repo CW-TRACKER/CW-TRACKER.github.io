@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T09:23:40.879Z",
+  "updatedAt": "2026-12-20T09:24:39.548Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.17684937312453,
+      "spot": 13.139465716489552,
       "buy": 13.740016419856333,
       "sell": 12.618826164352253,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.25542688415651,
+      "spot": 8.243633817407737,
       "buy": 8.633621189576175,
       "sell": 7.916980552624337,
       "recommendation": "BUY"
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 66.77800259491224,
-      "buy": 70.94023002684978,
-      "sell": 64.1320493599553,
+      "buy": 71.20943790741751,
+      "sell": 64.37540227757937,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.615548429131,
+      "spot": 127.82410722234903,
       "buy": 135.78470966888568,
       "sell": 122.75924241499825,
       "recommendation": "BUY"
@@ -206,8 +206,8 @@
     "SULFUR": {
       "symbol": "SULFUR",
       "spot": 2604.0049337110013,
-      "buy": 2767.3132801150196,
-      "sell": 2500.837382999516,
+      "buy": 2764.527347855164,
+      "sell": 2498.320364428765,
       "recommendation": "BUY"
     },
     "PLASTICS": {
