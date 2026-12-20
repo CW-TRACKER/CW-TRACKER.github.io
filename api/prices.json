@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T19:02:34.777Z",
+  "updatedAt": "2026-12-20T19:03:36.973Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.162703642868607,
+      "spot": 8.155522178418387,
       "buy": 8.508127358393999,
       "sell": 7.832360495730945,
       "recommendation": "BUY"
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 1.0697702883772353,
-      "buy": 1.1363023518199944,
-      "sell": 1.027381003656808,
+      "buy": 1.0761735920407347,
+      "sell": 0.9730166756238856,
       "recommendation": "SELL"
     },
     "TILE": {
