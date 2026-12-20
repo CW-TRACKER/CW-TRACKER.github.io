@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T12:52:41.110Z",
+  "updatedAt": "2026-12-20T12:54:38.583Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.8210663741976141,
-      "buy": 0.8721277623762986,
-      "sell": 0.7885318631743913,
+      "buy": 0.8145306598909907,
+      "sell": 0.7364562128371517,
       "recommendation": "SELL"
     },
     "TILE": {
@@ -366,17 +366,17 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 95.57500448625457,
-      "buy": 101.60514941782444,
-      "sell": 91.7888443028058,
+      "spot": 94.4484878860659,
+      "buy": 109.13560653010737,
+      "sell": 98.5886639915356,
       "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
-      "spot": 1008.3892538005188,
-      "buy": 1076.2587567937867,
+      "spot": 943.6822761776756,
+      "buy": 1007.0378549286626,
       "sell": 906.3414058696003,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     }
   }
 }
