@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-20T04:56:39.303Z",
+  "updatedAt": "2026-12-20T04:59:39.150Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.11164202110375462,
-      "buy": 0.11602840495846564,
+      "buy": 0.11587460692779157,
       "sell": 0.10721821657857039,
       "recommendation": "HOLD"
     },
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1099.3019854256056,
-      "buy": 1167.8882025914968,
-      "sell": 1055.7449624247952,
+      "buy": 1166.915986420628,
+      "sell": 1054.8661937157592,
       "recommendation": "BUY"
     },
     "SULFUR": {
@@ -318,8 +318,8 @@
     "KEY": {
       "symbol": "KEY",
       "spot": 101.90300521746029,
-      "buy": 108.58392250755739,
-      "sell": 97.86898122382388,
+      "buy": 97.1183036804109,
+      "sell": 87.5497555275041,
       "recommendation": "BUY"
     },
     "CERAMICKEY": {
