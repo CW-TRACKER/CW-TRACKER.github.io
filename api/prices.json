@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T14:44:39.066Z",
+  "updatedAt": "2026-12-21T14:45:36.900Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,14 +9,14 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00358830095925387,
-      "buy": 0.0037499730644609745,
-      "sell": 0.003438728445304967,
+      "spot": 0.003580610121012223,
+      "buy": 0.003751078491183155,
+      "sell": 0.003439742122532412,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6253347587157796,
+      "spot": 2.624643871031965,
       "buy": 2.748795821147186,
       "sell": 2.5206424292272915,
       "recommendation": "HOLD"
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.087791872864632,
+      "spot": 6.086782216113919,
       "buy": 6.46517299809644,
       "sell": 5.845593696797556,
       "recommendation": "HOLD"
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.63302783022451,
-      "buy": 38.36604612465157,
-      "sell": 35.18144725575881,
+      "buy": 38.386685445015644,
+      "sell": 35.200373328638996,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -100,7 +100,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.840708328892768,
+      "spot": 13.841492351388512,
       "buy": 14.48311718229838,
       "sell": 13.293023310146944,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 63.35779940840677,
+      "spot": 63.235894566097784,
       "buy": 67.17706069089463,
       "sell": 60.73028753104385,
       "recommendation": "BUY"
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 49.53445376641435,
+      "spot": 50.06770983089793,
       "buy": 53.19628834659886,
       "sell": 48.08395934810565,
       "recommendation": "BUY"
