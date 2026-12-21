@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T22:25:37.067Z",
+  "updatedAt": "2026-12-21T22:26:37.669Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003593704592522433,
-      "buy": 0.0037636869048375855,
-      "sell": 0.00345130404838344,
+      "spot": 0.003593677002148753,
+      "buy": 0.0037636580094384635,
+      "sell": 0.003451277551278313,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.11357763255715,
+      "spot": 37.109138269041765,
       "buy": 38.86330086680532,
       "sell": 35.63869188011133,
       "recommendation": "BUY"
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1056.5145863301498,
-      "buy": 1122.4265322669498,
-      "sell": 1014.6528510979738,
+      "buy": 1123.3006514710542,
+      "sell": 1015.4429565610887,
       "recommendation": "BUY"
     },
     "SULFUR": {
