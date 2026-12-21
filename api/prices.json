@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T16:51:37.453Z",
+  "updatedAt": "2026-12-21T16:52:38.564Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,28 +16,28 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.616864802664811,
+      "spot": 2.616763959761775,
       "buy": 2.740329825111319,
       "sell": 2.513074692420892,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.0279450724732,
+      "spot": 13.026639422019345,
       "buy": 13.61702187257044,
       "sell": 12.510459043682967,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.171860474617111,
+      "spot": 6.171691057006622,
       "buy": 6.555360421937971,
       "sell": 5.927138029615229,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006682081892137787,
+      "spot": 0.006676190338694908,
       "buy": 0.007091200552446688,
       "sell": 0.006411646300362102,
       "recommendation": "HOLD"
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010721731603042706,
-      "buy": 0.011388223271965734,
-      "sell": 0.010296882989578886,
+      "buy": 0.011387997816853904,
+      "sell": 0.010296679139966987,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -59,15 +59,15 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2880908669955908,
-      "buy": 0.3017217957653521,
-      "sell": 0.27667531476167306,
+      "buy": 0.3017387273280376,
+      "sell": 0.2766908406968232,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.995723183310688,
-      "buy": 8.374009130453553,
-      "sell": 7.678893660689594,
+      "buy": 8.338804315234082,
+      "sell": 7.646508976154547,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -87,8 +87,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.04046740712714,
-      "buy": 90.24643750838456,
-      "sell": 82.63267103526164,
+      "buy": 90.11378487943708,
+      "sell": 82.51130031343362,
       "recommendation": "BUY"
     },
     "BOLTS": {
