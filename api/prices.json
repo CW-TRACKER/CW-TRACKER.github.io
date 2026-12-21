@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T00:33:36.504Z",
+  "updatedAt": "2026-12-21T00:34:38.596Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,23 +9,23 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003723576410486308,
+      "spot": 0.003764168820342232,
       "buy": 0.0039248335008713565,
       "sell": 0.003615013630918768,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6298062534205946,
-      "buy": 2.7511514359848777,
-      "sell": 2.5228025227438535,
+      "spot": 2.6280912436411517,
+      "buy": 2.752406266860669,
+      "sell": 2.523953199837922,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.225379031836495,
-      "buy": 13.851978820889553,
-      "sell": 12.701335280272406,
+      "buy": 13.867950222347659,
+      "sell": 12.716588683257832,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.029971004998881,
+      "spot": 8.03359042873826,
       "buy": 8.413668341507378,
       "sell": 7.71526042618059,
       "recommendation": "BUY"
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.6594591627132941,
-      "buy": 0.7004685335448992,
-      "sell": 0.6333282690729501,
+      "buy": 0.7021831714044889,
+      "sell": 0.6348785409184199,
       "recommendation": "BUY"
     },
     "TILE": {
@@ -366,7 +366,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 98.14075570482524,
+      "spot": 98.37963824796836,
       "buy": 104.58807138972153,
       "sell": 94.48238875922885,
       "recommendation": "HOLD"
@@ -376,7 +376,7 @@
       "spot": 988.2102975944002,
       "buy": 1054.670374044465,
       "sell": 949.1087651903472,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     }
   }
 }
