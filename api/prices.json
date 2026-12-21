@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T01:34:40.548Z",
+  "updatedAt": "2026-12-21T01:35:36.995Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,7 +24,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.352293014848485,
-      "buy": 13.7076160077123,
+      "buy": 13.70853651654025,
       "sell": 12.823214872012331,
       "recommendation": "HOLD"
     },
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.008904853902020522,
+      "spot": 0.008898959208283114,
       "buy": 0.009452142872143151,
       "sell": 0.008546337955560653,
       "recommendation": "HOLD"
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 62.24318342651681,
-      "buy": 66.122399460435,
-      "sell": 59.77690986632409,
+      "buy": 66.15260331204807,
+      "sell": 59.80421313834898,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -192,7 +192,7 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1389.5294405082873,
-      "buy": 1467.1851084566886,
+      "buy": 1467.2836372290055,
       "sell": 1334.4737675342558,
       "recommendation": "BUY"
     },
