@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T00:42:39.680Z",
+  "updatedAt": "2026-12-21T00:43:39.105Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -44,14 +44,14 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.011001284253862664,
+      "spot": 0.011001138808880912,
       "buy": 0.011684999168164083,
       "sell": 0.010565218684774448,
       "recommendation": "HOLD"
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.10729213069576689,
+      "spot": 0.10724249746808638,
       "buy": 0.11231593799719963,
       "sell": 0.10299302344888148,
       "recommendation": "HOLD"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.38719010293143,
+      "spot": 36.36767592326519,
       "buy": 38.08814008029725,
       "sell": 34.92660988391334,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 62.233516438033476,
+      "spot": 62.24318342651681,
       "buy": 66.122399460435,
       "sell": 59.77690986632409,
       "recommendation": "BUY"
