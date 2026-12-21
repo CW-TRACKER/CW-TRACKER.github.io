@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T01:14:35.614Z",
+  "updatedAt": "2026-12-21T01:15:36.108Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003743001714263509,
-      "buy": 0.003920045777502264,
-      "sell": 0.003594685271615591,
+      "buy": 0.003918202360493701,
+      "sell": 0.003592994856675091,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.053393909996373,
-      "buy": 8.423915577835176,
-      "sell": 7.734279043399186,
+      "buy": 8.4188567166506,
+      "sell": 7.720018096047275,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -192,7 +192,7 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1390.2495392686121,
-      "buy": 1466.50071351139,
+      "buy": 1466.5647005709666,
       "sell": 1335.1653358260887,
       "recommendation": "BUY"
     },
@@ -345,9 +345,9 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.03063629564799421,
-      "buy": 0.032540752328941096,
-      "sell": 0.029422332685844325,
+      "spot": 0.029931093517104383,
+      "buy": 0.03179171217280729,
+      "sell": 0.02874507418070931,
       "recommendation": "BUY"
     },
     "BRICK": {
@@ -369,7 +369,7 @@
       "spot": 98.5502728585436,
       "buy": 104.7695549365113,
       "sell": 94.64626468965537,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "PAINT": {
       "symbol": "PAINT",
