@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T16:40:45.521Z",
+  "updatedAt": "2026-12-21T16:41:39.457Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6248198633043702,
+      "spot": 2.6248318266104103,
       "buy": 2.7489926676992518,
       "sell": 2.5208229370736306,
       "recommendation": "HOLD"
@@ -37,9 +37,9 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006682715013996098,
-      "buy": 0.007098130819540244,
-      "sell": 0.00641791243541011,
+      "spot": 0.006682775492023086,
+      "buy": 0.0070981950570480085,
+      "sell": 0.006417970516995331,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 49.49471837914405,
+      "spot": 49.51935095812829,
       "buy": 52.6019471622214,
       "sell": 47.55719548522926,
       "recommendation": "BUY"
