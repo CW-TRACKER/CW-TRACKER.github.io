@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T08:12:35.639Z",
+  "updatedAt": "2026-12-21T08:14:44.998Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.04859598242459,
+      "spot": 85.05861907009911,
       "buy": 89.0204539275481,
-      "sell": 81.67854655772335,
+      "sell": 81.68817248075933,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -248,8 +248,8 @@
     "NEST": {
       "symbol": "NEST",
       "spot": 9.476831129853013,
-      "buy": 10.06779546505454,
-      "sell": 9.101332599038999,
+      "buy": 9.900356861268751,
+      "sell": 8.949980974387628,
       "recommendation": "BUY"
     },
     "WETNEST": {
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.770124438393424,
-      "buy": 23.12680251862087,
-      "sell": 20.907521360581843,
+      "buy": 22.22057964718779,
+      "sell": 20.088318462849465,
       "recommendation": "BUY"
     },
     "ARTICLE": {
