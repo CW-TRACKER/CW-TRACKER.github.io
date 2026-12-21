@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T18:50:38.398Z",
+  "updatedAt": "2026-12-21T18:51:46.074Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6435602181992994,
-      "buy": 2.7686069795656367,
-      "sell": 2.538809216913404,
+      "buy": 2.7650533568672673,
+      "sell": 2.53555055291238,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -72,7 +72,7 @@
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 12.957310354233766,
+      "spot": 12.951821399358495,
       "buy": 13.758142974590234,
       "sell": 12.438618988386704,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.87578703126359,
+      "spot": 58.92811219936729,
       "buy": 62.600465304385956,
       "sell": 56.593189463233436,
       "recommendation": "BUY"
