@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T08:55:34.215Z",
+  "updatedAt": "2026-12-21T08:57:38.245Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,8 +9,8 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003700234382447957,
-      "buy": 0.0038760591253353734,
+      "spot": 0.003701001658792202,
+      "buy": 0.0038734651798724563,
       "sell": 0.003554349468417596,
       "recommendation": "HOLD"
     },
@@ -226,9 +226,9 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 7211.488105733981,
-      "buy": 7757.770346210961,
-      "sell": 6926.821145838427,
+      "spot": 7206.904323658329,
+      "buy": 7752.807906584553,
+      "sell": 6922.41795974777,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
