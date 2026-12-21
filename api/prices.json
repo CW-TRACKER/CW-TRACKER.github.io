@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T19:29:38.115Z",
+  "updatedAt": "2026-12-21T19:30:36.748Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.752968854022974,
-      "buy": 38.49166171493056,
-      "sell": 35.29663563198839,
+      "spot": 36.758264602020574,
+      "buy": 38.49720801173325,
+      "sell": 35.3017215366565,
       "recommendation": "BUY"
     },
     "SCREWS": {
