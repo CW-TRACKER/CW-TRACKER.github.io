@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T20:02:40.251Z",
+  "updatedAt": "2026-12-21T20:03:35.561Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.1022131027791878,
-      "buy": 0.10536803990604938,
+      "buy": 0.10525597858515424,
       "sell": 0.09816291783334767,
       "recommendation": "HOLD"
     },
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.77076426364718,
-      "buy": 38.51029904881362,
-      "sell": 35.31372590080797,
+      "spot": 36.772354021805384,
+      "buy": 38.52584298484683,
+      "sell": 35.32797955137625,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.8049307006895295,
+      "spot": 0.9393203923530208,
       "buy": 0.9977376223655138,
       "sell": 0.9021001204584337,
       "recommendation": "SELL"
