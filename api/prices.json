@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T04:10:36.200Z",
+  "updatedAt": "2026-12-21T04:11:37.228Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,9 +30,9 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.1008760459956575,
-      "buy": 6.480143008033439,
-      "sell": 5.859129059455622,
+      "spot": 6.100415599554299,
+      "buy": 6.479653936725042,
+      "sell": 5.858686858178829,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.619158919220965,
+      "spot": 36.617835635898075,
       "buy": 38.35013516792831,
       "sell": 35.16685705017118,
       "recommendation": "BUY"
