@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T13:45:43.393Z",
+  "updatedAt": "2026-12-21T13:46:36.637Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,23 +16,23 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6463546403870977,
-      "buy": 2.771533587993285,
-      "sell": 2.541492910236776,
+      "spot": 2.645530750957004,
+      "buy": 2.770670725623515,
+      "sell": 2.540701667391507,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.36966768242751,
       "buy": 13.727770519569624,
-      "sell": 12.83990108101709,
+      "sell": 12.82474996258197,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
       "spot": 6.1423374036090745,
-      "buy": 6.524181920612461,
-      "sell": 5.8989475130893405,
+      "buy": 6.521088336913588,
+      "sell": 5.896150402285129,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.004173314564548,
+      "spot": 8.004848532714844,
       "buy": 8.38356625991825,
       "sell": 7.687657419850601,
       "recommendation": "BUY"
