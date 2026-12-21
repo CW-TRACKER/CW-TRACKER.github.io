@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T11:04:35.770Z",
+  "updatedAt": "2026-12-21T11:05:39.064Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,8 +30,8 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.182599327553509,
-      "buy": 6.566946834222147,
+      "spot": 6.179312348895252,
+      "buy": 6.563455511762244,
       "sell": 5.9344573282403115,
       "recommendation": "HOLD"
     },
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.085311632490251,
-      "buy": 8.467823049866771,
-      "sell": 7.764932029488101,
+      "buy": 8.445064617588208,
+      "sell": 7.74406280529652,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.03978015709943,
+      "spot": 85.03823259002748,
       "buy": 88.59595239788123,
-      "sell": 81.67008005929151,
+      "sell": 81.66859381453229,
       "recommendation": "BUY"
     },
     "BOLTS": {
