@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T03:21:35.273Z",
+  "updatedAt": "2026-12-21T03:22:36.305Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.43305880167886,
+      "spot": 36.43153477490706,
       "buy": 38.15502017472256,
       "sell": 34.98793833677787,
       "recommendation": "BUY"
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 126.2305001269545,
+      "spot": 126.24791170194854,
       "buy": 134.1102622975478,
       "sell": 121.2455005914935,
       "recommendation": "BUY"
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 40.887957236963736,
-      "buy": 43.44164376440779,
-      "sell": 39.26790663164884,
+      "buy": 44.05017786943535,
+      "sell": 39.81789898094822,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
