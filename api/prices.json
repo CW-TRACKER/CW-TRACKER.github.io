@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T19:07:36.042Z",
+  "updatedAt": "2026-12-21T19:08:35.535Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -38,13 +38,13 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006631885017413037,
-      "buy": 0.007044141089711945,
-      "sell": 0.006369096577390842,
+      "buy": 0.007038531817951698,
+      "sell": 0.006364024845824042,
       "recommendation": "HOLD"
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010667461087248427,
+      "spot": 0.010667461087291788,
       "buy": 0.011330579154627948,
       "sell": 0.010244762943003648,
       "recommendation": "HOLD"
@@ -52,7 +52,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.1022131027791878,
-      "buy": 0.10449351850110208,
+      "buy": 0.10449463549474367,
       "sell": 0.09816291783334767,
       "recommendation": "HOLD"
     },
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.74775389960321,
-      "buy": 38.48620003416038,
-      "sell": 35.29162731946309,
+      "buy": 38.47111334876693,
+      "sell": 35.27779296357373,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -114,10 +114,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 147.82012736559972,
-      "buy": 162.31437713339096,
-      "sell": 146.52979488066273,
-      "recommendation": "BUY"
+      "spot": 157.55798827271596,
+      "buy": 167.62240462610484,
+      "sell": 151.3177865223924,
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -170,7 +170,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1213.7780330739613,
+      "spot": 1214.0681732894657,
       "buy": 1289.8446476137426,
       "sell": 1165.964170559403,
       "recommendation": "BUY"
@@ -306,7 +306,7 @@
       "spot": 362.08351534454886,
       "buy": 385.04809811285736,
       "sell": 347.7410835473203,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
