@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T20:17:39.624Z",
+  "updatedAt": "2026-12-21T20:18:37.133Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,22 +10,22 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.00357035263116107,
-      "buy": 0.003739230395054957,
-      "sell": 0.003428877408487715,
+      "buy": 0.00373985219856235,
+      "sell": 0.003429447602823309,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6500108702824794,
-      "buy": 2.775362770746812,
-      "sell": 2.545004262172803,
+      "buy": 2.7752330473228497,
+      "sell": 2.5448853060861696,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.11142525535425,
       "buy": 13.726357599629825,
-      "sell": 12.591885239109837,
+      "sell": 12.591770853396966,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -247,7 +247,7 @@
     },
     "NEST": {
       "symbol": "NEST",
-      "spot": 9.533819441302272,
+      "spot": 9.555152367212196,
       "buy": 10.151008456089249,
       "sell": 9.176550617024182,
       "recommendation": "BUY"
@@ -282,9 +282,9 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 55.7360798299947,
-      "buy": 59.21985341478253,
-      "sell": 53.52775204215997,
+      "spot": 55.47580703416702,
+      "buy": 58.943267935333076,
+      "sell": 53.27779105604414,
       "recommendation": "HOLD"
     },
     "STEAMWRAP": {
