@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T15:00:39.412Z",
+  "updatedAt": "2026-12-21T15:01:38.613Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.083021162036638,
+      "spot": 6.082819447931073,
       "buy": 6.460963874006826,
       "sell": 5.841787953083289,
       "recommendation": "HOLD"
@@ -44,7 +44,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010753831819436548,
+      "spot": 0.010754522635619043,
       "buy": 0.011423052683485532,
       "sell": 0.010328374677495386,
       "recommendation": "HOLD"
@@ -59,13 +59,13 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2883609866524285,
-      "buy": 0.30200469803155655,
-      "sell": 0.27693473099515453,
+      "buy": 0.30222098615315723,
+      "sell": 0.2771330632677231,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.07486507653766,
+      "spot": 8.071479336812349,
       "buy": 8.453336291307952,
       "sell": 7.7516478362936905,
       "recommendation": "BUY"
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 49.33095074257964,
+      "spot": 49.371811574064424,
       "buy": 52.44521694964507,
       "sell": 47.415502131289294,
       "recommendation": "BUY"
