@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T23:28:36.074Z",
+  "updatedAt": "2026-12-21T23:29:36.593Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -87,8 +87,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.54502565019499,
-      "buy": 89.72638572184728,
-      "sell": 82.15684772926211,
+      "buy": 90.32373088633568,
+      "sell": 83.28355870087685,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.625229826845335,
+      "spot": 0.6399149702725128,
       "buy": 0.6797087324014923,
       "sell": 0.6145585075058431,
       "recommendation": "BUY"
