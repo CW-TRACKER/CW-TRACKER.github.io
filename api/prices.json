@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T02:05:35.801Z",
+  "updatedAt": "2026-12-21T02:06:35.428Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,7 +24,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.28541074517709,
-      "buy": 13.613995344574315,
+      "buy": 13.579913355163013,
       "sell": 12.758980579219632,
       "recommendation": "HOLD"
     },
@@ -73,8 +73,8 @@
     "WIRE": {
       "symbol": "WIRE",
       "spot": 13.146332670449278,
-      "buy": 13.964772759327483,
-      "sell": 12.625423055883958,
+      "buy": 13.95881378312975,
+      "sell": 12.620035834140225,
       "recommendation": "BUY"
     },
     "STEEL": {
