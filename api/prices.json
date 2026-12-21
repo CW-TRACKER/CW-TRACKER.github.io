@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T11:50:39.677Z",
+  "updatedAt": "2026-12-21T11:51:40.661Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -88,7 +88,7 @@
       "symbol": "SCREWS",
       "spot": 85.035427732381,
       "buy": 88.59595239788123,
-      "sell": 81.66590009931112,
+      "sell": 81.66487838012473,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -276,8 +276,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.91547117331456,
-      "buy": 10.386617451427558,
-      "sell": 9.522595165649147,
+      "buy": 10.39035133816916,
+      "sell": 9.526534421263367,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -346,8 +346,8 @@
     "BEAM": {
       "symbol": "BEAM",
       "spot": 0.027689886068734352,
-      "buy": 0.02941118287374048,
-      "sell": 0.02659267455057062,
+      "buy": 0.03145394646625659,
+      "sell": 0.028439677070013346,
       "recommendation": "BUY"
     },
     "BRICK": {
@@ -367,8 +367,8 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 96.28536861153982,
-      "buy": 102.36066538791052,
-      "sell": 92.47107141129256,
+      "buy": 102.18627124052958,
+      "sell": 92.31359466766608,
       "recommendation": "HOLD"
     },
     "PAINT": {
