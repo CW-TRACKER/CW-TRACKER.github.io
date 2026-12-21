@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T03:45:36.490Z",
+  "updatedAt": "2026-12-21T03:47:39.604Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -121,9 +121,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 61.80053227469524,
-      "buy": 65.77177647661432,
-      "sell": 59.45995830919297,
+      "spot": 61.91315540317524,
+      "buy": 65.80174037971038,
+      "sell": 59.4870446919163,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -150,7 +150,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 549.0305450147739,
-      "buy": 577.5024524641028,
+      "buy": 577.6388000449142,
       "sell": 527.3212676792065,
       "recommendation": "BUY"
     },
