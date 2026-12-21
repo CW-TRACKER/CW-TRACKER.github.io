@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T10:29:37.709Z",
+  "updatedAt": "2026-12-21T10:30:35.514Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,30 +9,30 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003710529605789384,
+      "spot": 0.003697434342629775,
       "buy": 0.0038723230750186237,
       "sell": 0.003550923507157592,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.66319481769027,
+      "spot": 2.6603031407205417,
       "buy": 2.7861419027383834,
       "sell": 2.5548887018182675,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.48511522605601,
-      "buy": 13.756525479933964,
+      "spot": 13.461686201102866,
+      "buy": 13.740883103556762,
       "sell": 12.928273432909123,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.184979331475527,
-      "buy": 6.568875741469609,
-      "sell": 5.939358111383078,
+      "spot": 6.184415337682289,
+      "buy": 6.566979271366366,
+      "sell": 5.937643389091084,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.83461147121272,
-      "buy": 38.57716695223116,
-      "sell": 35.375043171036566,
+      "buy": 38.57772337690469,
+      "sell": 35.37555340749032,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.91547117331456,
-      "buy": 10.322825624017593,
+      "buy": 10.323950242087474,
       "sell": 9.522595165649147,
       "recommendation": "BUY"
     },
@@ -359,7 +359,7 @@
     },
     "TILE": {
       "symbol": "TILE",
-      "spot": 192.003163060978,
+      "spot": 192.96313565062883,
       "buy": 200.82995885695212,
       "sell": 185.31848713479914,
       "recommendation": "BUY"
