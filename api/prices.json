@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T15:16:39.121Z",
+  "updatedAt": "2026-12-21T15:17:41.242Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003619319365144147,
+      "spot": 0.003619756025644452,
       "buy": 0.003790970571471267,
       "sell": 0.003476323193471699,
       "recommendation": "HOLD"
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.079519625838211,
+      "spot": 6.08046883153658,
       "buy": 6.45846712536471,
       "sell": 5.839530479732568,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.088168740464708,
+      "spot": 8.090064841679467,
       "buy": 8.472801152998773,
       "sell": 7.769496893530876,
       "recommendation": "BUY"
@@ -171,8 +171,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1174.5518041004752,
-      "buy": 1249.4911787858694,
-      "sell": 1128.0318153793114,
+      "buy": 1253.3762245333646,
+      "sell": 1131.5365302489874,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -192,8 +192,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1396.333292705182,
-      "buy": 1483.3432524117875,
-      "sell": 1341.0059487702808,
+      "buy": 1483.5544957672655,
+      "sell": 1341.1969084667708,
       "recommendation": "BUY"
     },
     "ACID": {
