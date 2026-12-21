@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T20:11:38.893Z",
+  "updatedAt": "2026-12-21T20:13:35.184Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.11840107971738,
+      "spot": 13.11142525535425,
       "buy": 13.726357599629825,
       "sell": 12.591885239109837,
       "recommendation": "HOLD"
@@ -58,16 +58,16 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.28721199402738445,
+      "spot": 0.2881990943131272,
       "buy": 0.30080133276716997,
-      "sell": 0.2758312669136554,
+      "sell": 0.2767792059509065,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.019750858299162,
+      "spot": 8.019136880857829,
       "buy": 8.366300382593833,
-      "sell": 7.701379594904495,
+      "sell": 7.69506265444232,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -87,7 +87,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.49977247729824,
-      "buy": 90.31637796501272,
+      "buy": 90.31319371842561,
       "sell": 83.07378862581872,
       "recommendation": "BUY"
     },
@@ -170,7 +170,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1214.35841754962,
+      "spot": 1214.648765904178,
       "buy": 1290.4615514975674,
       "sell": 1166.521759665821,
       "recommendation": "BUY"
@@ -282,9 +282,9 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 50.77667060234448,
-      "buy": 53.94966610773038,
-      "sell": 48.76483143930014,
+      "spot": 50.85519182425128,
+      "buy": 54.03310689984518,
+      "sell": 48.84024169034214,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
