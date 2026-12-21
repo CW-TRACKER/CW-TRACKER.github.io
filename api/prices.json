@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T21:41:35.800Z",
+  "updatedAt": "2026-12-21T21:42:39.314Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -192,8 +192,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1402.7342469548207,
-      "buy": 1490.1435538035016,
-      "sell": 1347.153281473147,
+      "buy": 1495.6885298283248,
+      "sell": 1352.1658236588637,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -367,8 +367,8 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 133.09710601664864,
-      "buy": 141.51696858482,
-      "sell": 127.82477546716129,
+      "buy": 137.04678676067357,
+      "sell": 123.78910828875529,
       "recommendation": "SELL"
     },
     "PAINT": {
