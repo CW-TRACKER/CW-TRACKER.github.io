@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T04:30:34.532Z",
+  "updatedAt": "2026-12-21T04:31:34.182Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,7 +24,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.332308453409587,
-      "buy": 13.628915274448648,
+      "buy": 13.938682412628975,
       "sell": 12.804015945758488,
       "recommendation": "HOLD"
     },
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.23544239831833,
-      "buy": 89.40142629932697,
-      "sell": 81.85952334234754,
+      "spot": 85.04463687408037,
+      "buy": 89.00990224160643,
+      "sell": 81.67474432896411,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 62.03551155663543,
-      "buy": 65.90176807865974,
-      "sell": 59.577466431320325,
+      "buy": 65.98195454973637,
+      "sell": 59.6499523442964,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.709592765378074,
-      "buy": 10.131646803496505,
-      "sell": 9.3248739293966,
+      "spot": 9.613745827347886,
+      "buy": 10.070523357949032,
+      "sell": 9.232824575089452,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.050845277219963,
+      "spot": 22.07611862200489,
       "buy": 23.451889822078382,
       "sell": 21.201391330821952,
       "recommendation": "BUY"
