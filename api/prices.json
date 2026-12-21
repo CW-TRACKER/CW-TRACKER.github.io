@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T04:11:37.228Z",
+  "updatedAt": "2026-12-21T04:13:35.725Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,8 +24,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.30525783320578,
-      "buy": 13.934967578500762,
-      "sell": 12.77804123587831,
+      "buy": 13.938682412628975,
+      "sell": 12.78144760762163,
       "recommendation": "HOLD"
     },
     "DUST": {
