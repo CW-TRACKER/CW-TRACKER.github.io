@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-21T05:07:36.907Z",
+  "updatedAt": "2026-12-21T05:09:36.286Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -107,9 +107,9 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 82.52618465078581,
-      "buy": 86.44872298742183,
-      "sell": 79.25630255253076,
+      "spot": 82.69034199084003,
+      "buy": 86.62070183929431,
+      "sell": 79.41395580865694,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -282,9 +282,9 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 43.12934103712319,
-      "buy": 45.82335664345577,
-      "sell": 41.42048682483285,
+      "spot": 43.21542538208229,
+      "buy": 45.9148311060652,
+      "sell": 41.50316051472523,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
