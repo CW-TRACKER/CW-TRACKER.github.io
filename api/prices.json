@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T09:48:38.589Z",
+  "updatedAt": "2026-12-22T09:49:37.262Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,7 +10,7 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003631801671365353,
-      "buy": 0.003787112287840727,
+      "buy": 0.0037873604948614244,
       "sell": 0.003487891530482625,
       "recommendation": "HOLD"
     },
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.62379142765377,
+      "spot": 85.13199784964026,
       "buy": 88.70786951678274,
-      "sell": 81.7586436277031,
+      "sell": 81.76269225627095,
       "recommendation": "BUY"
     },
     "BOLTS": {
