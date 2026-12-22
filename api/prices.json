@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T22:08:39.581Z",
+  "updatedAt": "2026-12-22T22:09:38.712Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -108,7 +108,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 83.81454203111421,
-      "buy": 87.19883536000044,
+      "buy": 87.200207339944,
       "sell": 80.49396283364067,
       "recommendation": "BUY"
     },
@@ -135,7 +135,7 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 269.79311958860114,
+      "spot": 269.95334399194155,
       "buy": 286.74022481189223,
       "sell": 259.25650860930114,
       "recommendation": "BUY"
