@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T19:02:38.641Z",
+  "updatedAt": "2026-12-22T19:03:34.895Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.471750051767462,
+      "spot": 7.407388079043549,
       "buy": 7.8678781418295545,
       "sell": 7.113870629813793,
       "recommendation": "HOLD"
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.025993771640932,
-      "buy": 8.405711807563495,
-      "sell": 7.707964780270462,
+      "spot": 8.024761223274625,
+      "buy": 8.4044209392763,
+      "sell": 7.7067810714000995,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -108,7 +108,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.09292303387556,
-      "buy": 85.85969082942711,
+      "buy": 85.87867093681638,
       "sell": 78.83999879042729,
       "recommendation": "BUY"
     },
@@ -150,7 +150,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 545.6965766576169,
-      "buy": 573.7899112223245,
+      "buy": 573.8799291462643,
       "sell": 524.118989158063,
       "recommendation": "BUY"
     },
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 58.23146355983826,
+      "spot": 58.17571892817341,
       "buy": 61.81241277246694,
       "sell": 55.87073466884149,
       "recommendation": "HOLD"
