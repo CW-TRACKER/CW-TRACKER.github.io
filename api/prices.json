@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T13:40:34.651Z",
+  "updatedAt": "2026-12-22T13:41:35.175Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,9 +30,9 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.350300556101212,
-      "buy": 6.745073663020127,
-      "sell": 6.098670137396892,
+      "spot": 6.348149512808997,
+      "buy": 6.742788894235102,
+      "sell": 6.096604329072776,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -101,8 +101,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.927617485925937,
-      "buy": 14.59196616545109,
-      "sell": 13.375799393962861,
+      "buy": 14.6143203226322,
+      "sell": 13.396286576508233,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -248,8 +248,8 @@
     "NEST": {
       "symbol": "NEST",
       "spot": 9.806673197679899,
-      "buy": 10.418239304462832,
-      "sell": 9.418105775634064,
+      "buy": 10.36150840855668,
+      "sell": 9.366825688478649,
       "recommendation": "BUY"
     },
     "WETNEST": {
@@ -276,8 +276,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 9.988395411157947,
-      "buy": 10.4630016366615,
-      "sell": 9.592629902216492,
+      "buy": 10.552083184967742,
+      "sell": 9.752913236995514,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
