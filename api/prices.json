@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T15:19:37.834Z",
+  "updatedAt": "2026-12-22T15:20:39.403Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003526906101532307,
-      "buy": 0.003693728840300112,
-      "sell": 0.003387152447554233,
+      "buy": 0.0036837072807351825,
+      "sell": 0.003380074303996429,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -24,8 +24,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.105870432652658,
-      "buy": 13.716884138696521,
-      "sell": 12.58656204849946,
+      "buy": 13.715831659451897,
+      "sell": 12.576502057131961,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.261531015617791,
+      "spot": 8.260994549456694,
       "buy": 8.627785424362143,
       "sell": 7.933653366737623,
       "recommendation": "HOLD"
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 269.57727289785026,
-      "buy": 286.3407638945497,
-      "sell": 258.8953391947101,
+      "buy": 286.160791843846,
+      "sell": 258.73261889250347,
       "recommendation": "BUY"
     },
     "OXYGEN": {
