@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T22:03:35.188Z",
+  "updatedAt": "2026-12-22T22:06:25.020Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,7 +17,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.651866305530569,
-      "buy": 2.765963305941464,
+      "buy": 2.7669062901502337,
       "sell": 2.5467861758754746,
       "recommendation": "HOLD"
     },
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.067817341103638,
-      "buy": 7.507196943504388,
-      "sell": 6.787755361742783,
+      "buy": 7.507222216567118,
+      "sell": 6.7877782127595605,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -80,15 +80,15 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.607176106135476,
-      "buy": 38.32005268268477,
+      "buy": 38.31336003094074,
       "sell": 35.15664088168269,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.13685337826156,
-      "buy": 89.00628628979335,
-      "sell": 81.76330675611113,
+      "spot": 86.67222860655514,
+      "buy": 89.90007702444109,
+      "sell": 83.23941587683687,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -226,9 +226,9 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 7741.593068960598,
-      "buy": 8331.147763151892,
-      "sell": 7436.03485604977,
+      "spot": 7747.979902737295,
+      "buy": 8338.066131529602,
+      "sell": 7442.17009830398,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
