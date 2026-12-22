@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T13:42:36.199Z",
+  "updatedAt": "2026-12-22T13:43:36.022Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003557887324436228,
+      "spot": 0.003555942803933994,
       "buy": 0.003704972606341082,
-      "sell": 0.003416906039291899,
+      "sell": 0.003415038570414494,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -38,8 +38,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006644046130634463,
-      "buy": 0.0070570581712183795,
-      "sell": 0.006380775806511166,
+      "buy": 0.007081522339830565,
+      "sell": 0.00640289555778943,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -67,7 +67,7 @@
       "symbol": "COPPER",
       "spot": 8.253022278268961,
       "buy": 8.585237351320446,
-      "sell": 7.9259969957445815,
+      "sell": 7.919041120539629,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.311889227837185,
+      "spot": 58.22906117659171,
       "buy": 61.85779574929901,
       "sell": 55.92183649731164,
       "recommendation": "BUY"
@@ -149,7 +149,7 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 553.7270506119532,
+      "spot": 543.7835313520144,
       "buy": 571.5020433317089,
       "sell": 522.2366174692553,
       "recommendation": "BUY"
