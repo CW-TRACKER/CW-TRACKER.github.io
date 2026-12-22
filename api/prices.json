@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T14:07:36.527Z",
+  "updatedAt": "2026-12-22T14:08:38.027Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00356035143117824,
-      "buy": 0.003728756134921638,
-      "sell": 0.003419272506017155,
+      "spot": 0.003559743685485257,
+      "buy": 0.0037281196428413086,
+      "sell": 0.00341868884224718,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -23,14 +23,14 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.934207915592342,
-      "buy": 13.543272980089244,
-      "sell": 12.421690133480162,
+      "spot": 13.191502850024591,
+      "buy": 13.738251288681312,
+      "sell": 12.668801396500951,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.3687933920615105,
+      "spot": 7.367095912184533,
       "buy": 7.5736824807485075,
       "sell": 7.075175037594421,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.211316603383946,
+      "spot": 8.21464019166267,
       "buy": 8.603255688863603,
       "sell": 7.889135793851262,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.22906117659171,
+      "spot": 58.17644652701411,
       "buy": 61.80189815461337,
       "sell": 55.87130656518491,
       "recommendation": "BUY"
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.504138886106734,
+      "spot": 10.660513938997367,
       "buy": 10.926851969775381,
-      "sell": 10.087913796560407,
+      "sell": 10.23809251966863,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
