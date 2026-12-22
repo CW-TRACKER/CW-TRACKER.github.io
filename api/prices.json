@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T18:59:35.217Z",
+  "updatedAt": "2026-12-22T19:00:36.334Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 57.4868799928169,
+      "spot": 57.53710586027241,
       "buy": 61.12262010691495,
       "sell": 55.257297588396256,
       "recommendation": "BUY"
