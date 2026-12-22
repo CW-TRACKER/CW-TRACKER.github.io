@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T15:05:42.052Z",
+  "updatedAt": "2026-12-22T15:06:39.669Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,27 +10,27 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003532367072273296,
-      "buy": 0.0036994481151012646,
-      "sell": 0.003392397027330298,
+      "buy": 0.003693728840300112,
+      "sell": 0.003387152447554233,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6459638062076225,
+      "spot": 2.645734306332363,
       "buy": 2.770883909901782,
       "sell": 2.540897156893478,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.919665434889676,
+      "spot": 12.929384816142173,
       "buy": 13.494088257275928,
-      "sell": 12.417058149230188,
+      "sell": 12.416913238240332,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.80666843601779,
+      "spot": 7.804935768958665,
       "buy": 8.290140661820653,
       "sell": 7.495665517265845,
       "recommendation": "HOLD"
@@ -44,7 +44,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.01060182286015828,
+      "spot": 0.010588534355758168,
       "buy": 0.011246746124794324,
       "sell": 0.010168963683192691,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.23538020979726,
+      "spot": 8.261531015617791,
       "buy": 8.627785424362143,
       "sell": 7.934168575497837,
       "recommendation": "HOLD"
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.72248782511541,
-      "buy": 38.459738588526996,
-      "sell": 35.267362409910035,
+      "buy": 38.47410499238528,
+      "sell": 35.28053627408002,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -269,8 +269,8 @@
     "DYNONEST": {
       "symbol": "DYNONEST",
       "spot": 972.5406221995407,
-      "buy": 1054.261541685134,
-      "sell": 934.2380692693171,
+      "buy": 1171.7524223561754,
+      "sell": 1037.225831561543,
       "recommendation": "BUY"
     },
     "PAPERWRAP": {
