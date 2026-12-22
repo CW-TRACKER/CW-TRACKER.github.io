@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T13:55:35.460Z",
+  "updatedAt": "2026-12-22T13:56:39.380Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,15 +10,15 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003556600873253896,
-      "buy": 0.0037248281755083283,
-      "sell": 0.003415670563950091,
+      "buy": 0.003726677494269016,
+      "sell": 0.003417366390800279,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
       "spot": 2.610951366496237,
-      "buy": 2.7340970952513417,
-      "sell": 2.5074924231483005,
+      "buy": 2.7347185791098996,
+      "sell": 2.5077336298248816,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -31,15 +31,15 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.343264840841266,
-      "buy": 6.737600553273938,
-      "sell": 6.091913211953996,
+      "buy": 7.217519695627498,
+      "sell": 6.525839343049612,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006631667869401466,
-      "buy": 0.007043910443169469,
-      "sell": 0.006368888033868905,
+      "buy": 0.007041751648661735,
+      "sell": 0.006366936118055403,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -51,10 +51,10 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.10079330044817207,
+      "spot": 0.10059306816527629,
       "buy": 0.10535191105328381,
-      "sell": 0.0967993660618267,
-      "recommendation": "HOLD"
+      "sell": 0.09660707687193104,
+      "recommendation": "BUY"
     },
     "SAND": {
       "symbol": "SAND",
@@ -80,7 +80,7 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.285426314193046,
-      "buy": 39.04818118662667,
+      "buy": 39.04160386297015,
       "sell": 35.80801609547153,
       "recommendation": "BUY"
     },
@@ -206,8 +206,8 @@
     "SULFUR": {
       "symbol": "SULFUR",
       "spot": 2600.3936584918533,
-      "buy": 2763.474530918294,
-      "sell": 2497.3691709891764,
+      "buy": 2573.384993985185,
+      "sell": 2315.094898018588,
       "recommendation": "BUY"
     },
     "PLASTICS": {
@@ -220,8 +220,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 8632.30126308535,
-      "buy": 9272.726926049356,
-      "sell": 8291.400889880259,
+      "buy": 7595.387519443878,
+      "sell": 6654.538850618871,
       "recommendation": "BUY"
     },
     "ENERGY": {
