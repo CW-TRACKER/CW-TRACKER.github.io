@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T14:26:37.593Z",
+  "updatedAt": "2026-12-22T14:27:42.324Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.940164330040479,
+      "spot": 7.9396490494014555,
       "buy": 8.433209346556904,
       "sell": 7.625040573301927,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.20528415405354,
+      "spot": 8.205225794557554,
       "buy": 8.593395882549212,
       "sell": 7.880094440994428,
       "recommendation": "BUY"
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 107.54896474068846,
+      "spot": 107.73206211623452,
       "buy": 114.4477486758483,
       "sell": 103.46339022954709,
       "recommendation": "BUY"
@@ -240,9 +240,9 @@
     },
     "DYNAMITE": {
       "symbol": "DYNAMITE",
-      "spot": 28613.64585387536,
-      "buy": 30578.30839481218,
-      "sell": 27481.90877567231,
+      "spot": 28278.485621665026,
+      "buy": 30219.0510234417,
+      "sell": 27159.992870507514,
       "recommendation": "HOLD"
     },
     "NEST": {
