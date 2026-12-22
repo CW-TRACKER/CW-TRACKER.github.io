@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T08:36:36.863Z",
+  "updatedAt": "2026-12-22T08:37:41.337Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,7 +10,7 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003564668475334086,
-      "buy": 0.0037190021243247817,
+      "buy": 0.0037256856280697016,
       "sell": 0.003423418487085676,
       "recommendation": "HOLD"
     },
@@ -191,7 +191,7 @@
     },
     "OIL": {
       "symbol": "OIL",
-      "spot": 1407.3062995159369,
+      "spot": 1407.507486190241,
       "buy": 1495.2145913272957,
       "sell": 1351.737393257257,
       "recommendation": "BUY"
