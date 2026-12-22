@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T23:46:35.499Z",
+  "updatedAt": "2026-12-22T23:47:33.958Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 20.96383623595586,
+      "spot": 20.994166384910287,
       "buy": 22.302429268329778,
       "sell": 20.162308626077145,
       "recommendation": "BUY"
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6612126223877451,
+      "spot": 0.6610407484032249,
       "buy": 0.7021484910745609,
       "sell": 0.6348471850623048,
       "recommendation": "BUY"
