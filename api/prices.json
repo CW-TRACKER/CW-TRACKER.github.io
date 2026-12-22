@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T13:41:35.175Z",
+  "updatedAt": "2026-12-22T13:42:36.199Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.334570465364926,
-      "buy": 39.10077968938143,
-      "sell": 35.85519135499537,
+      "spot": 37.31700513365872,
+      "buy": 39.05056202731255,
+      "sell": 35.838343635727576,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -100,7 +100,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.927617485925937,
+      "spot": 13.948949815512762,
       "buy": 14.6143203226322,
       "sell": 13.396286576508233,
       "recommendation": "BUY"
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.311889227837185,
-      "buy": 61.94579195312837,
-      "sell": 56.00138270445873,
+      "buy": 61.85779574929901,
+      "sell": 55.92183649731164,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -150,8 +150,8 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 553.7270506119532,
-      "buy": 577.6317985705889,
-      "sell": 531.8322661557987,
+      "buy": 571.5020433317089,
+      "sell": 522.2366174692553,
       "recommendation": "BUY"
     },
     "GAS": {
@@ -247,7 +247,7 @@
     },
     "NEST": {
       "symbol": "NEST",
-      "spot": 9.806673197679899,
+      "spot": 9.753277484864084,
       "buy": 10.36150840855668,
       "sell": 9.366825688478649,
       "recommendation": "BUY"
@@ -275,7 +275,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 9.988395411157947,
+      "spot": 10.155291378013288,
       "buy": 10.552083184967742,
       "sell": 9.752913236995514,
       "recommendation": "BUY"
