@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T13:16:37.783Z",
+  "updatedAt": "2026-12-22T13:17:37.989Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003627233033682027,
+      "spot": 0.00359941650086427,
       "buy": 0.0037696689866028492,
       "sell": 0.003456789622358041,
       "recommendation": "HOLD"
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.930064367290989,
+      "spot": 12.968572732846619,
       "buy": 13.582995459812182,
       "sell": 12.4547045861796,
       "recommendation": "HOLD"
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.12549555168405,
+      "spot": 85.12404251221537,
       "buy": 89.13858005671693,
-      "sell": 81.75100352035646,
+      "sell": 81.74904993244691,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -101,8 +101,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.900879263703432,
-      "buy": 14.56394718494768,
-      "sell": 13.350120490306196,
+      "buy": 14.509991327673703,
+      "sell": 13.300670855167668,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.49351582527231,
+      "spot": 56.40102477042759,
       "buy": 59.91570040423883,
       "sell": 54.166231274509414,
       "recommendation": "BUY"
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 269.41248260291746,
-      "buy": 286.1657244341757,
-      "sell": 258.7370786549481,
+      "buy": 286.2390762204051,
+      "sell": 258.80339909085177,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -226,9 +226,9 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 7640.76021071804,
-      "buy": 8222.636273563283,
-      "sell": 7339.18184093859,
+      "spot": 7640.772656898052,
+      "buy": 8222.649755503713,
+      "sell": 7339.193796835429,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
