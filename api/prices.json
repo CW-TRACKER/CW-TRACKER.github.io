@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T04:21:36.032Z",
+  "updatedAt": "2026-12-22T04:22:35.400Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,16 +16,16 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6442985543634427,
-      "buy": 2.7693802416905995,
-      "sell": 2.53951829653736,
+      "spot": 2.6426736148991643,
+      "buy": 2.7676784367354252,
+      "sell": 2.5379577452326374,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.989062986846278,
       "buy": 13.543265849894453,
-      "sell": 12.474371573851002,
+      "sell": 12.472782854641451,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -143,8 +143,8 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 116.8637623149753,
-      "buy": 124.14953670276361,
-      "sell": 112.23327420544165,
+      "buy": 124.49032361557707,
+      "sell": 112.5413252763572,
       "recommendation": "BUY"
     },
     "GLASS": {
