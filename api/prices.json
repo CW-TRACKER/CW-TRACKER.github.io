@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T15:28:39.418Z",
+  "updatedAt": "2026-12-22T15:29:35.838Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6476020257182276,
+      "spot": 2.647768642638919,
       "buy": 2.7729992358893103,
       "sell": 2.5428508827074636,
       "recommendation": "HOLD"
@@ -44,14 +44,14 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010588534355758168,
+      "spot": 0.010582292521365949,
       "buy": 0.011240116281157881,
       "sell": 0.010162969181487132,
       "recommendation": "HOLD"
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.10024941008045947,
+      "spot": 0.10032819065489904,
       "buy": 0.10482775347518491,
       "sell": 0.09635268624311713,
       "recommendation": "BUY"
@@ -61,11 +61,11 @@
       "spot": 0.2858393188633208,
       "buy": 0.29654982949381997,
       "sell": 0.2745129365941068,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.3173131891016,
+      "spot": 8.302590282367493,
       "buy": 8.646362521652566,
       "sell": 7.973600874645587,
       "recommendation": "HOLD"
@@ -353,22 +353,22 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.6208010689313852,
-      "buy": 0.659405995686889,
-      "sell": 0.596201987037858,
+      "buy": 0.6739849151016504,
+      "sell": 0.6093833750869286,
       "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
       "spot": 179.90203620340398,
       "buy": 188.26839267665957,
-      "sell": 172.77478250146106,
+      "sell": 173.10609547013436,
       "recommendation": "BUY"
     },
     "NAIL": {
       "symbol": "NAIL",
       "spot": 93.88538404364051,
-      "buy": 99.80814892995807,
-      "sell": 90.16614868849942,
+      "buy": 99.98255658266639,
+      "sell": 90.3236400241679,
       "recommendation": "HOLD"
     },
     "PAINT": {
