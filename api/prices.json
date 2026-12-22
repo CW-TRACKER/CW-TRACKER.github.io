@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T05:16:37.029Z",
+  "updatedAt": "2026-12-22T05:17:35.559Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.313322410960524,
+      "spot": 6.31350134799705,
       "buy": 6.705986731693555,
       "sell": 6.063329095823513,
       "recommendation": "HOLD"
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1057.561014605764,
-      "buy": 1123.5383603045861,
-      "sell": 1015.657818598931,
+      "buy": 1124.7280370506085,
+      "sell": 1016.7331524050447,
       "recommendation": "BUY"
     },
     "SULFUR": {
