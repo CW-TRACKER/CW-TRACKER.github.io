@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T23:07:34.703Z",
+  "updatedAt": "2026-12-22T23:09:36.668Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.79635009321051,
+      "spot": 36.84945303858909,
       "buy": 38.59271069388338,
       "sell": 35.38929664322741,
       "recommendation": "BUY"
@@ -156,9 +156,9 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 243.7685532814725,
-      "buy": 259.0018350366695,
-      "sell": 234.11012343480877,
+      "spot": 244.52687658822936,
+      "buy": 259.80767125635606,
+      "sell": 234.8384023790124,
       "recommendation": "SELL"
     },
     "STONE": {
@@ -303,9 +303,9 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 381.60553358760296,
-      "buy": 405.4853965159268,
-      "sell": 366.4861931033949,
+      "spot": 380.7401097135948,
+      "buy": 404.5656375290785,
+      "sell": 365.6550556029898,
       "recommendation": "SELL"
     },
     "DIPLOMA": {
