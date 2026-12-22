@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T04:22:35.400Z",
+  "updatedAt": "2026-12-22T04:23:37.910Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.989062986846278,
+      "spot": 12.98740871724342,
       "buy": 13.543265849894453,
       "sell": 12.472782854641451,
       "recommendation": "HOLD"
@@ -142,7 +142,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 116.8637623149753,
+      "spot": 117.18452252680972,
       "buy": 124.49032361557707,
       "sell": 112.5413252763572,
       "recommendation": "BUY"
