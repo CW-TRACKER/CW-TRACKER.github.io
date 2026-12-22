@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T11:35:36.319Z",
+  "updatedAt": "2026-12-22T11:36:38.003Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -87,8 +87,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.12225796128244,
-      "buy": 89.24281821512403,
-      "sell": 81.74928968221674,
+      "buy": 89.91833635396694,
+      "sell": 82.33247402793373,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -184,7 +184,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 1004.3828171879042,
+      "spot": 1001.541600123758,
       "buy": 1065.3539335838293,
       "sell": 961.8729623161744,
       "recommendation": "BUY"
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1058.2481863127541,
-      "buy": 1124.2684790209819,
-      "sell": 1016.3177637192102,
+      "buy": 1124.506495149212,
+      "sell": 1016.5329034879844,
       "recommendation": "BUY"
     },
     "SULFUR": {
@@ -275,14 +275,14 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.149136554356529,
+      "spot": 10.151247234468757,
       "buy": 10.63360927297475,
       "sell": 9.749029327539898,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 48.98297852951194,
+      "spot": 48.93996945349781,
       "buy": 51.9978991241359,
       "sell": 47.00089955148144,
       "recommendation": "BUY"
