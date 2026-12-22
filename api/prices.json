@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T04:53:38.629Z",
+  "updatedAt": "2026-12-22T04:54:37.404Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6441006789228694,
-      "buy": 2.7691730060286974,
-      "sell": 2.539328261902994,
+      "buy": 2.7694259168197055,
+      "sell": 2.5395601805276877,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.053203294669958,
+      "spot": 8.045531058207324,
       "buy": 8.407429692704785,
       "sell": 7.726727743774225,
       "recommendation": "BUY"
