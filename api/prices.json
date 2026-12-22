@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T18:14:35.015Z",
+  "updatedAt": "2026-12-22T18:16:37.823Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,7 +80,7 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.683294496964585,
-      "buy": 38.39865287083959,
+      "buy": 38.38979174889646,
       "sell": 35.22974315657142,
       "recommendation": "BUY"
     },
@@ -115,8 +115,8 @@
     "SALT": {
       "symbol": "SALT",
       "spot": 148.8196454764987,
-      "buy": 158.3186916325602,
-      "sell": 142.92545175658748,
+      "buy": 169.1530621318096,
+      "sell": 152.92572487475476,
       "recommendation": "BUY"
     },
     "CERAMICS": {
@@ -296,9 +296,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 21.257648933130685,
-      "buy": 22.582351204676506,
-      "sell": 20.41535135974273,
+      "spot": 21.288619171018414,
+      "buy": 22.61525378418427,
+      "sell": 20.44509448232809,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -306,7 +306,7 @@
       "spot": 373.4503820497794,
       "buy": 396.81825306992744,
       "sell": 358.65413273208475,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
