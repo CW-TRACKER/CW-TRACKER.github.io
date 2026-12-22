@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T16:27:36.489Z",
+  "updatedAt": "2026-12-22T16:28:38.610Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 47.05340891281295,
-      "buy": 49.98238279379964,
-      "sell": 45.188962651863626,
+      "buy": 50.00253058808683,
+      "sell": 45.207177507006094,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -171,8 +171,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1218.7011463656584,
-      "buy": 1294.7673763261928,
-      "sell": 1170.4135818362752,
+      "buy": 1296.0087010401248,
+      "sell": 1171.5355534462503,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 10.842597065410027,
-      "buy": 11.344603600491071,
+      "buy": 11.34512184003136,
       "sell": 10.412987045821133,
       "recommendation": "BUY"
     },
