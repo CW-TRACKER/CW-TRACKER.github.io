@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T15:06:39.669Z",
+  "updatedAt": "2026-12-22T15:07:40.292Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003532367072273296,
+      "spot": 0.003526906101532307,
       "buy": 0.003693728840300112,
       "sell": 0.003387152447554233,
       "recommendation": "HOLD"
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.929384816142173,
+      "spot": 12.92923392613958,
       "buy": 13.494088257275928,
       "sell": 12.416913238240332,
       "recommendation": "HOLD"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.72248782511541,
+      "spot": 36.73620524007988,
       "buy": 38.47410499238528,
       "sell": 35.28053627408002,
       "recommendation": "BUY"
@@ -268,7 +268,7 @@
     },
     "DYNONEST": {
       "symbol": "DYNONEST",
-      "spot": 972.5406221995407,
+      "spot": 1079.7362851780263,
       "buy": 1171.7524223561754,
       "sell": 1037.225831561543,
       "recommendation": "BUY"
