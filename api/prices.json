@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T00:21:39.632Z",
+  "updatedAt": "2026-12-22T00:22:36.868Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00359384708585727,
+      "spot": 0.003592657942097166,
       "buy": 0.0037625907478180997,
       "sell": 0.003450298871481124,
       "recommendation": "HOLD"
@@ -17,15 +17,15 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6546614438552694,
-      "buy": 2.7802333332323075,
-      "sell": 2.549470556959033,
+      "buy": 2.7799979841074696,
+      "sell": 2.5492547423440164,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.160591979730425,
-      "buy": 13.829690467674785,
-      "sell": 12.680899111759311,
+      "spot": 13.204099698427672,
+      "buy": 13.819603268974836,
+      "sell": 12.671650168875775,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -44,14 +44,14 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010528268296844376,
+      "spot": 0.010509785458007539,
       "buy": 0.011163101983375567,
       "sell": 0.010093335210501164,
       "recommendation": "HOLD"
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.1007680381778159,
+      "spot": 0.10088764642446749,
       "buy": 0.10379306500070867,
       "sell": 0.09688997357901351,
       "recommendation": "HOLD"
@@ -61,13 +61,13 @@
       "spot": 0.2873386326651002,
       "buy": 0.30063250030489147,
       "sell": 0.2759528400923265,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.034252923791147,
-      "buy": 8.41331980501987,
-      "sell": 7.715896503639758,
+      "buy": 8.430072605657834,
+      "sell": 7.730315300245516,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -114,7 +114,7 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 156.3328180845503,
+      "spot": 155.84674821059025,
       "buy": 165.80039771254758,
       "sell": 149.6743050674405,
       "recommendation": "HOLD"
