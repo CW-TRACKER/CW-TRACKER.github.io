@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-22T18:49:34.734Z",
+  "updatedAt": "2026-12-22T18:50:37.866Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -67,7 +67,7 @@
       "symbol": "COPPER",
       "spot": 8.055609770549047,
       "buy": 8.431036867293365,
-      "sell": 7.7364070972810906,
+      "sell": 7.7343186292938375,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,7 +80,7 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.66757283855581,
-      "buy": 38.38979174889646,
+      "buy": 38.3905805449336,
       "sell": 35.21464445331885,
       "recommendation": "BUY"
     },
@@ -164,8 +164,8 @@
     "STONE": {
       "symbol": "STONE",
       "spot": 177.0923464133118,
-      "buy": 188.1548551471313,
-      "sell": 170.07566897171503,
+      "buy": 187.89327012591144,
+      "sell": 169.83925226166315,
       "recommendation": "BUY"
     },
     "STEAM": {
@@ -248,8 +248,8 @@
     "NEST": {
       "symbol": "NEST",
       "spot": 9.875937419928762,
-      "buy": 10.491829947548462,
-      "sell": 9.484625636598077,
+      "buy": 10.480325764487391,
+      "sell": 9.474226809939493,
       "recommendation": "BUY"
     },
     "WETNEST": {
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.288619171018414,
-      "buy": 22.61525378418427,
-      "sell": 20.44509448232809,
+      "buy": 22.593014461867565,
+      "sell": 20.4249906824731,
       "recommendation": "BUY"
     },
     "ARTICLE": {
