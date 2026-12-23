@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T14:37:35.876Z",
+  "updatedAt": "2026-12-23T14:38:38.005Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6346039496071505,
-      "buy": 2.759227047228746,
-      "sell": 2.530207840096801,
+      "buy": 2.755990445616441,
+      "sell": 2.52723988370008,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.88192324544323,
+      "spot": 6.882378678772286,
       "buy": 7.31022983821896,
       "sell": 6.609664694272228,
       "recommendation": "HOLD"
@@ -44,7 +44,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010402753288442541,
+      "spot": 0.01040586760459111,
       "buy": 0.011052724316197901,
       "sell": 0.009993535102007614,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.755220897172943,
+      "spot": 7.790333428911733,
       "buy": 8.027429417837762,
       "sell": 7.481642280243039,
       "recommendation": "BUY"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 46.74841099774654,
-      "buy": 49.65838648479974,
-      "sell": 44.89604984171,
+      "buy": 49.67833867396664,
+      "sell": 44.91408786465415,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -177,7 +177,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 576.2842506999589,
+      "spot": 581.4344266509673,
       "buy": 617.9185606774441,
       "sell": 558.3989157107272,
       "recommendation": "BUY"
@@ -198,7 +198,7 @@
     },
     "ACID": {
       "symbol": "ACID",
-      "spot": 1043.3451056098586,
+      "spot": 1041.4428982766337,
       "buy": 1106.412911913333,
       "sell": 1000.1783220699708,
       "recommendation": "BUY"
@@ -338,10 +338,10 @@
     },
     "DYNOKEY": {
       "symbol": "DYNOKEY",
-      "spot": 3109.948591177037,
+      "spot": 2922.5381159783856,
       "buy": 3324.7750505691156,
       "sell": 2809.050227359916,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "BEAM": {
       "symbol": "BEAM",
