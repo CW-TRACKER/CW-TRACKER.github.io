@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T21:18:38.121Z",
+  "updatedAt": "2026-12-23T21:19:38.356Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003444409786844367,
+      "spot": 0.003446401351922479,
       "buy": 0.0036094162198272717,
       "sell": 0.00330983769870532,
       "recommendation": "HOLD"
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010320530057052397,
-      "buy": 0.010962081956779694,
-      "sell": 0.009911579054774798,
+      "buy": 0.010962675982290273,
+      "sell": 0.009912116154461043,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 270.2282806390346,
-      "buy": 287.0322612087694,
-      "sell": 259.52055099241215,
+      "buy": 287.06174577173437,
+      "sell": 259.5472092250416,
       "recommendation": "BUY"
     },
     "OXYGEN": {
