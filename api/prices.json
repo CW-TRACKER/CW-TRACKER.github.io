@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T06:37:36.882Z",
+  "updatedAt": "2026-12-23T06:38:37.221Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.179622697586199,
-      "buy": 7.6259530194390015,
-      "sell": 6.8951304377111144,
+      "buy": 7.62378856969926,
+      "sell": 6.893173418257997,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.58442840789768,
-      "buy": 38.31514740081335,
-      "sell": 35.13477357926873,
+      "buy": 38.316842205951204,
+      "sell": 35.136327700492664,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -282,9 +282,9 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 52.87133398176669,
-      "buy": 56.17557601829922,
-      "sell": 50.77650543495777,
+      "spot": 52.82310461124662,
+      "buy": 56.12432447733759,
+      "sell": 50.73018688230374,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
