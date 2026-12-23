@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T01:56:38.027Z",
+  "updatedAt": "2026-12-23T01:57:36.224Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,23 +9,23 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003540332281709561,
+      "spot": 0.003555058677223666,
       "buy": 0.0037232130335651077,
       "sell": 0.003414189477437363,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6532146659355895,
+      "spot": 2.656325089628111,
       "buy": 2.781975675457427,
       "sell": 2.5510682808365863,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.127417931900874,
-      "buy": 13.86437437626766,
-      "sell": 12.713309758319628,
+      "spot": 13.251422784878937,
+      "buy": 13.878583883082648,
+      "sell": 12.726339375607864,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -59,13 +59,13 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2890304903087628,
-      "buy": 0.30223181371512403,
+      "buy": 0.3027057045000156,
       "sell": 0.2775777036838778,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.000796110316669,
+      "spot": 8.006465311397186,
       "buy": 8.385259328383977,
       "sell": 7.689210131573217,
       "recommendation": "BUY"
@@ -156,14 +156,14 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 235.09331403077823,
+      "spot": 235.23668626788034,
       "buy": 249.93544226082759,
       "sell": 225.91628486681063,
       "recommendation": "HOLD"
     },
     "STONE": {
       "symbol": "STONE",
-      "spot": 175.6698830498696,
+      "spot": 175.62120041671176,
       "buy": 186.5915875627,
       "sell": 168.6628095900742,
       "recommendation": "BUY"
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.6183117000404444,
-      "buy": 0.6567617952138155,
-      "sell": 0.5938112584250232,
+      "buy": 0.6789779166951292,
+      "sell": 0.6138977478013109,
       "recommendation": "BUY"
     },
     "TILE": {
