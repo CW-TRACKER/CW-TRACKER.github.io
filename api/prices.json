@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T09:03:38.797Z",
+  "updatedAt": "2026-12-23T09:04:37.165Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.075800761063126,
+      "spot": 7.075872263941229,
       "buy": 7.515752624919429,
       "sell": 6.795491108746484,
       "recommendation": "HOLD"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.74032202794698,
+      "spot": 58.80950775802751,
       "buy": 62.47441323353663,
       "sell": 56.47928388127343,
       "recommendation": "BUY"
@@ -143,8 +143,8 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 123.03662856043914,
-      "buy": 130.7078274189717,
-      "sell": 118.16155976753744,
+      "buy": 131.51764405370747,
+      "sell": 118.8935807728084,
       "recommendation": "BUY"
     },
     "GLASS": {
