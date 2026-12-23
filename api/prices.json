@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T05:48:37.255Z",
+  "updatedAt": "2026-12-23T05:49:38.534Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.200417883214629,
+      "spot": 7.192748715898874,
       "buy": 7.63989505684149,
       "sell": 6.907736338342469,
       "recommendation": "HOLD"
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 46.69400347449176,
-      "buy": 49.600589917062905,
-      "sell": 44.843798138674735,
+      "buy": 49.62847758421505,
+      "sell": 44.86901033008031,
       "recommendation": "BUY"
     },
     "LAVA": {
