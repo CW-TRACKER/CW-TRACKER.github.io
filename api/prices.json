@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T23:22:38.566Z",
+  "updatedAt": "2026-12-23T23:23:38.150Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -51,7 +51,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09736529642539525,
+      "spot": 0.09680189010671837,
       "buy": 0.10138136602098587,
       "sell": 0.09296612373814533,
       "recommendation": "BUY"
@@ -373,9 +373,9 @@
     },
     "PAINT": {
       "symbol": "PAINT",
-      "spot": 1002.1634026358405,
-      "buy": 1069.2933408297133,
-      "sell": 962.5067813630428,
+      "spot": 1000.0156800956069,
+      "buy": 1066.9965652353176,
+      "sell": 960.4439885606332,
       "recommendation": "HOLD"
     }
   }
