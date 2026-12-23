@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T13:05:37.590Z",
+  "updatedAt": "2026-12-23T13:06:35.792Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -25,12 +25,12 @@
       "symbol": "FIRE",
       "spot": 13.370279903563983,
       "buy": 13.941409808728093,
-      "sell": 12.840482778118885,
+      "sell": 12.875419963905712,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.94582850386955,
+      "spot": 6.934810793495257,
       "buy": 7.365921646175972,
       "sell": 6.660019190638756,
       "recommendation": "HOLD"
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.24948764518223,
+      "spot": 85.24230397369557,
       "buy": 89.210519241579,
-      "sell": 81.87147789257324,
+      "sell": 81.86457887391816,
       "recommendation": "BUY"
     },
     "BOLTS": {
