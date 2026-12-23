@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T04:44:37.415Z",
+  "updatedAt": "2026-12-23T04:45:37.142Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006610785775086745,
+      "spot": 0.006606867873539394,
       "buy": 0.007017568811252169,
       "sell": 0.006345070737821613,
       "recommendation": "HOLD"
@@ -255,8 +255,8 @@
     "WETNEST": {
       "symbol": "WETNEST",
       "spot": 201.08094654584394,
-      "buy": 214.44653529919827,
-      "sell": 193.12281207117746,
+      "buy": 213.60649362114046,
+      "sell": 192.36780629296788,
       "recommendation": "BUY"
     },
     "WARMNEST": {
@@ -366,7 +366,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 95.02333311889502,
+      "spot": 95.1067674158183,
       "buy": 101.10715248997286,
       "sell": 91.33915379168869,
       "recommendation": "SELL"
