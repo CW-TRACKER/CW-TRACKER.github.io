@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T05:25:34.897Z",
+  "updatedAt": "2026-12-23T05:28:35.219Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -44,9 +44,9 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010425071086065142,
-      "buy": 0.011073121537820965,
-      "sell": 0.010011977645531696,
+      "spot": 0.010424054401926371,
+      "buy": 0.011072041653856834,
+      "sell": 0.01001100124750174,
       "recommendation": "HOLD"
     },
     "CLAY": {
