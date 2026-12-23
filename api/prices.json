@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T08:21:37.865Z",
+  "updatedAt": "2026-12-23T08:22:36.510Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.091048624937248,
+      "spot": 7.085973688808632,
       "buy": 7.526482035371238,
       "sell": 6.805192265260309,
       "recommendation": "HOLD"
@@ -248,8 +248,8 @@
     "NEST": {
       "symbol": "NEST",
       "spot": 10.307650957957298,
-      "buy": 10.950511054730033,
-      "sell": 9.899233999566974,
+      "buy": 10.934160221776004,
+      "sell": 9.884454292482198,
       "recommendation": "BUY"
     },
     "WETNEST": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 11.357923954175957,
-      "buy": 11.86493688509046,
+      "buy": 11.897766997469937,
       "sell": 10.907896118296192,
       "recommendation": "BUY"
     },
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 20.58022502017481,
-      "buy": 21.862661750092105,
-      "sell": 19.76476862600329,
+      "buy": 21.847559514276423,
+      "sell": 19.75111652768296,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -324,14 +324,14 @@
     },
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
-      "spot": 241.76156468856485,
+      "spot": 232.4250493086597,
       "buy": 249.37320459902094,
       "sell": 223.24304157697057,
       "recommendation": "BUY"
     },
     "GLASSKEY": {
       "symbol": "GLASSKEY",
-      "spot": 1346.9460540219025,
+      "spot": 1277.4747888965196,
       "buy": 1394.1870948638589,
       "sell": 1227.2632260614341,
       "recommendation": "BUY"
