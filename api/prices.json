@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T06:09:38.113Z",
+  "updatedAt": "2026-12-23T06:10:40.836Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003505153716302215,
-      "buy": 0.0036709475666750597,
-      "sell": 0.003366262000586158,
+      "buy": 0.003664309149196193,
+      "sell": 0.003360174560728823,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.918245073372241,
+      "spot": 7.902080467883439,
       "buy": 8.27604623321507,
       "sell": 7.588962786729479,
       "recommendation": "BUY"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.58106938862373,
+      "spot": 36.580047162432535,
       "buy": 38.31055887297799,
       "sell": 35.130565940089845,
       "recommendation": "BUY"
@@ -108,8 +108,8 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.14874188588935,
-      "buy": 86.05329663541318,
-      "sell": 78.89381446357501,
+      "buy": 86.0722492997531,
+      "sell": 78.91118841320528,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.659559285958686,
+      "spot": 58.685436155032754,
       "buy": 62.34260006898733,
       "sell": 56.360128290188314,
       "recommendation": "BUY"
