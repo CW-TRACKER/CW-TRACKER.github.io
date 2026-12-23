@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T01:02:35.530Z",
+  "updatedAt": "2026-12-23T01:03:34.696Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003569651381937312,
-      "buy": 0.0037384959767234453,
-      "sell": 0.003428203946264349,
+      "buy": 0.003737923923424994,
+      "sell": 0.003427679372911904,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.932654098341594,
-      "buy": 62.60524343299681,
-      "sell": 56.59755087112479,
+      "buy": 62.57853912874456,
+      "sell": 56.57341089879644,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -277,7 +277,7 @@
       "symbol": "PAPERWRAP",
       "spot": 11.072990787362443,
       "buy": 11.588353150959259,
-      "sell": 10.63425231015299,
+      "sell": 10.630116887944181,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -296,9 +296,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 21.024562403285888,
-      "buy": 22.334721757119553,
-      "sell": 20.19150028061778,
+      "spot": 21.012818682028193,
+      "buy": 22.322245320220663,
+      "sell": 20.180221874020432,
       "recommendation": "BUY"
     },
     "ARTICLE": {
