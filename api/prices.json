@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T02:30:36.610Z",
+  "updatedAt": "2026-12-23T02:31:37.297Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003552780819499228,
-      "buy": 0.0037208274331101067,
-      "sell": 0.003412001879824969,
+      "spot": 0.003552756584188916,
+      "buy": 0.0037208020514689745,
+      "sell": 0.003411978604838826,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -79,16 +79,16 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.78867915571239,
+      "spot": 36.793452225680575,
       "buy": 38.534060408272495,
       "sell": 35.33551485528115,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.5344179439756,
-      "buy": 89.71525113727382,
-      "sell": 82.14666006630941,
+      "spot": 85.23728550876179,
+      "buy": 89.06071304840249,
+      "sell": 81.85975926555184,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6338789934811492,
+      "spot": 0.6351346149477094,
       "buy": 0.6746310503598331,
       "sell": 0.609967571882572,
       "recommendation": "BUY"
