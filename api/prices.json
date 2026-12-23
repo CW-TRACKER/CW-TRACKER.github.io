@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T08:29:34.571Z",
+  "updatedAt": "2026-12-23T08:30:47.044Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,7 +17,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6610840055022997,
-      "buy": 2.786959705246674,
+      "buy": 2.7747110109631365,
       "sell": 2.555638624865213,
       "recommendation": "HOLD"
     },
@@ -184,9 +184,9 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 1020.4916972153616,
-      "buy": 1085.5263436465123,
-      "sell": 980.0726592886481,
+      "spot": 1027.7128362347103,
+      "buy": 1093.2133673838825,
+      "sell": 987.0078514666519,
       "recommendation": "BUY"
     },
     "OIL": {
