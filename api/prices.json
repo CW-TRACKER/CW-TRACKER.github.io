@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T01:09:36.166Z",
+  "updatedAt": "2026-12-23T01:10:39.175Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.02830413224913,
-      "buy": 8.408131486440057,
-      "sell": 7.710183593276488,
+      "buy": 8.39952759871787,
+      "sell": 7.702293943860614,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.91619664186762,
-      "buy": 62.58775909264209,
-      "sell": 56.58174549814146,
+      "buy": 62.61543121338837,
+      "sell": 56.6067603501117,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -352,7 +352,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6129193808926349,
+      "spot": 0.6116556055975488,
       "buy": 0.649691711696634,
       "sell": 0.5874189091558825,
       "recommendation": "BUY"
