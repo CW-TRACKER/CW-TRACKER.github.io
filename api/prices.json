@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T17:52:37.733Z",
+  "updatedAt": "2026-12-23T17:53:38.302Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010486507518750089,
-      "buy": 0.011138377024693826,
-      "sell": 0.01007097965958258,
+      "buy": 0.01114519914663252,
+      "sell": 0.010077148013444658,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -241,8 +241,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 28567.917172247908,
-      "buy": 30529.290802794472,
-      "sell": 27437.987114490737,
+      "buy": 30535.800527288495,
+      "sell": 27443.82009809759,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 11.40198887515699,
-      "buy": 11.931630533549141,
+      "buy": 11.932748533766178,
       "sell": 10.95021492350222,
       "recommendation": "BUY"
     },
