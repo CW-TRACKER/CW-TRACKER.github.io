@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T22:53:41.622Z",
+  "updatedAt": "2026-12-23T22:54:35.141Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.701409497447578,
-      "buy": 14.313013104615102,
-      "sell": 13.124515825284051,
+      "spot": 13.666025391925444,
+      "buy": 14.295956871834798,
+      "sell": 13.108876191220874,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.81662628971,
-      "buy": 38.558329097489974,
-      "sell": 35.357770629759614,
+      "buy": 38.53578342083704,
+      "sell": 35.3370964442306,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -234,8 +234,8 @@
     "HYDROGEN": {
       "symbol": "HYDROGEN",
       "spot": 18749.786820669146,
-      "buy": 22109.100998173584,
-      "sell": 18029.186574282277,
+      "buy": 22024.800767606466,
+      "sell": 17938.635444707874,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -366,7 +366,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 85.89436388425544,
+      "spot": 84.72375839881943,
       "buy": 90.06464838703292,
       "sell": 81.36741358086118,
       "recommendation": "BUY"
