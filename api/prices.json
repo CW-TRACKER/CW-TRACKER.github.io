@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T22:38:35.673Z",
+  "updatedAt": "2026-12-23T22:39:35.363Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.803175521540574,
-      "buy": 38.544241956639965,
-      "sell": 35.344852846549095,
+      "spot": 36.80844827619067,
+      "buy": 38.54976417191001,
+      "sell": 35.349916668974224,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -93,7 +93,7 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 97.84558700472216,
+      "spot": 98.26759138765019,
       "buy": 102.22675215093928,
       "sell": 94.37556840178826,
       "recommendation": "BUY"
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 11.335205939973077,
-      "buy": 11.873947743473426,
-      "sell": 10.886078000194841,
+      "spot": 11.239661139673686,
+      "buy": 11.789214094532785,
+      "sell": 10.80840219677441,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
