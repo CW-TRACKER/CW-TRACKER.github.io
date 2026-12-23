@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T23:44:41.382Z",
+  "updatedAt": "2026-12-23T23:45:35.334Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.672924852025278,
+      "spot": 2.6726022219746235,
       "buy": 2.7981915410365623,
       "sell": 2.5667004324848186,
       "recommendation": "HOLD"
@@ -25,7 +25,7 @@
       "symbol": "FIRE",
       "spot": 13.50072004849149,
       "buy": 14.139175762068547,
-      "sell": 12.965754235468365,
+      "sell": 12.965651791611323,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -60,12 +60,12 @@
       "symbol": "SAND",
       "spot": 0.2873471124414653,
       "buy": 0.30090632754267077,
-      "sell": 0.2759609838573017,
+      "sell": 0.2759349502021031,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.8525840429978455,
+      "spot": 7.7208679286143225,
       "buy": 8.093065077225045,
       "sell": 7.415008585279745,
       "recommendation": "BUY"
@@ -80,9 +80,9 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.804232278110895,
-      "buy": 38.54534870968554,
-      "sell": 35.3458677292762,
-      "recommendation": "BUY"
+      "buy": 38.544492045133254,
+      "sell": 35.34508217547944,
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
@@ -296,9 +296,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.224867736060375,
-      "buy": 23.644810254139802,
-      "sell": 21.37578587815407,
+      "spot": 22.257708174287917,
+      "buy": 23.648331969174425,
+      "sell": 21.3789694062665,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -352,8 +352,8 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5754280281902796,
-      "buy": 0.613338118265251,
+      "spot": 0.5774306799790377,
+      "buy": 0.6134232834682746,
       "sell": 0.5546271346200397,
       "recommendation": "BUY"
     },
