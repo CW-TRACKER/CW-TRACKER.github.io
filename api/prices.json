@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T04:37:34.917Z",
+  "updatedAt": "2026-12-23T04:38:35.132Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.959819775434541,
-      "buy": 8.3363079800345,
-      "sell": 7.644414199005529,
+      "spot": 7.9572745494022294,
+      "buy": 8.333853065738861,
+      "sell": 7.641969826460219,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -135,9 +135,9 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 269.90142897466274,
-      "buy": 286.6850809283481,
-      "sell": 259.2066507055807,
+      "spot": 269.90447341169516,
+      "buy": 286.68831471482724,
+      "sell": 259.20957450791,
       "recommendation": "BUY"
     },
     "OXYGEN": {
