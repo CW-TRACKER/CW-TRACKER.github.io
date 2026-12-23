@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T00:19:35.673Z",
+  "updatedAt": "2026-12-23T00:20:36.334Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,15 +16,15 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6487021905640318,
-      "buy": 2.7739921857576384,
-      "sell": 2.5437474388344077,
+      "spot": 2.6493932006766845,
+      "buy": 2.774804447869148,
+      "sell": 2.5444922813555775,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.299968517890175,
-      "buy": 13.885547851917522,
+      "buy": 13.886651467398131,
       "sell": 12.772961507151443,
       "recommendation": "HOLD"
     },
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.773997301960975,
-      "buy": 38.51368504643191,
-      "sell": 35.31683083039681,
+      "buy": 38.51331243858697,
+      "sell": 35.31648915232939,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -107,7 +107,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 82.86572182494697,
+      "spot": 82.88404991619942,
       "buy": 86.82363932912587,
       "sell": 79.59998882610647,
       "recommendation": "BUY"
@@ -135,7 +135,7 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 269.75564800550586,
+      "spot": 269.7914651398861,
       "buy": 286.56827786848277,
       "sell": 259.10104414751567,
       "recommendation": "BUY"
@@ -254,7 +254,7 @@
     },
     "WETNEST": {
       "symbol": "WETNEST",
-      "spot": 201.87168156975156,
+      "spot": 201.08094654584394,
       "buy": 214.44653529919827,
       "sell": 193.12281207117746,
       "recommendation": "BUY"
@@ -282,14 +282,14 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 52.25400663953927,
+      "spot": 52.127783524962894,
       "buy": 55.385434094851576,
       "sell": 50.062414001689724,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 4052.8977336804737,
+      "spot": 4017.297691820827,
       "buy": 4458.745838454228,
       "sell": 3860.176647288132,
       "recommendation": "BUY"
@@ -366,7 +366,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 98.18755223339463,
+      "spot": 97.09775074804064,
       "buy": 103.22468829672603,
       "sell": 93.25127572080703,
       "recommendation": "SELL"
