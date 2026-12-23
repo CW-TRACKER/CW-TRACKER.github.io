@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T04:47:35.552Z",
+  "updatedAt": "2026-12-23T04:48:36.369Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003566587988323751,
+      "spot": 0.003566233389817257,
       "buy": 0.0037349163134812206,
       "sell": 0.003424921392081569,
       "recommendation": "HOLD"
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.176629635858207,
-      "buy": 7.622773884879916,
-      "sell": 6.892255975873072,
+      "buy": 7.6213263948925505,
+      "sell": 6.890947206251825,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.949227604214842,
+      "spot": 7.950179186763585,
       "buy": 8.32642182581738,
       "sell": 7.635155614515821,
       "recommendation": "BUY"
@@ -86,7 +86,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 86.03802301374985,
+      "spot": 86.44523948123384,
       "buy": 90.54091675221194,
       "sell": 83.02141501579368,
       "recommendation": "BUY"
@@ -101,7 +101,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.031386510138779,
-      "buy": 14.69541750485021,
+      "buy": 14.695442472161828,
       "sell": 13.475457284368307,
       "recommendation": "BUY"
     },
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 269.90447341169516,
-      "buy": 286.68831471482724,
-      "sell": 259.20957450791,
+      "buy": 286.67695239397733,
+      "sell": 259.1993013558673,
       "recommendation": "BUY"
     },
     "OXYGEN": {
