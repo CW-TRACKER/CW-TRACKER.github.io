@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T09:38:38.313Z",
+  "updatedAt": "2026-12-23T09:39:37.801Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,14 +16,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6487533482700334,
+      "spot": 2.6493598154805,
       "buy": 2.7746809187043806,
       "sell": 2.54437900539059,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.295432941513955,
+      "spot": 13.304293068501606,
       "buy": 13.933957140076732,
       "sell": 12.777114699513916,
       "recommendation": "HOLD"
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.0610586677045255,
-      "buy": 7.500018096803459,
-      "sell": 6.78126450037159,
+      "buy": 7.474195590584195,
+      "sell": 6.757916695908909,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.9124221931326915,
+      "spot": 7.918283806456608,
       "buy": 8.2930165969245,
       "sell": 7.604524074958439,
       "recommendation": "BUY"
@@ -79,7 +79,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.819054036653746,
+      "spot": 36.816473573693195,
       "buy": 38.5609511156622,
       "sell": 35.36017339378049,
       "recommendation": "BUY"
@@ -170,7 +170,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1217.6897270590528,
+      "spot": 1217.4084134875038,
       "buy": 1293.3937929463284,
       "sell": 1169.1720679813527,
       "recommendation": "BUY"
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 20.580737062151538,
-      "buy": 21.86320573822091,
-      "sell": 19.765260379623722,
+      "buy": 21.71287913155541,
+      "sell": 19.629368296846618,
       "recommendation": "BUY"
     },
     "ARTICLE": {
