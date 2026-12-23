@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T17:16:37.553Z",
+  "updatedAt": "2026-12-23T17:17:37.838Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003497241348129546,
+      "spot": 0.003481521666533796,
       "buy": 0.0036461977263335253,
       "sell": 0.003343566370855569,
       "recommendation": "HOLD"
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.763524285116326,
-      "buy": 38.50271477074339,
-      "sell": 35.306772785270724,
+      "buy": 38.49601719617455,
+      "sell": 35.30063116875285,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 57.80577159851344,
+      "spot": 57.87331233374217,
       "buy": 61.47980379305247,
       "sell": 55.58018275414969,
       "recommendation": "BUY"
