@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T13:37:33.255Z",
+  "updatedAt": "2026-12-23T13:38:36.290Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.643488306543825,
-      "buy": 2.7685316662297774,
-      "sell": 2.5387401547543256,
+      "buy": 2.768500637116363,
+      "sell": 2.5387117011273244,
       "recommendation": "HOLD"
     },
     "FIRE": {
