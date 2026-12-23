@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T21:16:38.338Z",
+  "updatedAt": "2026-12-23T21:17:35.319Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010320743889291136,
-      "buy": 0.01096230908140651,
-      "sell": 0.009911784413911112,
+      "buy": 0.010962081956779694,
+      "sell": 0.009911579054774798,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -59,8 +59,8 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2875854180137258,
-      "buy": 0.3011922497963189,
-      "sell": 0.2761898920298361,
+      "buy": 0.3001144822523549,
+      "sell": 0.27567921461469325,
       "recommendation": "HOLD"
     },
     "COPPER": {
