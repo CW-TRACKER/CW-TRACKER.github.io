@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T07:56:35.874Z",
+  "updatedAt": "2026-12-23T07:57:34.942Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,16 +9,16 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003537354261762849,
-      "buy": 0.0037046711987853242,
-      "sell": 0.003397186599436953,
+      "spot": 0.003539832507501504,
+      "buy": 0.0037072666656128525,
+      "sell": 0.003399566644688526,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6521396440523684,
-      "buy": 2.7775922431963904,
-      "sell": 2.5470486833695887,
+      "spot": 2.6519624846003977,
+      "buy": 2.777406703463053,
+      "sell": 2.546878543853617,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 11.209491694938887,
-      "buy": 11.742262831348485,
-      "sell": 10.765344903117759,
+      "spot": 11.357923954175957,
+      "buy": 11.897766997469937,
+      "sell": 10.907896118296192,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -310,7 +310,7 @@
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
-      "spot": 425.0416777545889,
+      "spot": 434.32254016292205,
       "buy": 462.3196675854358,
       "sell": 417.12371373505175,
       "recommendation": "BUY"
