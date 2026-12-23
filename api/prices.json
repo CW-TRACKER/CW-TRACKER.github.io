@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T18:17:35.726Z",
+  "updatedAt": "2026-12-23T18:18:33.917Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -30,7 +30,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.92738485001528,
+      "spot": 6.925964434242314,
       "buy": 7.356525229975267,
       "sell": 6.6515233667568054,
       "recommendation": "HOLD"
@@ -156,9 +156,9 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 220.8512179251047,
-      "buy": 234.58198277853552,
-      "sell": 212.04029708322875,
+      "spot": 220.85348509420166,
+      "buy": 234.65129642602548,
+      "sell": 212.1029410804618,
       "recommendation": "BUY"
     },
     "STONE": {
@@ -247,7 +247,7 @@
     },
     "NEST": {
       "symbol": "NEST",
-      "spot": 10.145951626843322,
+      "spot": 10.138433005156553,
       "buy": 10.770722340014629,
       "sell": 9.73672072667632,
       "recommendation": "BUY"
@@ -276,15 +276,15 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 11.40198887515699,
-      "buy": 11.932748533766178,
+      "buy": 11.899927292122923,
       "sell": 10.95021492350222,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 53.888267549070754,
-      "buy": 57.25608437315816,
-      "sell": 51.7531470507273,
+      "spot": 53.839054187572195,
+      "buy": 57.20378715372231,
+      "sell": 51.7058834918925,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
