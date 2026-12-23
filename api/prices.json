@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T10:40:33.917Z",
+  "updatedAt": "2026-12-23T10:41:34.784Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -25,7 +25,7 @@
       "symbol": "FIRE",
       "spot": 13.283810295065466,
       "buy": 13.898615484534828,
-      "sell": 12.75743952576769,
+      "sell": 12.756939612877785,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -44,7 +44,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010393092802016585,
+      "spot": 0.010393759168451177,
       "buy": 0.011039863187043473,
       "sell": 0.009981906462647547,
       "recommendation": "HOLD"
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.90266540850525,
-      "buy": 38.652067616328125,
-      "sell": 35.44372641039359,
+      "spot": 36.90612856619443,
+      "buy": 38.63850976728569,
+      "sell": 35.43129398408297,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -198,14 +198,14 @@
     },
     "ACID": {
       "symbol": "ACID",
-      "spot": 1040.0395499154788,
+      "spot": 1039.6183962660955,
       "buy": 1104.4743868213513,
       "sell": 998.4261091258809,
       "recommendation": "BUY"
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2460.248579989531,
+      "spot": 2435.886655111771,
       "buy": 2600.5966688287167,
       "sell": 2339.513328816248,
       "recommendation": "BUY"
