@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T09:42:37.383Z",
+  "updatedAt": "2026-12-23T09:43:37.130Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,14 +23,14 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.306775491188022,
+      "spot": 13.300591471127568,
       "buy": 13.930080302348587,
       "sell": 12.773559776164829,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.034580547478702,
+      "spot": 7.033098447747168,
       "buy": 7.470319645686599,
       "sell": 6.754412202454493,
       "recommendation": "HOLD"
@@ -51,7 +51,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.10058752811147952,
+      "spot": 0.10054394701899227,
       "buy": 0.10530046589801552,
       "sell": 0.09655990214445315,
       "recommendation": "HOLD"
@@ -66,7 +66,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.922097538011569,
-      "buy": 8.297010860992346,
+      "buy": 8.285049620796656,
       "sell": 7.6081866890366046,
       "recommendation": "BUY"
     },
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 53.22592279883263,
+      "spot": 53.177613767275425,
       "buy": 56.500899972309895,
       "sell": 51.07064894047414,
       "recommendation": "BUY"
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 20.439238457745137,
+      "spot": 20.436423385908668,
       "buy": 21.709888430413546,
       "sell": 19.62666476507086,
       "recommendation": "BUY"
