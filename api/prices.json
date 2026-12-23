@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T20:08:37.238Z",
+  "updatedAt": "2026-12-23T20:09:42.228Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -282,7 +282,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.00527237688349,
+      "spot": 53.93945583131138,
       "buy": 57.310480279773294,
       "sell": 51.80230728531123,
       "recommendation": "BUY"
