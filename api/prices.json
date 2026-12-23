@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T14:59:41.254Z",
+  "updatedAt": "2026-12-23T15:00:35.579Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -51,9 +51,9 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09784998491704261,
+      "spot": 0.0978450596977172,
       "buy": 0.10086939848300618,
-      "sell": 0.09397267940245536,
+      "sell": 0.09392065531722481,
       "recommendation": "BUY"
     },
     "SAND": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.901911700076329,
-      "buy": 8.275869476369364,
-      "sell": 7.588800706274408,
+      "buy": 8.282756049076687,
+      "sell": 7.595115476295573,
       "recommendation": "BUY"
     },
     "WIRE": {
