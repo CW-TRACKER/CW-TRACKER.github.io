@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T08:14:36.281Z",
+  "updatedAt": "2026-12-23T08:15:37.059Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.099249230621199,
-      "buy": 7.540582891392829,
-      "sell": 6.817941764526671,
+      "buy": 7.537023289228829,
+      "sell": 6.814723297149225,
       "recommendation": "HOLD"
     },
     "LUMBER": {
