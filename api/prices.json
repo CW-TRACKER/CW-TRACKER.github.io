@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T11:34:36.675Z",
+  "updatedAt": "2026-12-23T11:35:35.827Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003484581022875917,
-      "buy": 0.0036494017903190563,
-      "sell": 0.003346504500203106,
+      "buy": 0.0036466686010400945,
+      "sell": 0.003343998163354294,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.2743866002637,
-      "buy": 61.90590291859371,
-      "sell": 55.96536549856946,
+      "buy": 61.83591830395207,
+      "sell": 55.90210121113995,
       "recommendation": "BUY"
     },
     "ALGAE": {
