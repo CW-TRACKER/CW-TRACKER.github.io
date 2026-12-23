@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-23T08:26:34.544Z",
+  "updatedAt": "2026-12-23T08:27:35.746Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.218868717157362,
+      "spot": 13.254362037344869,
       "buy": 13.802290024834438,
-      "sell": 12.695071256319423,
+      "sell": 12.72915815454924,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -107,7 +107,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 81.41920729038345,
+      "spot": 81.34985587241864,
       "buy": 85.2163479956343,
       "sell": 78.12658115834574,
       "recommendation": "BUY"
@@ -303,10 +303,10 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 367.01736091847386,
-      "buy": 390.2980098947024,
-      "sell": 352.4795306396011,
-      "recommendation": "SELL"
+      "spot": 366.59262338034074,
+      "buy": 389.8460608266559,
+      "sell": 352.07161424653276,
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
