@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T09:22:40.421Z",
+  "updatedAt": "2026-12-24T09:23:37.346Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.614586151595645,
-      "buy": 14.259137490385504,
-      "sell": 13.075114827118776,
+      "spot": 13.595099590036934,
+      "buy": 14.238727966782513,
+      "sell": 13.056400406285944,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -66,7 +66,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.955370541792271,
-      "buy": 8.292389422106407,
+      "buy": 8.30773537832344,
       "sell": 7.64014125280932,
       "recommendation": "BUY"
     },
@@ -86,7 +86,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.59755830022476,
+      "spot": 85.0976044660014,
       "buy": 89.25674275455049,
       "sell": 81.72714351572708,
       "recommendation": "BUY"
@@ -345,14 +345,14 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.025690567622147047,
+      "spot": 0.025499970569552718,
       "buy": 0.027085134115165162,
       "sell": 0.024489534427779656,
       "recommendation": "BUY"
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5876966616867981,
+      "spot": 0.5870729423645858,
       "buy": 0.6235800914715484,
       "sell": 0.5638103245886241,
       "recommendation": "BUY"
