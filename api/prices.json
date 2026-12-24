@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T08:06:35.889Z",
+  "updatedAt": "2026-12-24T08:07:37.034Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -52,8 +52,8 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.10189173709470883,
-      "buy": 0.10508438239121307,
-      "sell": 0.09785428622051806,
+      "buy": 0.1050318927404942,
+      "sell": 0.09631362306229854,
       "recommendation": "HOLD"
     },
     "SAND": {
@@ -151,7 +151,7 @@
       "symbol": "GLASS",
       "spot": 546.0567947916863,
       "buy": 571.8206509830413,
-      "sell": 524.4198049132038,
+      "sell": 524.853134512978,
       "recommendation": "BUY"
     },
     "GAS": {
