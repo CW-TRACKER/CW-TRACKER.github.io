@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T19:57:33.919Z",
+  "updatedAt": "2026-12-24T19:59:36.833Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.76537494309007,
-      "buy": 14.417068276542873,
-      "sell": 13.219928723563305,
+      "spot": 13.760518377523953,
+      "buy": 14.411981682668793,
+      "sell": 13.215264595829204,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -45,13 +45,13 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010283540114658441,
-      "buy": 0.010922792619801818,
+      "buy": 0.010922665777294078,
       "sell": 0.009876054838840399,
       "recommendation": "HOLD"
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09971170285533064,
+      "spot": 0.09957428478680082,
       "buy": 0.10341353149312875,
       "sell": 0.09562866264795407,
       "recommendation": "HOLD"
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.140632808906172,
-      "buy": 12.672567707926534,
+      "buy": 12.684813114421425,
       "sell": 11.659593039162031,
       "recommendation": "BUY"
     },
