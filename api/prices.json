@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T02:13:34.195Z",
+  "updatedAt": "2026-12-24T02:16:37.003Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003378204248891045,
-      "buy": 0.003537993391860667,
-      "sell": 0.003244342905871087,
+      "spot": 0.003397950533796239,
+      "buy": 0.0035586736766089703,
+      "sell": 0.003263306744239919,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -331,9 +331,9 @@
     },
     "GLASSKEY": {
       "symbol": "GLASSKEY",
-      "spot": 1182.9285512138779,
-      "buy": 1289.674397229636,
-      "sell": 1136.4189839626708,
+      "spot": 1125.6116326159558,
+      "buy": 1226.3951695698217,
+      "sell": 1081.3471682748036,
       "recommendation": "BUY"
     },
     "DYNOKEY": {
@@ -341,7 +341,7 @@
       "spot": 2922.5381159783856,
       "buy": 3324.7750505691156,
       "sell": 2809.050227359916,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "BEAM": {
       "symbol": "BEAM",
