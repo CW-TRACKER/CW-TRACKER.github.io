@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T12:21:41.696Z",
+  "updatedAt": "2026-12-24T12:22:34.413Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -51,7 +51,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09916330396917442,
+      "spot": 0.09953881330700665,
       "buy": 0.1034179838775137,
       "sell": 0.0955945879707661,
       "recommendation": "HOLD"
@@ -61,7 +61,7 @@
       "spot": 0.28309039012885717,
       "buy": 0.29582301063452093,
       "sell": 0.27187293414980823,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
@@ -304,8 +304,8 @@
     "ARTICLE": {
       "symbol": "ARTICLE",
       "spot": 391.1892393630517,
-      "buy": 415.530520577279,
-      "sell": 375.688634617776,
+      "buy": 415.4609399510104,
+      "sell": 375.6257273064465,
       "recommendation": "SELL"
     },
     "DIPLOMA": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.53095509649301,
-      "buy": 0.5639719741238307,
-      "sell": 0.5099161277152606,
+      "buy": 0.6055425673649247,
+      "sell": 0.5475018518066602,
       "recommendation": "BUY"
     },
     "TILE": {
