@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T23:49:35.389Z",
+  "updatedAt": "2026-12-24T23:50:36.879Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,8 +10,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003452361596775306,
-      "buy": 0.00361565838413823,
-      "sell": 0.003315561768853389,
+      "buy": 0.003608145887129242,
+      "sell": 0.003308672802828018,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.183028647586229,
-      "buy": 7.6295706084832915,
-      "sell": 6.898401425998581,
+      "buy": 7.621610610699907,
+      "sell": 6.891204275365628,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -367,8 +367,8 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 85.72252166551769,
-      "buy": 91.12681425157646,
-      "sell": 82.32661564482046,
+      "buy": 89.24954737881546,
+      "sell": 80.63132181895496,
       "recommendation": "BUY"
     },
     "PAINT": {
