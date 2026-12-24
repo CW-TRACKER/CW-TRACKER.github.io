@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T15:38:38.690Z",
+  "updatedAt": "2026-12-24T15:39:35.129Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.711744854662584,
-      "buy": 40.54311759587553,
-      "sell": 37.17779547404228,
+      "buy": 40.53505929708616,
+      "sell": 37.170406090011525,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.721279585986316,
-      "buy": 62.408214865067805,
-      "sell": 56.41944232219094,
+      "buy": 62.48173041589078,
+      "sell": 56.48589841849454,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -178,8 +178,8 @@
     "FUEL": {
       "symbol": "FUEL",
       "spot": 564.6798537540125,
-      "buy": 600.1078606601747,
-      "sell": 542.3080784991857,
+      "buy": 597.2078450586324,
+      "sell": 539.6880803175413,
       "recommendation": "BUY"
     },
     "CEMENT": {
@@ -199,8 +199,8 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1044.3917424345798,
-      "buy": 1109.5456799288606,
-      "sell": 1003.0103252017651,
+      "buy": 1110.586460510146,
+      "sell": 1003.9510759449656,
       "recommendation": "BUY"
     },
     "SULFUR": {
