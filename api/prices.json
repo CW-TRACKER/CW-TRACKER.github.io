@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T03:03:34.874Z",
+  "updatedAt": "2026-12-24T03:04:37.396Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 39.27277673742348,
+      "spot": 39.233020899419664,
       "buy": 41.031446390745046,
-      "sell": 37.71659654475193,
+      "sell": 37.678416026385925,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -241,8 +241,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 26620.50706325147,
-      "buy": 28444.07216569909,
-      "sell": 25567.66616216829,
+      "buy": 28447.680406063253,
+      "sell": 25571.04452298062,
       "recommendation": "BUY"
     },
     "NEST": {
