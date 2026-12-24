@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T19:16:39.992Z",
+  "updatedAt": "2026-12-24T19:17:44.048Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003499358127465804,
+      "spot": 0.003517765145034955,
       "buy": 0.003672402150952877,
       "sell": 0.003378373701454668,
       "recommendation": "HOLD"
@@ -23,9 +23,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.746946609348456,
-      "buy": 14.397767096146444,
-      "sell": 13.202230598970706,
+      "spot": 13.780842905973874,
+      "buy": 14.433268870555946,
+      "sell": 13.234783779819551,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -37,7 +37,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006634996881644738,
+      "spot": 0.006635042818871362,
       "buy": 0.007047495188380742,
       "sell": 0.006372129250964291,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.928964221761524,
+      "spot": 7.924385360752652,
       "buy": 8.29940598252501,
       "sell": 7.610383846326671,
       "recommendation": "BUY"
@@ -136,8 +136,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 270.9321657461575,
-      "buy": 287.7799246373404,
-      "sell": 260.1965449101031,
+      "buy": 287.77421091344877,
+      "sell": 260.19137889238044,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -219,7 +219,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7818.422570054848,
+      "spot": 7822.924375668245,
       "buy": 8398.746976569098,
       "sell": 7513.937176136125,
       "recommendation": "BUY"
