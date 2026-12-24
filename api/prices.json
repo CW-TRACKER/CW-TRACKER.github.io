@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T09:15:35.537Z",
+  "updatedAt": "2026-12-24T09:16:39.243Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -67,7 +67,7 @@
       "symbol": "COPPER",
       "spot": 7.9712459728528655,
       "buy": 8.3277239943994,
-      "sell": 7.655387626708615,
+      "sell": 7.648470113735402,
       "recommendation": "BUY"
     },
     "WIRE": {
