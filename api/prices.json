@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T14:07:39.225Z",
+  "updatedAt": "2026-12-24T14:09:42.779Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -10,7 +10,7 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003486383608496806,
-      "buy": 0.003650853706339709,
+      "buy": 0.0036512896379922535,
       "sell": 0.003348235658365615,
       "recommendation": "HOLD"
     },
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.93230727870174,
-      "buy": 8.307702902906835,
-      "sell": 7.617991861660052,
+      "buy": 8.341473426054348,
+      "sell": 7.68675718619798,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -79,16 +79,16 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.57540777234243,
-      "buy": 40.40176146656622,
-      "sell": 37.04817323472187,
+      "spot": 38.57677443062647,
+      "buy": 40.37208380053195,
+      "sell": 37.020959094143244,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.79081854323,
+      "spot": 84.79451438107189,
       "buy": 88.56473109724523,
-      "sell": 81.43098354415197,
+      "sell": 81.4345329344969,
       "recommendation": "BUY"
     },
     "BOLTS": {
