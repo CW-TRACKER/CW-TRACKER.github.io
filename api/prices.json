@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T11:41:38.763Z",
+  "updatedAt": "2026-12-24T11:42:37.048Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003461194140248374,
+      "spot": 0.003432809509677088,
       "buy": 0.0035951814827591714,
       "sell": 0.003296784433203466,
       "recommendation": "HOLD"
@@ -95,7 +95,7 @@
       "symbol": "BOLTS",
       "spot": 96.59101039038322,
       "buy": 102.22675215093928,
-      "sell": 92.76537529078064,
+      "sell": 92.34923321427237,
       "recommendation": "BUY"
     },
     "SEAWATER": {
