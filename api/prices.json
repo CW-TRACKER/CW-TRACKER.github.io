@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T04:45:40.711Z",
+  "updatedAt": "2026-12-24T04:46:41.055Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,14 +16,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.671798868153322,
+      "spot": 2.6692449429452454,
       "buy": 2.78751190584141,
       "sell": 2.563476185498423,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.471507554210861,
+      "spot": 13.469735641011201,
       "buy": 14.077728791214632,
       "sell": 12.935997584381354,
       "recommendation": "HOLD"
@@ -72,14 +72,14 @@
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 12.490519634920739,
+      "spot": 12.484285950867488,
       "buy": 13.261479793034116,
       "sell": 11.989608907055871,
       "recommendation": "BUY"
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 40.41909450453609,
+      "spot": 40.418790450906265,
       "buy": 42.33092695421799,
       "sell": 38.81719962292144,
       "recommendation": "HOLD"
@@ -275,9 +275,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 11.478728327177427,
-      "buy": 12.02430802158629,
-      "sell": 11.02391387666538,
+      "spot": 11.580195988894545,
+      "buy": 12.098530002443354,
+      "sell": 11.121361283059795,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
