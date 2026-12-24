@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T22:15:34.196Z",
+  "updatedAt": "2026-12-24T22:17:35.322Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.9206514239114565,
-      "buy": 8.184476618733829,
-      "sell": 7.5142078849971,
+      "spot": 7.910322648328821,
+      "buy": 8.28467757922671,
+      "sell": 7.596878362881369,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.19484583109575,
-      "buy": 39.942655943317135,
-      "sell": 36.68140078039526,
+      "spot": 38.138516426220804,
+      "buy": 39.93586221101082,
+      "sell": 36.62730337132256,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -107,7 +107,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 82.8249758199421,
+      "spot": 82.93495444787663,
       "buy": 86.87696931232736,
       "sell": 79.64887646785417,
       "recommendation": "BUY"
@@ -128,9 +128,9 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 46.74116447855566,
-      "buy": 49.65068857971448,
-      "sell": 44.88909045546537,
+      "spot": 46.75422160226287,
+      "buy": 49.66455903209465,
+      "sell": 44.90163020934347,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -366,10 +366,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 91.89533273715192,
+      "spot": 84.26861450140572,
       "buy": 89.58061401739049,
       "sell": 80.93029804848786,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "PAINT": {
       "symbol": "PAINT",
