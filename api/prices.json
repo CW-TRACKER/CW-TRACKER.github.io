@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T11:11:36.390Z",
+  "updatedAt": "2026-12-24T11:12:35.549Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -65,9 +65,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.967011879865974,
-      "buy": 8.3440503289179,
-      "sell": 7.6513213078435305,
+      "spot": 7.973408335229132,
+      "buy": 8.350749576019478,
+      "sell": 7.657464306401708,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.96987226274173,
-      "buy": 40.81345750615971,
-      "sell": 37.42569461873384,
+      "buy": 40.81285453172217,
+      "sell": 37.42514169687927,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -129,8 +129,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 46.60781217339463,
-      "buy": 49.50902976830449,
-      "sell": 44.761022044585545,
+      "buy": 49.50519674013279,
+      "sell": 44.75755674747809,
       "recommendation": "BUY"
     },
     "LAVA": {
