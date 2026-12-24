@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T12:59:33.543Z",
+  "updatedAt": "2026-12-24T13:00:37.780Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,9 +9,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003421939599706449,
-      "buy": 0.0035759467536825005,
-      "sell": 0.003286345243152462,
+      "spot": 0.003517830048210071,
+      "buy": 0.003641777055275034,
+      "sell": 0.003365124629632177,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.489356816520516,
+      "spot": 13.686973242808545,
       "buy": 14.325607545090065,
       "sell": 13.144633632962698,
       "recommendation": "HOLD"
@@ -276,7 +276,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.023817074432362,
-      "buy": 12.479620956366428,
+      "buy": 12.483209173052076,
       "sell": 11.547405655842631,
       "recommendation": "BUY"
     },
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.41563291588897,
-      "buy": 23.812589373747258,
-      "sell": 21.527453271834705,
+      "buy": 23.713280355024573,
+      "sell": 21.437680851497017,
       "recommendation": "BUY"
     },
     "ARTICLE": {
