@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T09:04:39.459Z",
+  "updatedAt": "2026-12-24T09:05:39.236Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -24,8 +24,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.471736271518598,
-      "buy": 14.109521685374453,
-      "sell": 12.937925269125358,
+      "buy": 14.264173695833039,
+      "sell": 13.079732752918513,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -101,7 +101,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.299931422512158,
-      "buy": 14.66923882751319,
+      "buy": 14.400950698981116,
       "sell": 13.733639125296019,
       "recommendation": "BUY"
     },
@@ -128,7 +128,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 46.55343963838453,
+      "spot": 46.445562490945214,
       "buy": 49.3366735966107,
       "sell": 44.60520127401165,
       "recommendation": "BUY"
@@ -156,7 +156,7 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 232.74585544499493,
+      "spot": 232.47357431466196,
       "buy": 246.99923592909377,
       "sell": 223.26264625261894,
       "recommendation": "HOLD"
@@ -178,8 +178,8 @@
     "FUEL": {
       "symbol": "FUEL",
       "spot": 590.8343951317977,
-      "buy": 627.9111507926893,
-      "sell": 567.4265036459393,
+      "buy": 627.2344663178269,
+      "sell": 566.815169665033,
       "recommendation": "BUY"
     },
     "CEMENT": {
