@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T21:09:34.896Z",
+  "updatedAt": "2026-12-24T21:13:36.137Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,16 +9,16 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003486003171580224,
-      "buy": 0.0036508912063985682,
-      "sell": 0.003347870296261794,
+      "spot": 0.003485570191372007,
+      "buy": 0.0036504377462140422,
+      "sell": 0.003347454472894262,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
       "spot": 2.681959068783931,
-      "buy": 2.8088222346249667,
-      "sell": 2.5756865146259265,
+      "buy": 2.80877820814014,
+      "sell": 2.5756461424396506,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.9535017287014105,
+      "spot": 7.923225390503759,
       "buy": 8.298191102395728,
       "sell": 7.60926983940367,
       "recommendation": "BUY"
@@ -79,9 +79,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.239532128581246,
-      "buy": 40.04855454785441,
-      "sell": 36.724294009529466,
+      "spot": 38.23790381151447,
+      "buy": 40.04684919271706,
+      "sell": 36.72273021431303,
       "recommendation": "HOLD"
     },
     "SCREWS": {
