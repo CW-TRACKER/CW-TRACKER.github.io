@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T03:09:40.871Z",
+  "updatedAt": "2026-12-24T03:10:39.407Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -81,13 +81,13 @@
       "symbol": "STEEL",
       "spot": 39.233020899419664,
       "buy": 41.031446390745046,
-      "sell": 37.678416026385925,
+      "sell": 37.66150203589868,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.04669261203901,
-      "buy": 90.10260243974169,
+      "buy": 90.09840597386696,
       "sell": 82.63864973540618,
       "recommendation": "BUY"
     },
@@ -107,7 +107,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 82.40917617886535,
+      "spot": 82.45625923294936,
       "buy": 86.32613951361417,
       "sell": 79.18894319139027,
       "recommendation": "BUY"
