@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T18:34:34.180Z",
+  "updatedAt": "2026-12-24T18:35:36.274Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003450685102561938,
+      "spot": 0.003453443036870217,
       "buy": 0.0036167909763806863,
       "sell": 0.003316600356884704,
       "recommendation": "HOLD"
@@ -114,7 +114,7 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 163.51960256569117,
+      "spot": 163.69759485075684,
       "buy": 173.89230381556592,
       "sell": 157.21128935947658,
       "recommendation": "HOLD"
@@ -171,8 +171,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1214.7939771876709,
-      "buy": 1290.6158445548126,
-      "sell": 1166.661217571083,
+      "buy": 1289.1276655515326,
+      "sell": 1165.316125646278,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.287613768768907,
+      "spot": 22.320862755352426,
       "buy": 23.711905614878546,
       "sell": 21.436438126711224,
       "recommendation": "BUY"
