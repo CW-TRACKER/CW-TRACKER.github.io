@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T18:45:41.796Z",
+  "updatedAt": "2026-12-24T18:47:39.255Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,27 +80,27 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.41262228788959,
-      "buy": 40.112140087178034,
+      "buy": 40.12697459356534,
       "sell": 36.89054806533365,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.6187790404583,
-      "buy": 89.80380244155461,
-      "sell": 82.22768063802665,
+      "spot": 84.80459907979561,
+      "buy": 88.1707189098477,
+      "sell": 81.44421802724524,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 87.82797827415578,
+      "spot": 86.83131188252308,
       "buy": 92.26853514942955,
-      "sell": 84.3493412076429,
+      "sell": 83.3921414740074,
       "recommendation": "BUY"
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.014237512369226,
+      "spot": 13.821092138958358,
       "buy": 14.35889962861696,
       "sell": 13.273431455928407,
       "recommendation": "BUY"
@@ -121,7 +121,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 59.25853669506935,
+      "spot": 59.15725547530401,
       "buy": 62.843859151518345,
       "sell": 56.813253008997464,
       "recommendation": "BUY"
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.320862755352426,
-      "buy": 23.711905614878546,
-      "sell": 21.436438126711224,
+      "buy": 23.708492549865436,
+      "sell": 21.433352815973315,
       "recommendation": "BUY"
     },
     "ARTICLE": {
