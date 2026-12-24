@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T00:25:35.152Z",
+  "updatedAt": "2026-12-24T00:26:36.421Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -79,10 +79,10 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.54136652711291,
+      "spot": 38.26257518222419,
       "buy": 39.8552456903286,
-      "sell": 36.761397625982475,
-      "recommendation": "BUY"
+      "sell": 36.74642398519267,
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
@@ -128,9 +128,9 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 46.05313654334053,
-      "buy": 48.91980369074775,
-      "sell": 44.2283246456308,
+      "spot": 45.876433927190256,
+      "buy": 48.73209445197734,
+      "sell": 44.058623619735286,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -178,8 +178,8 @@
     "FUEL": {
       "symbol": "FUEL",
       "spot": 589.4553775293143,
-      "buy": 626.4451887729393,
-      "sell": 566.102115895571,
+      "buy": 625.7708720247748,
+      "sell": 565.4929203937709,
       "recommendation": "BUY"
     },
     "CEMENT": {
@@ -369,7 +369,7 @@
       "spot": 88.22784439935451,
       "buy": 93.79121143051609,
       "sell": 84.73270244829455,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "PAINT": {
       "symbol": "PAINT",
