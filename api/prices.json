@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T06:23:37.320Z",
+  "updatedAt": "2026-12-24T06:24:39.900Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,22 +80,22 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 40.062254190627804,
-      "buy": 41.95752220494049,
-      "sell": 38.47479106253178,
+      "buy": 41.894746110799865,
+      "sell": 38.42482242348163,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.82128241599438,
       "buy": 88.7358396388178,
-      "sell": 81.46024028659713,
+      "sell": 81.46014775239959,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 97.9086279751115,
       "buy": 102.22675215093928,
-      "sell": 94.03081889583464,
+      "sell": 93.88893953556858,
       "recommendation": "BUY"
     },
     "SEAWATER": {
@@ -192,8 +192,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1401.2897523614822,
-      "buy": 1488.6089387976172,
-      "sell": 1345.7660213042366,
+      "buy": 1488.1990885202229,
+      "sell": 1345.3955251199195,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -374,8 +374,8 @@
     "PAINT": {
       "symbol": "PAINT",
       "spot": 982.2415070038612,
-      "buy": 1047.9895002924336,
-      "sell": 943.3726861726318,
+      "buy": 1038.9201485330589,
+      "sell": 935.2266353365112,
       "recommendation": "HOLD"
     }
   }
