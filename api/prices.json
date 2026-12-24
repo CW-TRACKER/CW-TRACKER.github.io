@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T11:07:37.991Z",
+  "updatedAt": "2026-12-24T11:08:37.951Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,7 +9,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003467070531588738,
+      "spot": 0.003464052132804944,
       "buy": 0.00362790188285791,
       "sell": 0.003326789067394633,
       "recommendation": "HOLD"
@@ -17,8 +17,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6684592178231146,
-      "buy": 2.7946837917875413,
-      "sell": 2.5627215947018422,
+      "buy": 2.794876445616019,
+      "sell": 2.562898257825114,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -31,13 +31,13 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 7.328388690001393,
-      "buy": 7.78396740334229,
-      "sell": 7.0380015855368105,
+      "buy": 7.784392661147445,
+      "sell": 7.03838608869964,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.007360882383596484,
+      "spot": 0.007320620103419688,
       "buy": 0.007775689847188232,
       "sell": 0.007030540536220237,
       "recommendation": "HOLD"
@@ -122,8 +122,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.64053719947207,
-      "buy": 62.29489960941504,
-      "sell": 56.31700833808568,
+      "buy": 62.34003052910887,
+      "sell": 56.35780549428379,
       "recommendation": "BUY"
     },
     "ALGAE": {
