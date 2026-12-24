@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T15:33:39.349Z",
+  "updatedAt": "2026-12-24T15:34:35.513Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -276,8 +276,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 11.796736553011437,
-      "buy": 12.357468331080172,
-      "sell": 11.329322288481315,
+      "buy": 12.506103326609388,
+      "sell": 11.469283866988158,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
