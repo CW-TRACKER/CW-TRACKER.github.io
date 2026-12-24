@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T18:31:40.048Z",
+  "updatedAt": "2026-12-24T18:32:38.873Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,14 +16,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6772857043289116,
+      "spot": 2.677901997742161,
       "buy": 2.8045732494063667,
       "sell": 2.5717902048564683,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.740947440703163,
+      "spot": 13.755046446058381,
       "buy": 14.406250576525535,
       "sell": 13.210009485616741,
       "recommendation": "HOLD"
@@ -65,7 +65,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.013295100666557,
+      "spot": 7.994481030835694,
       "buy": 8.372819799493657,
       "sell": 7.677702005475377,
       "recommendation": "BUY"
@@ -81,14 +81,14 @@
       "symbol": "STEEL",
       "spot": 38.45478642660321,
       "buy": 40.103000122628075,
-      "sell": 36.93104149276512,
+      "sell": 36.89054806533365,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.5374183139503,
-      "buy": 89.71840053365274,
-      "sell": 82.14954162782557,
+      "buy": 89.80380244155461,
+      "sell": 82.22768063802665,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -297,8 +297,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.280972886833975,
-      "buy": 23.66952665790812,
-      "sell": 21.398128788239507,
+      "buy": 23.676581923740716,
+      "sell": 21.404506542867,
       "recommendation": "BUY"
     },
     "ARTICLE": {
