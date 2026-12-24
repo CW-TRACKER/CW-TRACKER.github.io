@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T01:24:34.365Z",
+  "updatedAt": "2026-12-24T01:25:36.060Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -80,8 +80,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.14300719983594,
-      "buy": 39.94746288373088,
-      "sell": 36.63159386844151,
+      "buy": 39.94862239828941,
+      "sell": 36.63265713280486,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -205,7 +205,7 @@
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2475.832804228578,
+      "spot": 2488.717263091967,
       "buy": 2657.145952776581,
       "sell": 2390.255377974629,
       "recommendation": "BUY"
@@ -233,7 +233,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17490.52847599163,
+      "spot": 17389.03504337559,
       "buy": 18581.12497940418,
       "sell": 16701.2369623943,
       "recommendation": "BUY"
