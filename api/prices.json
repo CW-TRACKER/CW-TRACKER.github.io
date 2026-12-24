@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T14:52:38.688Z",
+  "updatedAt": "2026-12-24T14:53:39.311Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,14 +16,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6571572851569867,
+      "spot": 2.653459662335267,
       "buy": 2.7789747031080876,
       "sell": 2.5483163959823196,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.587896678759208,
+      "spot": 13.581435022620948,
       "buy": 14.224416190947963,
       "sell": 13.043277287349232,
       "recommendation": "HOLD"
@@ -45,8 +45,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.01029216937681678,
-      "buy": 0.01093195830014506,
-      "sell": 0.009884342166487257,
+      "buy": 0.010932647021067627,
+      "sell": 0.009884964886866847,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.98973920449956,
-      "buy": 8.367853507056218,
-      "sell": 7.673148071974705,
+      "buy": 8.342659553149419,
+      "sell": 7.6500460102639645,
       "recommendation": "BUY"
     },
     "WIRE": {
