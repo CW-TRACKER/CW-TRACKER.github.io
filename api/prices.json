@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T13:06:35.037Z",
+  "updatedAt": "2026-12-24T13:07:34.935Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -58,7 +58,7 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.28669315702407344,
+      "spot": 0.286723899868601,
       "buy": 0.3002899637024051,
       "sell": 0.27536251133374395,
       "recommendation": "HOLD"
@@ -79,16 +79,16 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.753675563747066,
+      "spot": 38.702103037547865,
       "buy": 40.444022072633885,
       "sell": 37.16855843401637,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.24624461222116,
-      "buy": 89.41276500784234,
-      "sell": 81.86989781037003,
+      "spot": 85.88310970305315,
+      "buy": 89.98924420391452,
+      "sell": 82.48154436091542,
       "recommendation": "BUY"
     },
     "BOLTS": {
