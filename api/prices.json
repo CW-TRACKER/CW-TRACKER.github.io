@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T01:18:35.524Z",
+  "updatedAt": "2026-12-24T01:19:34.530Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -16,7 +16,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.649095270436025,
+      "spot": 2.6495016591229814,
       "buy": 2.774829472062749,
       "sell": 2.5445152284845682,
       "recommendation": "HOLD"
@@ -149,9 +149,9 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 545.6806886790712,
-      "buy": 575.5064937523728,
-      "sell": 524.1037287485955,
+      "spot": 549.5202311882988,
+      "buy": 575.5489176582051,
+      "sell": 527.7916116370961,
       "recommendation": "BUY"
     },
     "GAS": {
