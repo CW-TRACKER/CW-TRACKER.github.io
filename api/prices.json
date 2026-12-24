@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T02:50:34.570Z",
+  "updatedAt": "2026-12-24T02:51:34.001Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -86,9 +86,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.82439094862568,
-      "buy": 88.95746967527002,
-      "sell": 81.46322564368812,
+      "spot": 86.6828383665865,
+      "buy": 90.09740777913383,
+      "sell": 83.24960551417736,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -114,9 +114,9 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 159.3374525040686,
-      "buy": 169.26168755772977,
-      "sell": 153.02392399602152,
+      "spot": 165.2492348890607,
+      "buy": 175.54205139629235,
+      "sell": 158.7014642508512,
       "recommendation": "HOLD"
     },
     "CERAMICS": {
@@ -156,9 +156,9 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 221.61797919965383,
-      "buy": 235.46367196825028,
-      "sell": 212.83714613614845,
+      "spot": 221.68357559051984,
+      "buy": 235.5333767903954,
+      "sell": 212.90014361606745,
       "recommendation": "BUY"
     },
     "STONE": {
@@ -306,7 +306,7 @@
       "spot": 391.63332178706315,
       "buy": 416.00289790385415,
       "sell": 376.11512802906935,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
