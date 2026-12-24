@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T02:51:34.001Z",
+  "updatedAt": "2026-12-24T02:52:36.299Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -87,7 +87,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.6828383665865,
-      "buy": 90.09740777913383,
+      "buy": 90.10631514164272,
       "sell": 83.24960551417736,
       "recommendation": "BUY"
     },
