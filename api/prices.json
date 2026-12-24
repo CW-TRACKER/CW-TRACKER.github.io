@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T21:48:34.366Z",
+  "updatedAt": "2026-12-24T21:49:36.145Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -73,8 +73,8 @@
     "WIRE": {
       "symbol": "WIRE",
       "spot": 12.378460238728515,
-      "buy": 13.149058113408044,
-      "sell": 11.887976341341648,
+      "buy": 13.113285826991133,
+      "sell": 11.855636211203466,
       "recommendation": "BUY"
     },
     "STEEL": {
@@ -275,16 +275,16 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.140632808906172,
+      "spot": 12.103415135338063,
       "buy": 12.669734571568714,
-      "sell": 11.659593039162031,
+      "sell": 11.623849965178106,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 50.12707330254565,
-      "buy": 53.25923514745426,
-      "sell": 48.1409693412645,
+      "spot": 50.203448559010376,
+      "buy": 53.34039497261055,
+      "sell": 48.21431864273357,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
