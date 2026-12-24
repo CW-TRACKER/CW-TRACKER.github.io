@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-24T00:49:39.929Z",
+  "updatedAt": "2026-12-24T00:50:37.542Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -9,14 +9,14 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003357204092916458,
+      "spot": 0.003345001773705335,
       "buy": 0.0035032204386468615,
       "sell": 0.003212456078759576,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.664981130057511,
+      "spot": 2.6644565449933273,
       "buy": 2.79049177805006,
       "sell": 2.5588775276178817,
       "recommendation": "HOLD"
@@ -31,8 +31,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.805268012428525,
-      "buy": 7.228325362981111,
-      "sell": 6.535609533546594,
+      "buy": 7.228141712925468,
+      "sell": 6.535443483589795,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -66,8 +66,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.979375051137453,
-      "buy": 8.356999752461768,
-      "sell": 7.663194605323946,
+      "buy": 8.3417296306431,
+      "sell": 7.649192387209876,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -80,13 +80,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.21868853870915,
-      "buy": 40.0092785536302,
+      "buy": 40.01378175848765,
       "sell": 36.704276344174325,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.8500468847184,
+      "spot": 86.53399954589433,
       "buy": 90.1246586047977,
       "sell": 83.10666037843365,
       "recommendation": "BUY"
@@ -192,8 +192,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1402.228529474171,
-      "buy": 1489.6062851520385,
-      "sell": 1346.667601761244,
+      "buy": 1488.7859302010081,
+      "sell": 1345.926017873402,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -353,8 +353,8 @@
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.5587380102092755,
-      "buy": 0.5934828455545569,
-      "sell": 0.5365981535666475,
+      "buy": 0.5941323931528277,
+      "sell": 0.5371854367682871,
       "recommendation": "BUY"
     },
     "TILE": {
