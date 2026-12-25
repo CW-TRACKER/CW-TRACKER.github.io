@@ -97,14 +97,14 @@
       "symbol": "SEAWATER",
       "spot": 14.071286200760905,
       "buy": 14.694397288331908,
-      "sell": 13.513774146177395,
+      "sell": 13.499121975321296,
       "recommendation": "BUY"
     },
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.67395050925283,
       "buy": 86.41607965677785,
-      "sell": 79.39799964768306,
+      "sell": 79.39765431438413,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T07:41:37.367Z"
+  "updatedAt": "2026-12-25T07:42:37.334Z"
 }
