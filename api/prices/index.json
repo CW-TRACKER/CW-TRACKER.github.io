@@ -19,7 +19,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 14.034395555531857,
-      "buy": 14.112748726278447,
+      "buy": 14.180045396801644,
       "sell": 13.478289593446789,
       "recommendation": "HOLD"
     },
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1213.7136341117982,
+      "spot": 1214.293972392689,
       "buy": 1290.0845685782579,
       "sell": 1166.1810233352828,
       "recommendation": "BUY"
@@ -271,22 +271,22 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.22525316346385,
-      "buy": 12.769971620114562,
+      "buy": 12.771209498970094,
       "sell": 11.740860655741232,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 53.72487695600806,
+      "spot": 54.50539501890196,
       "buy": 57.91188386836482,
       "sell": 52.34582432612481,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 5001.0275726242835,
-      "buy": 2632.722057266803,
-      "sell": 2302.134965103847,
+      "spot": 3891.1245053091566,
+      "buy": 4315.671168668736,
+      "sell": 3738.9069059939366,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T02:52:37.111Z"
+  "updatedAt": "2026-12-25T02:53:35.361Z"
 }
