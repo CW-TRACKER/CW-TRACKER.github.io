@@ -201,8 +201,8 @@
     "SULFUR": {
       "symbol": "SULFUR",
       "spot": 2380.8909936843334,
-      "buy": 2541.733680213205,
-      "sell": 2286.6918590214873,
+      "buy": 2504.634236122285,
+      "sell": 2253.3974907345387,
       "recommendation": "BUY"
     },
     "PLASTICS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T20:19:35.391Z"
+  "updatedAt": "2026-12-25T20:20:34.976Z"
 }
