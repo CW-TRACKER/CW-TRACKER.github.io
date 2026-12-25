@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.424673752818684,
+      "spot": 38.3566953966047,
       "buy": 40.17126098310932,
       "sell": 36.83681469842663,
       "recommendation": "HOLD"
@@ -285,8 +285,8 @@
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
       "spot": 3311.2037354721406,
-      "buy": 3660.060176012773,
-      "sell": 3181.5435317243996,
+      "buy": 3812.76800831551,
+      "sell": 3311.6189922452763,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T22:28:36.843Z"
+  "updatedAt": "2026-12-25T22:29:42.632Z"
 }
