@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-25T00:14:35.569Z",
+  "updatedAt": "2026-12-25T00:15:36.644Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -283,8 +283,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 53.60304902000961,
-      "buy": 56.95299334572841,
-      "sell": 51.479228703513456,
+      "buy": 56.970926640315085,
+      "sell": 51.49543591791002,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -296,7 +296,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.43489618354655,
+      "spot": 22.438250718068705,
       "buy": 23.836618519559618,
       "sell": 21.549174903871492,
       "recommendation": "BUY"
