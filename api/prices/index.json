@@ -81,9 +81,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 86.34922527388564,
+      "spot": 86.0953944841988,
       "buy": 90.2256778161119,
-      "sell": 82.92920275984896,
+      "sell": 82.68542311805872,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 57.52299061139499,
-      "buy": 61.10762415842329,
-      "sell": 55.243741619626014,
+      "buy": 61.11652095418121,
+      "sell": 55.25178410431195,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-25T17:54:35.993Z"
+  "updatedAt": "2026-12-25T17:55:34.740Z"
 }
