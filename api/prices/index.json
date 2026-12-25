@@ -12,15 +12,15 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.683144709064283,
-      "buy": 2.8100639599934465,
-      "sell": 2.576825173959208,
+      "buy": 2.809931796053095,
+      "sell": 2.5767039799271187,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.763798181296174,
       "buy": 13.478624973287777,
-      "sell": 13.218414439793591,
+      "sell": 13.216305103595582,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -187,8 +187,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1398.228086603509,
-      "buy": 1485.3562596719787,
-      "sell": 1342.825666271343,
+      "buy": 1484.3353061040982,
+      "sell": 1341.902745104184,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -349,15 +349,15 @@
       "symbol": "BRICK",
       "spot": 0.6681723779464886,
       "buy": 0.7097234280648894,
-      "sell": 0.641696223630385,
+      "sell": 0.6396400941619841,
       "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
-      "spot": 202.00671333636814,
+      "spot": 198.84514012999819,
       "buy": 211.34697702216243,
       "sell": 190.96748701356597,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "NAIL": {
       "symbol": "NAIL",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T17:11:34.461Z"
+  "updatedAt": "2026-12-25T17:12:38.048Z"
 }
