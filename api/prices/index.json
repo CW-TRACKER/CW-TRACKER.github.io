@@ -228,7 +228,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17674.89346924442,
+      "spot": 17676.772045544898,
       "buy": 18889.522685504926,
       "sell": 16977.603336084532,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T06:26:34.176Z"
+  "updatedAt": "2026-12-25T06:27:33.149Z"
 }
