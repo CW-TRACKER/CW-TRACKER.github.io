@@ -48,19 +48,19 @@
       "symbol": "CLAY",
       "spot": 0.09896599526630324,
       "buy": 0.10179973670836634,
-      "sell": 0.09504446784380573,
+      "sell": 0.0947833271825043,
       "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.28356412842846895,
-      "buy": 0.2969806687727986,
-      "sell": 0.27232794507867125,
-      "recommendation": "HOLD"
+      "spot": 0.28185964621407517,
+      "buy": 0.29519552893783263,
+      "sell": 0.2706910025647429,
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.94711702314222,
+      "spot": 7.9369245239559385,
       "buy": 8.312537687913073,
       "sell": 7.622426138774148,
       "recommendation": "BUY"
@@ -103,7 +103,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 83.95107143725495,
-      "buy": 87.9689775175332,
+      "buy": 87.9720883369347,
       "sell": 80.62508366027973,
       "recommendation": "BUY"
     },
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 899.1770161037946,
+      "spot": 901.6808870614269,
       "buy": 959.0590385596191,
       "sell": 865.9666868965986,
       "recommendation": "BUY"
@@ -270,16 +270,16 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.47028646539986,
+      "spot": 12.467513136880026,
       "buy": 13.060210177723102,
       "sell": 11.973522067893185,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.823216034897705,
-      "buy": 58.249621687383176,
-      "sell": 52.65105348508358,
+      "spot": 54.76742905232187,
+      "buy": 58.190338683471026,
+      "sell": 52.59747674523377,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T23:09:34.358Z"
+  "updatedAt": "2026-12-25T23:10:35.886Z"
 }
