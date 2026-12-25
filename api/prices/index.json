@@ -18,14 +18,14 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.636913679176974,
+      "spot": 13.653086035471226,
       "buy": 14.282522540702708,
       "sell": 13.112082723920006,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.185683463616273,
+      "spot": 6.185121612123897,
       "buy": 6.569625841645785,
       "sell": 5.9400363988208245,
       "recommendation": "HOLD"
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.936269615614411,
-      "buy": 8.300126387844765,
+      "buy": 8.301707231494309,
       "sell": 7.621797180897289,
       "recommendation": "BUY"
     },
@@ -74,14 +74,14 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.46520934496629,
+      "spot": 38.44659763974696,
       "buy": 40.26541663552996,
       "sell": 36.92315457699342,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.88012193786297,
+      "spot": 85.04829785402167,
       "buy": 89.20498743262964,
       "sell": 81.67978934743246,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T21:56:40.111Z"
+  "updatedAt": "2026-12-25T21:57:36.093Z"
 }
