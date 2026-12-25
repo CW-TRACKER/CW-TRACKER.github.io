@@ -326,7 +326,7 @@
     },
     "GLASSKEY": {
       "symbol": "GLASSKEY",
-      "spot": 1154.768484304274,
+      "spot": 1216.5864636900592,
       "buy": 1326.8617768935467,
       "sell": 1168.7588131332593,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T06:49:34.609Z"
+  "updatedAt": "2026-12-25T06:50:34.238Z"
 }
