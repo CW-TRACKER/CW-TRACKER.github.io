@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 7.022904994241972,
+      "spot": 7.021341846213639,
       "buy": 7.457832060931563,
       "sell": 6.743121454441946,
       "recommendation": "HOLD"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.49624215328848,
-      "buy": 40.317409905605835,
-      "sell": 36.97083193321279,
+      "buy": 40.29014905392527,
+      "sell": 36.94583397997075,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.300474754640723,
+      "spot": 12.322868391932559,
       "buy": 12.908671961814168,
       "sell": 11.834608278592986,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T07:57:37.606Z"
+  "updatedAt": "2026-12-25T07:58:37.906Z"
 }
