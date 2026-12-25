@@ -12,7 +12,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6971416517265765,
-      "buy": 2.8219981441430773,
+      "buy": 2.822415405409968,
       "sell": 2.5902674883482413,
       "recommendation": "HOLD"
     },
@@ -55,12 +55,12 @@
       "symbol": "SAND",
       "spot": 0.2887790210415026,
       "buy": 0.3004915408414067,
-      "sell": 0.2773361988255905,
+      "sell": 0.2771549649313615,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.944982309935844,
+      "spot": 7.948371014791133,
       "buy": 8.324526023205292,
       "sell": 7.633419067277117,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T12:12:36.466Z"
+  "updatedAt": "2026-12-25T12:13:35.204Z"
 }
