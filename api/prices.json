@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-25T01:08:36.252Z",
+  "updatedAt": "2026-12-25T01:09:35.696Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -101,7 +101,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.12232137316125,
-      "buy": 14.68717721872684,
+      "buy": 14.687202165041192,
       "sell": 13.562787391068833,
       "recommendation": "BUY"
     },
@@ -345,9 +345,9 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.027843345342906077,
-      "buy": 0.029574181748135395,
-      "sell": 0.026740053002810717,
+      "spot": 0.027856071245654937,
+      "buy": 0.02958769874044342,
+      "sell": 0.026752274641813394,
       "recommendation": "BUY"
     },
     "BRICK": {
