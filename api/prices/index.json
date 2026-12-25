@@ -236,8 +236,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 27442.032769665017,
-      "buy": 29322.544263702817,
-      "sell": 26356.59456621282,
+      "buy": 29318.804463871966,
+      "sell": 26353.24294440452,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.85439159928475,
-      "buy": 58.282750947444676,
-      "sell": 52.68099389464916,
+      "buy": 58.31988995186179,
+      "sell": 52.71455808665799,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T06:47:35.861Z"
+  "updatedAt": "2026-12-25T06:48:33.674Z"
 }
