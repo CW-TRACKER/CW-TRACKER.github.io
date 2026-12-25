@@ -96,8 +96,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.069809722771117,
-      "buy": 14.374773457079657,
-      "sell": 13.512627742944767,
+      "buy": 14.696499095989589,
+      "sell": 13.674741304228489,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 57.10946041110241,
-      "buy": 60.66829254407615,
-      "sell": 54.84659648239063,
+      "buy": 60.60039550421149,
+      "sell": 54.78521917565652,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T10:37:42.730Z"
+  "updatedAt": "2026-12-25T10:38:36.330Z"
 }
