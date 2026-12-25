@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.860497667567699,
+      "spot": 7.855063578965931,
       "buy": 8.177997063503001,
       "sell": 7.543807490340799,
       "recommendation": "BUY"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.486893045364354,
+      "spot": 38.486619014361565,
       "buy": 40.30733148148726,
       "sell": 36.96159010990034,
       "recommendation": "HOLD"
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 895.440719767914,
+      "spot": 896.6835601552156,
       "buy": 953.7400420111192,
       "sell": 861.1672553439263,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T20:39:38.207Z"
+  "updatedAt": "2026-12-25T20:40:37.036Z"
 }
