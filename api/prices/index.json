@@ -144,7 +144,7 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 547.8936930132865,
+      "spot": 547.5603932603523,
       "buy": 576.4210133938869,
       "sell": 525.8638254029987,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T20:15:34.543Z"
+  "updatedAt": "2026-12-25T20:16:34.943Z"
 }
