@@ -299,8 +299,8 @@
     "ARTICLE": {
       "symbol": "ARTICLE",
       "spot": 387.99237836099724,
-      "buy": 412.13464162958394,
-      "sell": 372.61844594388003,
+      "buy": 412.0430061883832,
+      "sell": 372.53559901426524,
       "recommendation": "HOLD"
     },
     "DIPLOMA": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T21:32:34.023Z"
+  "updatedAt": "2026-12-25T21:33:35.006Z"
 }
