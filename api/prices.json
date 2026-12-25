@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updatedAt": "2026-12-25T00:42:36.626Z",
+  "updatedAt": "2026-12-25T00:43:35.691Z",
   "baseSymbol": "COIN",
   "resourceCount": 53,
   "batchSize": 30,
@@ -23,7 +23,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 14.01956246618925,
+      "spot": 14.030574586677064,
       "buy": 14.1162623247949,
       "sell": 13.474620027639967,
       "recommendation": "HOLD"
@@ -51,14 +51,14 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09952686978730227,
+      "spot": 0.0992379825152314,
       "buy": 0.10393271393770957,
       "sell": 0.0953056863088665,
       "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2863702287571692,
+      "spot": 0.2847993817876126,
       "buy": 0.2982743754909992,
       "sell": 0.2735142518193845,
       "recommendation": "HOLD"
@@ -88,7 +88,7 @@
       "symbol": "SCREWS",
       "spot": 84.85259651676834,
       "buy": 88.57596078117486,
-      "sell": 81.49031356678493,
+      "sell": 81.4893877194398,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -107,7 +107,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 83.32750228827373,
+      "spot": 83.42948461997854,
       "buy": 87.42536393067654,
       "sell": 80.12415938512922,
       "recommendation": "BUY"
