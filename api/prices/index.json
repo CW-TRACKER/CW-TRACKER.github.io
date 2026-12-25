@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1214.5842976332942,
+      "spot": 1214.9183003976525,
       "buy": 1290.7479431636325,
       "sell": 1166.780615003753,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T05:25:34.596Z"
+  "updatedAt": "2026-12-25T05:26:33.904Z"
 }
