@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003361831719939723,
+      "spot": 0.003367436004722388,
       "buy": 0.003526715809149437,
       "sell": 0.003234001353372722,
       "recommendation": "HOLD"
@@ -228,7 +228,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17794.949969092613,
+      "spot": 17690.01887542162,
       "buy": 18907.63829707925,
       "sell": 16990.32669130801,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T11:29:34.827Z"
+  "updatedAt": "2026-12-25T11:30:34.925Z"
 }
