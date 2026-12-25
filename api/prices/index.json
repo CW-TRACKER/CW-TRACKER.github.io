@@ -11,9 +11,9 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6838939813249167,
-      "buy": 2.810848675551718,
-      "sell": 2.5775447563375096,
+      "spot": 2.6845125580496174,
+      "buy": 2.811496513201093,
+      "sell": 2.5781388219850863,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -82,7 +82,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.93898819972466,
-      "buy": 88.67781728538101,
+      "buy": 88.81103487110512,
       "sell": 81.57328198111735,
       "recommendation": "BUY"
     },
@@ -347,10 +347,10 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6791983307149237,
+      "spot": 0.6681723779464886,
       "buy": 0.7097234280648894,
       "sell": 0.641696223630385,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T17:05:34.674Z"
+  "updatedAt": "2026-12-25T17:06:36.242Z"
 }
