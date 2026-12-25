@@ -138,8 +138,8 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 119.60159883468367,
-      "buy": 127.05831420083423,
-      "sell": 114.86263238207665,
+      "buy": 127.23508128680346,
+      "sell": 115.02241884153689,
       "recommendation": "BUY"
     },
     "GLASS": {
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.43490341034529,
-      "buy": 13.01856956924378,
+      "buy": 13.023122852288347,
       "sell": 11.94220436792246,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-25T20:20:34.976Z"
+  "updatedAt": "2026-12-25T20:21:34.419Z"
 }
