@@ -4,21 +4,21 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003396021855887252,
+      "spot": 0.003394733081332239,
       "buy": 0.003526465145466727,
       "sell": 0.003260216783067739,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.692103548120296,
+      "spot": 2.691696034193645,
       "buy": 2.8190197938634975,
       "sell": 2.5850376531843233,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.715814127013529,
+      "spot": 13.715450085971499,
       "buy": 14.363902583709317,
       "sell": 13.171975600423112,
       "recommendation": "HOLD"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.7071958453217,
-      "buy": 39.491032674839495,
-      "sell": 36.213051481960605,
+      "buy": 39.48268438897011,
+      "sell": 36.205396178843564,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T16:50:35.236Z"
+  "updatedAt": "2026-12-26T16:51:38.876Z"
 }
