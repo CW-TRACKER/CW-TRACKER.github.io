@@ -4,23 +4,23 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003435934821069539,
+      "spot": 0.003432688563913137,
       "buy": 0.003595054816257117,
       "sell": 0.003296668279915393,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6940129893205516,
+      "spot": 2.693493106618107,
       "buy": 2.8209018743476273,
       "sell": 2.586763516688432,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.635204370716853,
+      "spot": 13.6350540796511,
       "buy": 14.280574862916943,
-      "sell": 13.094909619694343,
+      "sell": 13.094771728530874,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -109,14 +109,14 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 164.8567952997839,
+      "spot": 164.83941897889588,
       "buy": 175.10530413225894,
       "sell": 158.30787092540214,
       "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 57.400955990626215,
+      "spot": 57.37679352556678,
       "buy": 60.95230534996723,
       "sell": 55.103337214201375,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T04:06:34.234Z"
+  "updatedAt": "2026-12-26T04:07:39.277Z"
 }
