@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003432527918127021,
-      "buy": 0.0035948865719207107,
-      "sell": 0.003296513999718528,
+      "spot": 0.003432637558626269,
+      "buy": 0.003595001398418717,
+      "sell": 0.003296619295713009,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.9755439259303085,
+      "spot": 7.957074578241231,
       "buy": 8.327157684177296,
       "sell": 7.641776319515506,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -165,9 +165,9 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1204.9357083839755,
-      "buy": 1280.1410294463483,
-      "sell": 1157.193540737777,
+      "spot": 1207.2343846286994,
+      "buy": 1282.5834659162902,
+      "sell": 1159.4011416981689,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -215,8 +215,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 7279.683629205543,
-      "buy": 7814.503604945628,
-      "sell": 6992.617539596715,
+      "buy": 7979.894048530857,
+      "sell": 7141.114258568504,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T04:24:33.580Z"
+  "updatedAt": "2026-12-26T04:26:33.941Z"
 }
