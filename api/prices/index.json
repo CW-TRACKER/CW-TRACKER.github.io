@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003434772161257375,
+      "spot": 0.003472595544231112,
       "buy": 0.0036368493978901325,
       "sell": 0.003334993946144343,
       "recommendation": "HOLD"
@@ -54,8 +54,8 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2834599356437628,
-      "buy": 0.2968715454893939,
-      "sell": 0.2722278809081274,
+      "buy": 0.29430380576481624,
+      "sell": 0.26987330772146706,
       "recommendation": "HOLD"
     },
     "COPPER": {
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.77217952981233,
+      "spot": 37.76807495850517,
       "buy": 39.53846947216424,
       "sell": 36.271540254647654,
       "recommendation": "BUY"
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.957505258819165,
+      "spot": 13.927385682470248,
       "buy": 14.591544281617615,
       "sell": 13.375574727204196,
       "recommendation": "BUY"
@@ -145,7 +145,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 556.2444204130726,
-      "buy": 580.9008698859595,
+      "buy": 581.0838816719838,
       "sell": 534.2502034835996,
       "recommendation": "BUY"
     },
@@ -278,13 +278,13 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.74510230318979,
-      "buy": 58.16661278056483,
-      "sell": 52.576034566929955,
+      "buy": 57.31861681812297,
+      "sell": 51.80966067103593,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 3674.0693231347404,
+      "spot": 3431.5639057246153,
       "buy": 3795.8537073631433,
       "sell": 3297.219225040653,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T07:07:35.793Z"
+  "updatedAt": "2026-12-26T07:08:38.085Z"
 }
