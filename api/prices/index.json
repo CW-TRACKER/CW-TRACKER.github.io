@@ -214,9 +214,9 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7825.2773640818605,
-      "buy": 8401.286737821474,
-      "sell": 7516.19737648679,
+      "spot": 7897.949200833374,
+      "buy": 8479.730063632418,
+      "sell": 7586.003495297635,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T05:44:34.492Z"
+  "updatedAt": "2026-12-26T05:47:38.520Z"
 }
