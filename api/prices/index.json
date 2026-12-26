@@ -67,14 +67,14 @@
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 11.539860955124055,
+      "spot": 11.635808201620797,
       "buy": 12.36014160195897,
       "sell": 11.17475077540184,
       "recommendation": "BUY"
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.77705160276741,
+      "spot": 37.77099767182443,
       "buy": 39.557853054617176,
       "sell": 36.27432516939619,
       "recommendation": "HOLD"
@@ -285,8 +285,8 @@
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
       "spot": 3606.1589832666127,
-      "buy": 3993.0964399702525,
-      "sell": 3465.0216022078384,
+      "buy": 4074.568384682637,
+      "sell": 3534.2588873622517,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-26T14:34:39.149Z"
+  "updatedAt": "2026-12-26T14:35:38.953Z"
 }
