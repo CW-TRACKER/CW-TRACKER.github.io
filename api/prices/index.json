@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7025604626439392,
+      "spot": 2.704780342162098,
       "buy": 2.8327230372218115,
       "sell": 2.5976034959922747,
       "recommendation": "HOLD"
@@ -19,8 +19,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.77085080460933,
-      "buy": 14.42280316270396,
-      "sell": 13.225187604256602,
+      "buy": 14.452439185729133,
+      "sell": 13.214873774564774,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -40,8 +40,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.010056427156817429,
-      "buy": 0.010681561708567135,
-      "sell": 0.009657941231912768,
+      "buy": 0.010664951079370225,
+      "sell": 0.009642922409365488,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -53,17 +53,17 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2818968911129322,
+      "spot": 0.2754995128225828,
       "buy": 0.28575175245536855,
       "sell": 0.26458284532733284,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.991839993795667,
       "buy": 8.369933205254059,
       "sell": 7.6751642388581045,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.75263363436757,
+      "spot": 37.75077010783057,
       "buy": 39.536668496331416,
       "sell": 36.254899119990874,
       "recommendation": "BUY"
@@ -222,8 +222,8 @@
     "ENERGY": {
       "symbol": "ENERGY",
       "spot": 7852.662191332231,
-      "buy": 8451.441562033398,
-      "sell": 7542.728512152802,
+      "buy": 8456.132127939507,
+      "sell": 7546.887575145601,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T15:58:33.577Z"
+  "updatedAt": "2026-12-26T15:59:35.761Z"
 }
