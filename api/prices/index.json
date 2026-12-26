@@ -53,15 +53,15 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2851697914836821,
+      "spot": 0.2847219527257732,
       "buy": 0.29819328241095805,
       "sell": 0.27343989086555215,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 8.054388055799187,
-      "buy": 8.375974608432854,
+      "buy": 8.383222275528228,
       "sell": 7.735233873338445,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T02:31:38.504Z"
+  "updatedAt": "2026-12-26T02:32:39.566Z"
 }
