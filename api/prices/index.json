@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003406572278671091,
-      "buy": 0.0035677032299748102,
-      "sell": 0.003271586852472107,
+      "spot": 0.003463731483324944,
+      "buy": 0.0036103718000680186,
+      "sell": 0.00332648112365023,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.064674139682436,
-      "buy": 14.724073724812262,
+      "buy": 14.724132152458012,
       "sell": 13.507424043859197,
       "recommendation": "BUY"
     },
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.579804537271645,
-      "buy": 13.082609790848116,
+      "buy": 13.082930677205717,
       "sell": 12.081364383794295,
       "recommendation": "HOLD"
     },
@@ -347,10 +347,10 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.7119818079472926,
-      "buy": 0.6805848325414781,
-      "sell": 0.615351118368486,
-      "recommendation": "HOLD"
+      "spot": 0.6407402903352541,
+      "buy": 0.6405091832093069,
+      "sell": 0.5791170618045047,
+      "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-26T12:37:36.055Z"
+  "updatedAt": "2026-12-26T12:38:35.500Z"
 }
