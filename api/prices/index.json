@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003409584482596175,
-      "buy": 0.0035708579112317938,
-      "sell": 0.003274479697817116,
+      "spot": 0.003406655941249234,
+      "buy": 0.003567732436222999,
+      "sell": 0.003271613634626067,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -60,8 +60,8 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.919587032956476,
-      "buy": 8.365168919864486,
+      "spot": 7.9946367985131985,
+      "buy": 8.37298084244563,
       "sell": 7.677851576910063,
       "recommendation": "BUY"
     },
@@ -77,7 +77,7 @@
       "spot": 37.73099234896144,
       "buy": 39.51595502413843,
       "sell": 36.23590505224149,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
@@ -214,9 +214,9 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 8065.883248581466,
-      "buy": 8661.023501561707,
-      "sell": 7747.315529521839,
+      "spot": 7743.078295360183,
+      "buy": 8312.566620094482,
+      "sell": 7437.239796906399,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-26T12:32:40.459Z"
+  "updatedAt": "2026-12-26T12:35:33.899Z"
 }
