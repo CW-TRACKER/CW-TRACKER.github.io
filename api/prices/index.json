@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.707913227982879,
+      "spot": 2.707874215899764,
       "buy": 2.8359632624648383,
       "sell": 2.6005747751116144,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.70780685203203,
+      "spot": 13.704157355481465,
       "buy": 14.314280275717836,
       "sell": 13.16113034410202,
       "recommendation": "HOLD"
@@ -62,7 +62,7 @@
       "symbol": "COPPER",
       "spot": 8.108709888597105,
       "buy": 8.472104680189123,
-      "sell": 7.787403046832914,
+      "sell": 7.784772069093887,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.606059758360786,
-      "buy": 39.245900172613,
-      "sell": 36.115944744404956,
+      "buy": 39.24634528619527,
+      "sell": 36.06735369537097,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -145,8 +145,8 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 562.514582014153,
-      "buy": 589.2371289951965,
-      "sell": 540.2727058766939,
+      "buy": 589.2321873984275,
+      "sell": 536.5595744516663,
       "recommendation": "BUY"
     },
     "GAS": {
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1214.6467399631817,
+      "spot": 1212.966635106053,
       "buy": 1288.674217466473,
       "sell": 1164.9062761341786,
       "recommendation": "BUY"
@@ -364,7 +364,7 @@
       "spot": 87.65966861109463,
       "buy": 93.18695534049442,
       "sell": 84.18703207771856,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T17:55:39.369Z"
+  "updatedAt": "2026-12-26T17:56:37.339Z"
 }
