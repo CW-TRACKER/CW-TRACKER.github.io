@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003487798095931314,
+      "spot": 0.003476989378598725,
       "buy": 0.0036414510607496987,
       "sell": 0.00333921367482581,
       "recommendation": "HOLD"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.2740848022262,
-      "buy": 40.0847419593017,
-      "sell": 36.757477538011315,
+      "buy": 40.07051473426572,
+      "sell": 36.74443130155453,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 57.50606256054522,
-      "buy": 61.08963990795981,
-      "sell": 55.227484298868184,
+      "buy": 61.0985327763129,
+      "sell": 55.235523233530536,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T00:17:38.283Z"
+  "updatedAt": "2026-12-26T00:18:38.988Z"
 }
