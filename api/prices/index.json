@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.061600520013394,
+      "spot": 8.063145125929182,
       "buy": 8.444582748077721,
       "sell": 7.743643580969026,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.85378295329269,
+      "spot": 37.7071958453217,
       "buy": 39.491032674839495,
       "sell": 36.213051481960605,
       "recommendation": "BUY"
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.993068555044934,
+      "spot": 14.015150060030816,
       "buy": 14.68351097749932,
       "sell": 13.459862025437493,
       "recommendation": "BUY"
@@ -228,9 +228,9 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17725.47576560131,
-      "buy": 19091.19215042249,
-      "sell": 17024.382435054227,
+      "spot": 17975.85140187007,
+      "buy": 20892.170894721767,
+      "sell": 17268.348865233966,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T16:42:34.217Z"
+  "updatedAt": "2026-12-26T16:43:39.737Z"
 }
