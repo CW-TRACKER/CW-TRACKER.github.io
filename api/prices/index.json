@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 4728.2289903664005,
-      "buy": 5058.185325453245,
-      "sell": 4541.275312328023,
+      "buy": 5023.2205742172355,
+      "sell": 4509.993776155601,
       "recommendation": "HOLD"
     },
     "FIBERGLASS": {
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.913849030745105,
-      "buy": 58.34593444178896,
-      "sell": 52.73809566294066,
+      "buy": 58.29213729864461,
+      "sell": 52.689476763710424,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T10:30:34.032Z"
+  "updatedAt": "2026-12-26T10:31:34.587Z"
 }
