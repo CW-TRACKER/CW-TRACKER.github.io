@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.687402606782389,
+      "spot": 2.687360440794351,
       "buy": 2.8144791111415373,
       "sell": 2.580873857493923,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.71856484944265,
+      "spot": 13.712555849815068,
       "buy": 14.361747441637785,
       "sell": 13.169202547973713,
       "recommendation": "HOLD"
@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.007036920270990637,
+      "spot": 0.007031983348715882,
       "buy": 0.00746911061610868,
       "sell": 0.006753341012442064,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-26T11:17:42.756Z"
+  "updatedAt": "2026-12-26T11:18:38.682Z"
 }
