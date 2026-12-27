@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003468563806308531,
+      "spot": 0.003428855813106903,
       "buy": 0.0035701718529639304,
       "sell": 0.003292987401597091,
       "recommendation": "HOLD"
@@ -46,17 +46,17 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09788938796998548,
-      "buy": 0.10139078510672364,
+      "spot": 0.0990223800917839,
+      "buy": 0.10219839045891377,
       "sell": 0.09509861842057958,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
       "spot": 0.27980337652641596,
       "buy": 0.2919400898484482,
       "sell": 0.26871621207375584,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 84.61071135847932,
       "buy": 88.28154877948735,
-      "sell": 81.25801310282117,
+      "sell": 81.2752729139653,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.11064081233297,
+      "spot": 56.0873392792849,
       "buy": 59.58238105154551,
       "sell": 53.864974060706516,
       "recommendation": "BUY"
@@ -186,7 +186,7 @@
     },
     "OIL": {
       "symbol": "OIL",
-      "spot": 1372.441211915931,
+      "spot": 1369.3173479413135,
       "buy": 1456.1465266750918,
       "sell": 1315.0773411490673,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T16:58:37.809Z"
+  "updatedAt": "2026-12-27T16:59:36.503Z"
 }
