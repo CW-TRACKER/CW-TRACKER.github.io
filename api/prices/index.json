@@ -39,9 +39,9 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.010283005658139962,
-      "buy": 0.010922224939937327,
-      "sell": 0.009875541560160373,
+      "spot": 0.010283454883782387,
+      "buy": 0.01092270209065599,
+      "sell": 0.009875972985236795,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -53,10 +53,10 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2787816460064775,
+      "spot": 0.27988957815974147,
       "buy": 0.29313223563767266,
       "sell": 0.2687989979878537,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T06:34:37.034Z"
+  "updatedAt": "2026-12-27T06:35:36.718Z"
 }
