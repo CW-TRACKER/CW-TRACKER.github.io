@@ -26,15 +26,15 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.009055366177738,
-      "buy": 6.382613975195416,
-      "sell": 5.770946768074593,
+      "buy": 6.382692903775943,
+      "sell": 5.771018132557329,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006206353994710609,
-      "buy": 0.006592157809940641,
-      "sell": 0.005960427220237396,
+      "buy": 0.006591360610481174,
+      "sell": 0.005959706416911093,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -361,10 +361,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 83.04230276784662,
+      "spot": 86.50809292473245,
       "buy": 91.96225985623454,
       "sell": 83.08107033794461,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T23:25:36.772Z"
+  "updatedAt": "2026-12-27T23:26:35.233Z"
 }
