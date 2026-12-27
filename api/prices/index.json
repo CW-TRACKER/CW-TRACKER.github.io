@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.54338173465696,
+      "spot": 84.79748643742761,
       "buy": 88.94172051442156,
       "sell": 81.4389095696434,
       "recommendation": "BUY"
@@ -222,8 +222,8 @@
     "ENERGY": {
       "symbol": "ENERGY",
       "spot": 7639.614775333128,
-      "buy": 8218.609742700446,
-      "sell": 7338.050989064196,
+      "buy": 8117.598957844484,
+      "sell": 7248.423467588078,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.44332106708405,
+      "spot": 54.79037376064639,
       "buy": 58.214721273705095,
       "sell": 52.61951239962812,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T14:07:35.112Z"
+  "updatedAt": "2026-12-27T14:08:34.216Z"
 }
