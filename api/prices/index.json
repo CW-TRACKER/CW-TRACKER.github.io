@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.584491965542703,
+      "spot": 12.530986582539494,
       "buy": 13.126571702158257,
       "sell": 12.034479071645482,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T05:45:35.835Z"
+  "updatedAt": "2026-12-27T05:46:36.042Z"
 }
