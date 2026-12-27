@@ -82,8 +82,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.54338173465696,
-      "buy": 88.67499765641416,
-      "sell": 81.19486692352129,
+      "buy": 88.94172051442156,
+      "sell": 81.4389095696434,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.44332106708405,
-      "buy": 57.84591999953396,
-      "sell": 52.28620970355824,
+      "buy": 58.214721273705095,
+      "sell": 52.61951239962812,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T14:05:39.832Z"
+  "updatedAt": "2026-12-27T14:07:35.112Z"
 }
