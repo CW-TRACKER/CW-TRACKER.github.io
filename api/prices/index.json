@@ -32,9 +32,9 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006140742242834815,
-      "buy": 0.00652246745222816,
-      "sell": 0.005897415333989079,
+      "spot": 0.006207086284506239,
+      "buy": 0.0065929356208716825,
+      "sell": 0.005961130493050329,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -61,8 +61,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.967501116030085,
-      "buy": 8.344431430275407,
-      "sell": 7.6517896555835385,
+      "buy": 8.22916399562903,
+      "sell": 7.566767266418188,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -270,10 +270,10 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.737690844663055,
-      "buy": 13.30557086524009,
-      "sell": 12.232993493087838,
-      "recommendation": "SELL"
+      "spot": 12.526713093907421,
+      "buy": 13.04195759693033,
+      "sell": 12.030343928789856,
+      "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T11:35:34.429Z"
+  "updatedAt": "2026-12-27T11:39:37.738Z"
 }
