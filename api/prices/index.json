@@ -172,7 +172,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 526.9042518655724,
+      "spot": 527.181078496736,
       "buy": 560.2448612782908,
       "sell": 506.2948191360668,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T02:42:37.269Z"
+  "updatedAt": "2026-12-27T02:43:34.739Z"
 }
