@@ -102,9 +102,9 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 84.38706774919189,
-      "buy": 88.42909836525611,
-      "sell": 81.04380809106502,
+      "spot": 84.77472664707041,
+      "buy": 88.8354421110938,
+      "sell": 81.41610999166576,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 54.53730707531619,
-      "buy": 57.93564466367733,
-      "sell": 52.37635794734726,
+      "buy": 57.91982872397922,
+      "sell": 52.362060639106275,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -270,16 +270,16 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.795180025607353,
+      "spot": 12.699418072118508,
       "buy": 13.298636279955186,
       "sell": 12.196237127618767,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.73194811582686,
-      "buy": 58.15263425882277,
-      "sell": 52.56340153966121,
+      "buy": 58.045647975219325,
+      "sell": 52.466713134931126,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T13:31:39.019Z"
+  "updatedAt": "2026-12-27T13:32:35.086Z"
 }
