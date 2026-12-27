@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006125646274685726,
+      "spot": 0.006140742242834815,
       "buy": 0.00652246745222816,
       "sell": 0.005897415333989079,
       "recommendation": "HOLD"
@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.929185573153709,
-      "buy": 8.304303076108528,
-      "sell": 7.61499236053676,
-      "recommendation": "BUY"
+      "spot": 7.967501116030085,
+      "buy": 8.344431430275407,
+      "sell": 7.6517896555835385,
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T11:34:33.171Z"
+  "updatedAt": "2026-12-27T11:35:34.429Z"
 }
