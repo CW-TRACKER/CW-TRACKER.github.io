@@ -75,7 +75,7 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 38.08273085880318,
-      "buy": 39.76279544079505,
+      "buy": 39.776169275746874,
       "sell": 36.573705969534444,
       "recommendation": "HOLD"
     },
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 52.96475140081684,
+      "spot": 53.142363736619494,
       "buy": 56.453677124201114,
       "sell": 51.03668574419259,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T06:25:41.191Z"
+  "updatedAt": "2026-12-27T06:26:40.518Z"
 }
