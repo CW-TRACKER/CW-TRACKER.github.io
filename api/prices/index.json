@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.8991484584282805,
+      "spot": 7.894905761654372,
       "buy": 8.246497013785254,
       "sell": 7.582070877477443,
       "recommendation": "HOLD"
@@ -230,7 +230,7 @@
       "symbol": "HYDROGEN",
       "spot": 17649.662637834077,
       "buy": 18860.465734317368,
-      "sell": 16951.565211845384,
+      "sell": 16852.751059537622,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T21:28:40.223Z"
+  "updatedAt": "2026-12-27T21:29:43.125Z"
 }
