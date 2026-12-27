@@ -4,23 +4,23 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003471942045832456,
+      "spot": 0.003461640020415178,
       "buy": 0.0036253756774827926,
       "sell": 0.003324472534957944,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7147175453881376,
-      "buy": 2.842039108191254,
-      "sell": 2.6067475848104036,
+      "spot": 2.714301714982453,
+      "buy": 2.841887631114029,
+      "sell": 2.6060074075657353,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.548648545176995,
-      "buy": 14.19007648874024,
-      "sell": 13.035122577504618,
+      "buy": 14.181246192020497,
+      "sell": 13.003693044125793,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.873254990122189,
+      "spot": 7.862923475309951,
       "buy": 8.234939015249328,
       "sell": 7.5513562672543,
       "recommendation": "HOLD"
@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 84.97154190591833,
       "buy": 89.00537040643829,
-      "sell": 81.66408532443562,
+      "sell": 81.66671580608936,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 947.3934367395544,
+      "spot": 925.7127020402659,
       "buy": 984.638167926057,
       "sell": 889.0468409694953,
       "recommendation": "BUY"
@@ -210,7 +210,7 @@
       "spot": 4610.469906008396,
       "buy": 4931.765816418399,
       "sell": 4428.167501048398,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -270,9 +270,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.59383528832087,
-      "buy": 13.192414766934474,
-      "sell": 12.094837644770278,
+      "spot": 12.599365117906343,
+      "buy": 13.198208061890533,
+      "sell": 12.100148376647931,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T00:37:40.635Z"
+  "updatedAt": "2026-12-27T00:38:36.428Z"
 }
