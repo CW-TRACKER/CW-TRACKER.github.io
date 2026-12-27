@@ -26,8 +26,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.0514577745518,
-      "buy": 6.427652439018454,
-      "sell": 5.8116689833578405,
+      "buy": 6.427267491715623,
+      "sell": 5.811320927374504,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 54.522419900294985,
+      "spot": 54.645989315625165,
       "buy": 58.05110726568296,
       "sell": 52.48073392802284,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T13:36:34.064Z"
+  "updatedAt": "2026-12-27T13:37:33.731Z"
 }
