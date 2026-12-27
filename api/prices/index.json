@@ -158,7 +158,7 @@
     },
     "STONE": {
       "symbol": "STONE",
-      "spot": 176.2383304470876,
+      "spot": 176.4920454325182,
       "buy": 187.51696095165767,
       "sell": 169.4991518046597,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T19:10:35.294Z"
+  "updatedAt": "2026-12-27T19:11:35.215Z"
 }
