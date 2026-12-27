@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003381162838506413,
+      "spot": 0.003380624953035262,
       "buy": 0.0035320767050355415,
       "sell": 0.003246667689354011,
       "recommendation": "HOLD"
@@ -12,13 +12,13 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.6999238018082283,
-      "buy": 2.8276367648194376,
-      "sell": 2.59293939584832,
+      "buy": 2.8275605318933477,
+      "sell": 2.5928694904295813,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.191395266666925,
+      "spot": 12.188499123528977,
       "buy": 12.765087762828744,
       "sell": 11.705530674883816,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.007897815616753,
+      "spot": 8.008041570010219,
       "buy": 8.386872170021595,
       "sell": 7.690723496321936,
       "recommendation": "HOLD"
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.3156559848874,
+      "spot": 54.18300844258205,
       "buy": 57.56929485692955,
       "sell": 52.03621049665745,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T18:58:34.482Z"
+  "updatedAt": "2026-12-27T18:59:40.048Z"
 }
