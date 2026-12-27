@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 55.0316483776931,
+      "spot": 55.055110632968095,
       "buy": 58.48575266245038,
       "sell": 52.873644847572535,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T23:02:35.142Z"
+  "updatedAt": "2026-12-27T23:03:35.357Z"
 }
