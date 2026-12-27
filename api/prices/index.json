@@ -19,7 +19,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 13.571825463180364,
-      "buy": 14.207823513354239,
+      "buy": 14.214351155656503,
       "sell": 13.034048495903058,
       "recommendation": "HOLD"
     },
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.917802571753077,
+      "spot": 7.912692031269818,
       "buy": 8.287029180799177,
       "sell": 7.599152372862098,
       "recommendation": "HOLD"
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 53.46713526333374,
+      "spot": 53.52708347799621,
       "buy": 56.862397386307286,
       "sell": 51.406161924993484,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T04:28:38.790Z"
+  "updatedAt": "2026-12-27T04:29:38.847Z"
 }
