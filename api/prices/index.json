@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.90766002118238,
-      "buy": 39.70098109212966,
-      "sell": 36.405572290980096,
+      "buy": 39.68699937966242,
+      "sell": 36.392751186659964,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T12:25:34.577Z"
+  "updatedAt": "2026-12-27T12:26:36.090Z"
 }
