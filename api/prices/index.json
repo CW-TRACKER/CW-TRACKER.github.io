@@ -20,7 +20,7 @@
       "symbol": "FIRE",
       "spot": 13.373068583834954,
       "buy": 14.006178136940363,
-      "sell": 12.843167186965642,
+      "sell": 12.85959838605,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T11:51:34.117Z"
+  "updatedAt": "2026-12-27T11:52:34.194Z"
 }
