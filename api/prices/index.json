@@ -53,7 +53,7 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2791721969296771,
+      "spot": 0.2796565224115575,
       "buy": 0.2928881515087085,
       "sell": 0.26857517701829386,
       "recommendation": "HOLD"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.519057357485849,
-      "buy": 13.108556610656365,
-      "sell": 12.02299154923634,
+      "buy": 13.297439077659982,
+      "sell": 12.27983182712317,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T10:04:35.468Z"
+  "updatedAt": "2026-12-27T10:05:37.483Z"
 }
