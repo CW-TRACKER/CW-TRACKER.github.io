@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003448002083985075,
+      "spot": 0.003446785393006721,
       "buy": 0.0036098184249037405,
       "sell": 0.003310206522148356,
       "recommendation": "HOLD"
@@ -48,19 +48,19 @@
       "symbol": "CLAY",
       "spot": 0.09696603932602217,
       "buy": 0.10139078510672364,
-      "sell": 0.093123760153325,
+      "sell": 0.09433992535512992,
       "recommendation": "BUY"
     },
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2769107074248705,
-      "buy": 0.29001240255548216,
-      "sell": 0.26593816429951095,
+      "buy": 0.2901614465253716,
+      "sell": 0.2660748350828847,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.829589667823728,
+      "spot": 7.778739472031737,
       "buy": 8.059138356463595,
       "sell": 7.470507660443054,
       "recommendation": "BUY"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.435388408363764,
+      "spot": 37.43647015582413,
       "buy": 39.2074985827404,
       "sell": 35.953053262734734,
       "recommendation": "HOLD"
@@ -340,7 +340,7 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.025222218121106855,
+      "spot": 0.02494139305221038,
       "buy": 0.026491831632982254,
       "sell": 0.02395309051880675,
       "recommendation": "BUY"
@@ -364,7 +364,7 @@
       "spot": 87.60537938278908,
       "buy": 93.12921876619312,
       "sell": 84.13489324477561,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T16:26:40.345Z"
+  "updatedAt": "2026-12-27T16:27:34.117Z"
 }
