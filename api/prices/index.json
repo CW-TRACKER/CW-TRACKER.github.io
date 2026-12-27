@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.697503340747086,
+      "spot": 2.696988503461672,
       "buy": 2.8245626161770527,
       "sell": 2.5901204085769822,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.326988336486913,
+      "spot": 13.326535066557902,
       "buy": 13.944880414047123,
       "sell": 12.798471329189463,
       "recommendation": "HOLD"
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 52.96475140081684,
-      "buy": 56.2649846485007,
-      "sell": 50.8661108555448,
+      "buy": 56.453677124201114,
+      "sell": 51.03668574419259,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T06:24:36.803Z"
+  "updatedAt": "2026-12-27T06:25:41.191Z"
 }
