@@ -5,7 +5,7 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003396557506112887,
-      "buy": 0.0035539557608156125,
+      "buy": 0.003557214758388,
       "sell": 0.003261968915275009,
       "recommendation": "HOLD"
     },
@@ -53,17 +53,17 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2763663130805069,
+      "spot": 0.2796687486436814,
       "buy": 0.2927963675701493,
       "sell": 0.26858691878887553,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.948380630837882,
-      "buy": 8.32440630340416,
-      "sell": 7.633426816842371,
-      "recommendation": "HOLD"
+      "buy": 8.324540799947172,
+      "sell": 7.633550148812455,
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 53.025055308329634,
-      "buy": 56.32905053807887,
-      "sell": 50.92402537059136,
+      "buy": 56.3526255301629,
+      "sell": 50.945336775671194,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -214,7 +214,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 8235.610210790777,
+      "spot": 8232.118385261516,
       "buy": 8840.513307936542,
       "sell": 7906.9959770533305,
       "recommendation": "BUY"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.572238254251925,
-      "buy": 13.169788759306382,
-      "sell": 12.074096308122114,
+      "buy": 13.256865623945304,
+      "sell": 12.153919928698269,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T07:37:36.906Z"
+  "updatedAt": "2026-12-27T07:38:33.525Z"
 }
