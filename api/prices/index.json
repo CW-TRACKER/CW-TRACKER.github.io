@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6907867477890828,
+      "spot": 2.690316066653192,
       "buy": 2.8175745488424195,
       "sell": 2.583712366800495,
       "recommendation": "HOLD"
@@ -88,7 +88,7 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 94.11867909032372,
+      "spot": 93.15046531985746,
       "buy": 98.62965936343046,
       "sell": 89.46106738186874,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T14:27:33.125Z"
+  "updatedAt": "2026-12-27T14:28:34.859Z"
 }
