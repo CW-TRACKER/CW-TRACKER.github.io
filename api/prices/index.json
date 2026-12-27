@@ -60,9 +60,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.935061630828835,
-      "buy": 8.31045714578572,
-      "sell": 7.620635580277841,
+      "spot": 7.954630122997756,
+      "buy": 8.330951475846787,
+      "sell": 7.639428673781951,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -74,15 +74,15 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 38.07408667870125,
-      "buy": 39.875281632920036,
-      "sell": 36.565404313938394,
-      "recommendation": "HOLD"
+      "spot": 37.771750474204836,
+      "buy": 39.55864147313036,
+      "sell": 36.275048142080344,
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.03040719429188,
-      "buy": 87.96312001275545,
+      "buy": 88.45950909522725,
       "sell": 81.66107849994461,
       "recommendation": "BUY"
     },
@@ -145,7 +145,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 570.57866083073,
-      "buy": 595.8320532380084,
+      "buy": 595.8795731027058,
       "sell": 548.0182757601758,
       "recommendation": "BUY"
     },
@@ -207,10 +207,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4610.469906008396,
+      "spot": 5142.398735177775,
       "buy": 5502.966637885389,
       "sell": 4939.087771899213,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -292,13 +292,13 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.491520530824427,
-      "buy": 22.83081499904434,
-      "sell": 20.639956403765936,
+      "buy": 22.590851573538913,
+      "sell": 20.42303548455981,
       "recommendation": "BUY"
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 386.1876065205951,
+      "spot": 386.14477099352024,
       "buy": 410.17201353699414,
       "sell": 370.8440481236153,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T07:24:36.013Z"
+  "updatedAt": "2026-12-27T07:25:34.597Z"
 }
