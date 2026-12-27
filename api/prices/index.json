@@ -61,8 +61,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.9657710055233615,
-      "buy": 8.342619275184308,
-      "sell": 7.650128098298385,
+      "buy": 8.34569175969211,
+      "sell": 7.652945535581437,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 55.661619789785895,
-      "buy": 59.1301010736471,
-      "sell": 53.45612261960653,
+      "buy": 59.0242225839043,
+      "sell": 53.36041067850637,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -130,7 +130,7 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 274.10625857623614,
+      "spot": 274.1209413078212,
       "buy": 291.1687924074594,
       "sell": 263.2589862609487,
       "recommendation": "BUY"
@@ -361,10 +361,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 91.43874359638468,
+      "spot": 83.37675518160012,
       "buy": 88.63214818961697,
       "sell": 80.07376555471926,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T19:08:36.260Z"
+  "updatedAt": "2026-12-27T19:09:35.479Z"
 }
