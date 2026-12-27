@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.8143819679581314,
+      "spot": 7.814200130687946,
       "buy": 8.183909724053766,
       "sell": 7.504563569922421,
       "recommendation": "BUY"
@@ -221,7 +221,7 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 7633.381708045687,
+      "spot": 7639.614775333128,
       "buy": 8218.609742700446,
       "sell": 7338.050989064196,
       "recommendation": "BUY"
@@ -271,13 +271,13 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.795180025607353,
-      "buy": 13.29797858239464,
+      "buy": 13.298636279955186,
       "sell": 12.288204893286958,
       "recommendation": "SELL"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.51943720524388,
+      "spot": 54.73194811582686,
       "buy": 58.15263425882277,
       "sell": 52.56340153966121,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T13:29:36.652Z"
+  "updatedAt": "2026-12-27T13:30:33.581Z"
 }
