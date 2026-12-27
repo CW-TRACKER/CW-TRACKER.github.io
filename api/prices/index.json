@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003382655247524833,
+      "spot": 0.003388495638718997,
       "buy": 0.0035487715632555243,
       "sell": 0.003254226499361878,
       "recommendation": "HOLD"
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 55.03919572157897,
-      "buy": 58.46884485221169,
-      "sell": 52.85836052423649,
+      "buy": 58.460826645121216,
+      "sell": 52.85111222473755,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -214,9 +214,9 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 8116.008460489727,
-      "buy": 8623.329254972376,
-      "sell": 7713.778029984602,
+      "spot": 8037.273401821957,
+      "buy": 8630.1355090309,
+      "sell": 7719.833808782191,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T22:59:34.454Z"
+  "updatedAt": "2026-12-27T23:00:35.530Z"
 }
