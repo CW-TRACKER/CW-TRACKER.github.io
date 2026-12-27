@@ -54,13 +54,13 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.27994131048314286,
-      "buy": 0.2918182625456074,
+      "buy": 0.2918366391758931,
       "sell": 0.26884868043024035,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.810590623633871,
+      "spot": 7.81245849544822,
       "buy": 8.182085676743217,
       "sell": 7.502890946604847,
       "recommendation": "BUY"
@@ -75,13 +75,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.39319242046751,
-      "buy": 38.998663688714416,
+      "buy": 39.00063060767655,
       "sell": 35.91151206192878,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.69593368397963,
+      "spot": 85.31991027360468,
       "buy": 89.49008933565428,
       "sell": 81.94064646065374,
       "recommendation": "BUY"
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 54.90997310136948,
+      "spot": 55.00360070907401,
       "buy": 58.431029141379256,
       "sell": 52.82417587396488,
       "recommendation": "BUY"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.604070092245827,
-      "buy": 13.20006101050222,
+      "buy": 13.203137202202765,
       "sell": 12.104666934922259,
       "recommendation": "HOLD"
     },
@@ -305,9 +305,9 @@
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
-      "spot": 424.5421443888867,
-      "buy": 451.8977424420877,
-      "sell": 407.73048988727675,
+      "spot": 435.69580961697864,
+      "buy": 463.78304503033917,
+      "sell": 418.44262055927686,
       "recommendation": "BUY"
     },
     "KEY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T14:55:34.386Z"
+  "updatedAt": "2026-12-27T14:56:38.500Z"
 }
