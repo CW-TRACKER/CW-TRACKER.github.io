@@ -75,7 +75,7 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.0856300693514,
-      "buy": 38.79308411270301,
+      "buy": 38.800353555394665,
       "sell": 35.61613656251177,
       "recommendation": "BUY"
     },
@@ -109,10 +109,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 159.34107269916674,
+      "spot": 153.5350321348268,
       "buy": 163.33908484263213,
       "sell": 147.45412459689427,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -180,8 +180,8 @@
     "CEMENT": {
       "symbol": "CEMENT",
       "spot": 978.5052286988728,
-      "buy": 1040.832240929318,
-      "sell": 939.7488086678707,
+      "buy": 1039.3765544218015,
+      "sell": 938.4354303400632,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -193,7 +193,7 @@
     },
     "ACID": {
       "symbol": "ACID",
-      "spot": 1022.1929368890299,
+      "spot": 1021.9880494466659,
       "buy": 1085.7418960977275,
       "sell": 981.4942951615732,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-27T21:53:34.559Z"
+  "updatedAt": "2026-12-27T21:54:34.100Z"
 }
