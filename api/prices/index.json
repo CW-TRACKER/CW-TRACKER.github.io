@@ -207,9 +207,9 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4930.462159552014,
-      "buy": 5275.3343833259005,
-      "sell": 4735.521067571687,
+      "spot": 4895.786412630121,
+      "buy": 5238.094630133681,
+      "sell": 4702.214837520429,
       "recommendation": "HOLD"
     },
     "FIBERGLASS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T09:57:35.727Z"
+  "updatedAt": "2026-12-27T09:58:33.109Z"
 }
