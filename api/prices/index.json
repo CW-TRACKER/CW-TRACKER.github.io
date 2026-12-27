@@ -12,7 +12,7 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.713578577693998,
-      "buy": 2.8401698573701433,
+      "buy": 2.840838512340784,
       "sell": 2.6060531018069204,
       "recommendation": "HOLD"
     },
@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.043969317744489,
+      "spot": 6.044269156275345,
       "buy": 6.4200169216320475,
       "sell": 5.804765213683132,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.878264340710346,
+      "spot": 7.891613547009374,
       "buy": 8.264986670879573,
       "sell": 7.578909501078439,
       "recommendation": "BUY"
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.53630226110856,
+      "spot": 84.66319567967481,
       "buy": 88.80076112712459,
       "sell": 81.30993646588223,
       "recommendation": "BUY"
@@ -95,14 +95,14 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.972453667251225,
+      "spot": 13.993200033043317,
       "buy": 14.660509928181161,
       "sell": 13.438781622004544,
       "recommendation": "BUY"
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 83.89285344904688,
+      "spot": 84.08465145902238,
       "buy": 88.1121064079597,
       "sell": 80.75337194279687,
       "recommendation": "BUY"
@@ -271,15 +271,15 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.517333927389696,
-      "buy": 13.061904534580416,
+      "buy": 13.067612065116583,
       "sell": 12.0213364096779,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.66284728030812,
-      "buy": 58.0792030895143,
-      "sell": 52.49703843311727,
+      "buy": 58.171630685347054,
+      "sell": 52.58056947603471,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -355,7 +355,7 @@
     "TILE": {
       "symbol": "TILE",
       "spot": 191.61964487767486,
-      "buy": 197.94117345274785,
+      "buy": 201.6931154567883,
       "sell": 184.02783395687052,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T11:58:35.263Z"
+  "updatedAt": "2026-12-27T11:59:38.421Z"
 }
