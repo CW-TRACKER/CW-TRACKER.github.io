@@ -67,14 +67,14 @@
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 11.604819419716389,
+      "spot": 11.602035387649796,
       "buy": 12.32426494000829,
       "sell": 11.142316159267276,
       "recommendation": "BUY"
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.48544050067824,
+      "spot": 37.48175308021857,
       "buy": 39.254923903443235,
       "sell": 35.9965418571247,
       "recommendation": "HOLD"
@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 84.95239699734299,
       "buy": 88.17915068138458,
-      "sell": 81.58615945541158,
+      "sell": 81.613805876138,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.584491965542703,
-      "buy": 13.116772998403263,
+      "buy": 13.116934068971332,
       "sell": 12.085864514352036,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T03:13:39.229Z"
+  "updatedAt": "2026-12-27T03:14:34.344Z"
 }
