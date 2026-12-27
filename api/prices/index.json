@@ -104,7 +104,7 @@
       "symbol": "HEAT",
       "spot": 82.00099169446263,
       "buy": 85.16038767859746,
-      "sell": 78.75171551915902,
+      "sell": 78.64947423238809,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.26950828539513,
+      "spot": 54.35554782594299,
       "buy": 57.75264640393835,
       "sell": 52.2019139809946,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T23:28:35.604Z"
+  "updatedAt": "2026-12-27T23:29:36.613Z"
 }
