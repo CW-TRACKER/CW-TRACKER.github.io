@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 55.14659616739149,
+      "spot": 55.154439764354066,
       "buy": 58.59127874738697,
       "sell": 52.9690383138487,
       "recommendation": "BUY"
@@ -193,7 +193,7 @@
     },
     "ACID": {
       "symbol": "ACID",
-      "spot": 1021.9806744352832,
+      "spot": 1022.1929368890299,
       "buy": 1085.9595873601031,
       "sell": 981.6910646975246,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T20:16:36.256Z"
+  "updatedAt": "2026-12-27T20:17:34.479Z"
 }
