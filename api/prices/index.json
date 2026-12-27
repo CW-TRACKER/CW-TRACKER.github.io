@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.9657710055233615,
+      "spot": 7.968704689613709,
       "buy": 8.34569175969211,
       "sell": 7.652945535581437,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 55.661619789785895,
+      "spot": 55.561959045410795,
       "buy": 59.0242225839043,
       "sell": 53.36041067850637,
       "recommendation": "BUY"
@@ -159,8 +159,8 @@
     "STONE": {
       "symbol": "STONE",
       "spot": 176.2383304470876,
-      "buy": 187.24735860829048,
-      "sell": 169.25548897431605,
+      "buy": 187.51696095165767,
+      "sell": 169.4991518046597,
       "recommendation": "BUY"
     },
     "STEAM": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T19:09:35.479Z"
+  "updatedAt": "2026-12-27T19:10:35.294Z"
 }
