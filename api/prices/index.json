@@ -18,21 +18,21 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.441468896810276,
+      "spot": 13.44041387777836,
       "buy": 14.076713124061571,
       "sell": 12.907843972387873,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.049713296437962,
+      "spot": 6.049133696013481,
       "buy": 6.425183878104412,
       "sell": 5.809436996303079,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00626812774436584,
+      "spot": 0.00626716496642004,
       "buy": 0.006656748957886481,
       "sell": 0.006018828557230665,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-27T14:01:36.212Z"
+  "updatedAt": "2026-12-27T14:02:36.609Z"
 }
