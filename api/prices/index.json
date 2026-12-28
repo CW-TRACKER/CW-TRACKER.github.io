@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.681251897488985,
+      "spot": 2.682182209521533,
       "buy": 2.8090559307291962,
       "sell": 2.5759008134210295,
       "recommendation": "HOLD"
@@ -39,7 +39,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.009940198587843951,
+      "spot": 0.009881955076739174,
       "buy": 0.010496243973969773,
       "sell": 0.00949038260797693,
       "recommendation": "HOLD"
@@ -47,7 +47,7 @@
     "CLAY": {
       "symbol": "CLAY",
       "spot": 0.0969304689661718,
-      "buy": 0.1014219819809788,
+      "buy": 0.1015160281473483,
       "sell": 0.09308960767728759,
       "recommendation": "HOLD"
     },
@@ -207,10 +207,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4731.738633173463,
+      "spot": 4699.134536720215,
       "buy": 5026.949580033641,
       "sell": 4513.330020076212,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T21:59:34.431Z"
+  "updatedAt": "2026-12-28T22:00:37.635Z"
 }
