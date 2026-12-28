@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.871267647223295,
+      "spot": 7.867449994555092,
       "buy": 8.239674937041263,
       "sell": 7.5557033693611855,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -81,9 +81,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.85328505550974,
-      "buy": 88.87544398270154,
-      "sell": 81.49097461701336,
+      "spot": 84.98931218505237,
+      "buy": 89.14307240799033,
+      "sell": 81.62313939404451,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 53.26522482498433,
-      "buy": 56.58420279774623,
-      "sell": 51.154678767869946,
+      "buy": 55.79102268641883,
+      "sell": 50.43765679267256,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -187,8 +187,8 @@
     "OIL": {
       "symbol": "OIL",
       "spot": 1302.9770128365994,
-      "buy": 1385.5596034772689,
-      "sell": 1251.3643641816748,
+      "buy": 1387.1563696233738,
+      "sell": 1252.8056630776364,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T18:32:35.187Z"
+  "updatedAt": "2026-12-28T18:33:36.371Z"
 }
