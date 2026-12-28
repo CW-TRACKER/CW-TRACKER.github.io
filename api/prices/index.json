@@ -89,7 +89,7 @@
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 92.33330596415198,
-      "buy": 98.14041907910968,
+      "buy": 96.75262410155482,
       "sell": 88.6962500183913,
       "recommendation": "BUY"
     },
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.694026234604673,
-      "buy": 13.293745312283434,
-      "sell": 12.191058920336392,
+      "buy": 13.217978891515061,
+      "sell": 12.11827235608033,
       "recommendation": "SELL"
     },
     "SANDWRAP": {
@@ -320,8 +320,8 @@
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
       "spot": 220.8832561760225,
-      "buy": 236.92961400824416,
-      "sell": 212.156546154605,
+      "buy": 232.46764201085506,
+      "sell": 208.18017198626458,
       "recommendation": "BUY"
     },
     "GLASSKEY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T09:15:34.455Z"
+  "updatedAt": "2026-12-28T09:16:33.924Z"
 }
