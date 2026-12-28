@@ -284,7 +284,7 @@
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 3295.6481779207506,
+      "spot": 3430.0288822611988,
       "buy": 3794.120925351636,
       "sell": 3295.743936062678,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T05:01:33.577Z"
+  "updatedAt": "2026-12-28T05:02:34.153Z"
 }
