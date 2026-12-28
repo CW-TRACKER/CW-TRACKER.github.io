@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 53.99390415377952,
-      "buy": 57.35834081499055,
-      "sell": 51.85448600000351,
+      "buy": 56.95531089079355,
+      "sell": 51.490154117979046,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -201,16 +201,16 @@
     "SULFUR": {
       "symbol": "SULFUR",
       "spot": 2462.6339485502754,
-      "buy": 2629.225775045929,
-      "sell": 2365.2032083407234,
+      "buy": 2642.907169342924,
+      "sell": 2377.479352900463,
       "recommendation": "BUY"
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4730.558971530496,
+      "spot": 4697.967046015873,
       "buy": 5025.696186015094,
       "sell": 4512.208642703137,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 93.33646976016092,
+      "spot": 92.62229701917782,
       "buy": 98.4648029819821,
       "sell": 88.95309191975699,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-28T19:47:39.579Z"
+  "updatedAt": "2026-12-28T19:48:39.784Z"
 }
