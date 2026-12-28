@@ -88,14 +88,14 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 90.97262861202263,
+      "spot": 90.7082815446434,
       "buy": 96.49151523684202,
       "sell": 87.11558915158928,
       "recommendation": "BUY"
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.963732550169757,
+      "spot": 13.953675118446952,
       "buy": 14.619092486858218,
       "sell": 13.400822619062486,
       "recommendation": "BUY"
@@ -144,7 +144,7 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 559.6104620655997,
+      "spot": 559.5674388913947,
       "buy": 586.3600839512801,
       "sell": 537.3951088076911,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T12:58:33.602Z"
+  "updatedAt": "2026-12-28T12:59:34.042Z"
 }
