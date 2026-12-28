@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.6048653865412,
+      "spot": 37.82218905513678,
       "buy": 39.611466374016835,
       "sell": 36.323488100815815,
       "recommendation": "HOLD"
@@ -320,8 +320,8 @@
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
       "spot": 216.74356789316082,
-      "buy": 232.46764201085506,
-      "sell": 208.18017198626458,
+      "buy": 237.09263878822605,
+      "sell": 212.30181857280505,
       "recommendation": "BUY"
     },
     "GLASSKEY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T13:32:34.332Z"
+  "updatedAt": "2026-12-28T13:33:35.167Z"
 }
