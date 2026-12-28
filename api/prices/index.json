@@ -46,7 +46,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09903302893090833,
+      "spot": 0.09901244866419924,
       "buy": 0.10357388911079542,
       "sell": 0.0950890805257919,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.811810159233686,
+      "spot": 7.855934598813984,
       "buy": 8.22761901776963,
       "sell": 7.544644318728844,
       "recommendation": "BUY"
@@ -74,15 +74,15 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.28366111204159,
+      "spot": 37.28100764661148,
       "buy": 39.04468093462513,
       "sell": 35.80375093530817,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.08954549469557,
-      "buy": 90.10113401892387,
+      "buy": 90.15470746451939,
       "sell": 82.67980573595419,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T03:55:37.506Z"
+  "updatedAt": "2026-12-28T03:56:39.652Z"
 }
