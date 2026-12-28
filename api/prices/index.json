@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 5.99753291835056,
+      "spot": 5.9975884897273835,
       "buy": 6.370434230821451,
       "sell": 5.7599342659719195,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T09:45:34.634Z"
+  "updatedAt": "2026-12-28T09:46:34.628Z"
 }
