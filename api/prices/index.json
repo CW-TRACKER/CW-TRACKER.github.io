@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7142490016204373,
+      "spot": 2.7259124672225132,
       "buy": 2.8517631879616676,
       "sell": 2.617898261476523,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.61333003108615,
+      "spot": 12.61092528448981,
       "buy": 13.2074983212159,
       "sell": 12.111218240802732,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.796915950218517,
+      "spot": 7.7737700261382665,
       "buy": 8.141566516848776,
       "sell": 7.465735499589136,
       "recommendation": "BUY"
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 54.75521696135533,
-      "buy": 58.16714932377661,
-      "sell": 52.58563370408032,
+      "buy": 58.0559104917652,
+      "sell": 52.48507595193217,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -131,8 +131,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 273.0491883660357,
-      "buy": 290.0303709713345,
-      "sell": 262.22970101827593,
+      "buy": 290.4183928338202,
+      "sell": 262.5805246890067,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -173,8 +173,8 @@
     "FUEL": {
       "symbol": "FUEL",
       "spot": 520.2126985980638,
-      "buy": 552.837521370693,
-      "sell": 499.60249626050376,
+      "buy": 551.725063092773,
+      "sell": 498.5974185815146,
       "recommendation": "BUY"
     },
     "CEMENT": {
@@ -270,10 +270,10 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.508178368812763,
-      "buy": 13.102676829001732,
-      "sell": 12.012574543790315,
-      "recommendation": "HOLD"
+      "spot": 12.76381881118248,
+      "buy": 13.246241327498108,
+      "sell": 12.258086242515452,
+      "recommendation": "SELL"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
@@ -313,8 +313,8 @@
     "KEY": {
       "symbol": "KEY",
       "spot": 100.32626739275477,
-      "buy": 106.90115664201836,
-      "sell": 96.35463189461859,
+      "buy": 110.39291143630732,
+      "sell": 99.49685893223891,
       "recommendation": "BUY"
     },
     "CERAMICKEY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T11:44:35.310Z"
+  "updatedAt": "2026-12-28T11:46:36.756Z"
 }
