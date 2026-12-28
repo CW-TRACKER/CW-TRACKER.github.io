@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003268560282872281,
+      "spot": 0.003278829683733135,
       "buy": 0.003433918402020354,
       "sell": 0.003148906057786389,
       "recommendation": "HOLD"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.28522381268717,
-      "buy": 39.04909657309946,
-      "sell": 35.80780003634881,
+      "buy": 39.04996310943725,
+      "sell": 35.8085946424304,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 4796.768591657377,
-      "buy": 5131.77337592317,
-      "sell": 4607.10780813007,
+      "buy": 5060.686833123736,
+      "sell": 4543.513265297187,
       "recommendation": "HOLD"
     },
     "FIBERGLASS": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-28T18:12:37.277Z"
+  "updatedAt": "2026-12-28T18:13:37.492Z"
 }
