@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003388604679698061,
+      "spot": 0.003388610396347003,
       "buy": 0.003548891748922557,
       "sell": 0.00325433670971889,
       "recommendation": "HOLD"
@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006030315418257313,
+      "spot": 0.005999119604870667,
       "buy": 0.0063720411640491885,
       "sell": 0.005761404492967361,
       "recommendation": "HOLD"
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.065964737314784,
-      "buy": 14.54891176271037,
+      "buy": 14.575843996833001,
       "sell": 13.508934925450845,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T10:09:39.811Z"
+  "updatedAt": "2026-12-28T10:10:38.007Z"
 }
