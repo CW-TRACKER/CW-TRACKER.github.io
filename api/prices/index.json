@@ -5,8 +5,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003393688784122877,
-      "buy": 0.003554210344582805,
-      "sell": 0.00325921386637988,
+      "buy": 0.0035549192806471875,
+      "sell": 0.003259863961342812,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -18,7 +18,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.511489737360513,
+      "spot": 12.512103113164295,
       "buy": 13.104000967187886,
       "sell": 12.01631188780143,
       "recommendation": "HOLD"
@@ -46,10 +46,10 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09744080148400203,
+      "spot": 0.09875261451018151,
       "buy": 0.10342438235206954,
       "sell": 0.09483955094616298,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T00:00:35.940Z"
+  "updatedAt": "2026-12-28T00:01:41.856Z"
 }
