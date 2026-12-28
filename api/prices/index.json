@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.28522381268717,
+      "spot": 37.2860512040442,
       "buy": 39.04996310943725,
       "sell": 35.8085946424304,
       "recommendation": "BUY"
@@ -207,10 +207,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4796.768591657377,
+      "spot": 4730.558971530496,
       "buy": 5060.686833123736,
       "sell": 4543.513265297187,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-28T18:13:37.492Z"
+  "updatedAt": "2026-12-28T18:14:35.717Z"
 }
