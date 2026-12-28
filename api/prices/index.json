@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003290733418518107,
+      "spot": 0.003309097337154485,
       "buy": 0.003463660677846908,
-      "sell": 0.003178403311382846,
+      "sell": 0.003177974355444682,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.8294774796578945,
+      "spot": 7.834689546950441,
       "buy": 8.205364330515634,
       "sell": 7.5242410477489,
       "recommendation": "BUY"
@@ -222,8 +222,8 @@
     "ENERGY": {
       "symbol": "ENERGY",
       "spot": 8473.61241408553,
-      "buy": 9072.024249276152,
-      "sell": 8139.191087509291,
+      "buy": 8824.487253519748,
+      "sell": 7875.77944321155,
       "recommendation": "HOLD"
     },
     "HYDROGEN": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T20:48:33.840Z"
+  "updatedAt": "2026-12-28T20:49:33.765Z"
 }
