@@ -221,7 +221,7 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 7221.58042341393,
+      "spot": 7311.834031294214,
       "buy": 7863.5382626175215,
       "sell": 7023.182100266346,
       "recommendation": "BUY"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.460400403716816,
-      "buy": 13.031937351478815,
+      "buy": 13.040470594964582,
       "sell": 11.96665886434706,
       "recommendation": "HOLD"
     },
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 79.82224372721024,
+      "spot": 85.036692038615,
       "buy": 90.39744656966417,
       "sell": 81.66795185040822,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T04:52:38.097Z"
+  "updatedAt": "2026-12-28T04:53:33.006Z"
 }
