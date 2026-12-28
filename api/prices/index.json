@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.71500693562054,
+      "spot": 2.7133744775839777,
       "buy": 2.8417237065917225,
       "sell": 2.6058570891552693,
       "recommendation": "HOLD"
@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.045373858310202,
+      "spot": 6.03958782974418,
       "buy": 6.415044568300112,
       "sell": 5.800269384457063,
       "recommendation": "HOLD"
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.914993478234718,
+      "spot": 13.91657423156393,
       "buy": 14.57629588322785,
       "sell": 13.365130071579626,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T11:31:36.450Z"
+  "updatedAt": "2026-12-28T11:32:35.576Z"
 }
