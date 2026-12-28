@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003385234139327138,
+      "spot": 0.00339088119197204,
       "buy": 0.003551269953244404,
       "sell": 0.003256517525067614,
       "recommendation": "HOLD"
@@ -25,14 +25,14 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.03326778146426,
+      "spot": 6.027548931878436,
       "buy": 6.402257241177049,
       "sell": 5.788707527254406,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006203861535031703,
+      "spot": 0.006189383838779731,
       "buy": 0.0065741327427298315,
       "sell": 0.005944129506724758,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.655675680375933,
+      "spot": 7.649307003073418,
       "buy": 7.973977948166588,
       "sell": 7.346204021299041,
       "recommendation": "BUY"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.744715371703364,
-      "buy": 39.53032730219711,
-      "sell": 36.249084301994195,
+      "buy": 39.54883230923657,
+      "sell": 36.266053227025346,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -271,13 +271,13 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.753388424155698,
-      "buy": 13.342396220153734,
+      "buy": 13.347354884642739,
       "sell": 12.248069118211731,
       "recommendation": "SELL"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 56.910987679431486,
+      "spot": 57.84520831911556,
       "buy": 61.4610153915318,
       "sell": 55.55331670617066,
       "recommendation": "BUY"
@@ -347,7 +347,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5161753858424507,
+      "spot": 0.5308791701939127,
       "buy": 0.5638909086196431,
       "sell": 0.5098432052794007,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T11:13:38.955Z"
+  "updatedAt": "2026-12-28T11:14:32.462Z"
 }
