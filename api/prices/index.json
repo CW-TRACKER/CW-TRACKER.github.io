@@ -223,7 +223,7 @@
       "symbol": "ENERGY",
       "spot": 8310.755291651732,
       "buy": 8895.656090295352,
-      "sell": 7982.7494595544385,
+      "sell": 7982.782543563732,
       "recommendation": "HOLD"
     },
     "HYDROGEN": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T20:10:33.679Z"
+  "updatedAt": "2026-12-28T20:11:35.356Z"
 }
