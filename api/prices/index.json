@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.125263513621864,
+      "spot": 6.12534016826334,
       "buy": 6.5061279246468215,
       "sell": 5.882623791316821,
       "recommendation": "HOLD"
@@ -33,8 +33,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.006470126808447666,
-      "buy": 0.006872327462955934,
-      "sell": 0.00621374803639551,
+      "buy": 0.006870820098647998,
+      "sell": 0.006212385123773033,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.830961827573503,
+      "spot": 7.869294340211373,
       "buy": 8.241606553485294,
       "sell": 7.5574746332009255,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -74,14 +74,14 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.14342418299797,
-      "buy": 38.889706427653785,
-      "sell": 35.66164069509505,
+      "spot": 37.13303396853691,
+      "buy": 38.87284867601726,
+      "sell": 35.6461822870673,
       "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 86.15763589096281,
+      "spot": 84.85717053193113,
       "buy": 88.27733666290432,
       "sell": 81.494706131499,
       "recommendation": "BUY"
@@ -200,7 +200,7 @@
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2475.8613220978573,
+      "spot": 2488.746003865765,
       "buy": 2657.176718188318,
       "sell": 2390.2829825538456,
       "recommendation": "BUY"
@@ -333,10 +333,10 @@
     },
     "DYNOKEY": {
       "symbol": "DYNOKEY",
-      "spot": 3078.0956173285103,
+      "spot": 2896.271007489001,
       "buy": 3293.8562166102756,
       "sell": 2783.7929415662675,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "BEAM": {
       "symbol": "BEAM",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T21:31:37.644Z"
+  "updatedAt": "2026-12-28T21:33:37.634Z"
 }
