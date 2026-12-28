@@ -12,8 +12,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.71500693562054,
-      "buy": 2.8434333858525367,
-      "sell": 2.6074248611100486,
+      "buy": 2.8417237065917225,
+      "sell": 2.6058570891552693,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -26,15 +26,15 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.045373858310202,
-      "buy": 6.421190300334289,
-      "sell": 5.805826141960923,
+      "buy": 6.415044568300112,
+      "sell": 5.800269384457063,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00616429508311959,
-      "buy": 0.0065474844014410585,
-      "sell": 0.00592003489299212,
+      "spot": 0.006163469616504159,
+      "buy": 0.0065466076215645545,
+      "sell": 0.005919242135490815,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -46,24 +46,24 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.0971490198472528,
+      "spot": 0.09704103261402701,
       "buy": 0.10163182273506788,
       "sell": 0.09319579025521907,
       "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.27363605580030653,
+      "spot": 0.28168176781610565,
       "buy": 0.2906460675629332,
       "sell": 0.27052017255586036,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.836121819265231,
+      "spot": 7.831741261544282,
       "buy": 8.17309051879413,
       "sell": 7.521409637239934,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -97,7 +97,7 @@
       "symbol": "SEAWATER",
       "spot": 13.914993478234718,
       "buy": 14.57629588322785,
-      "sell": 13.36361195558508,
+      "sell": 13.365130071579626,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T11:30:34.703Z"
+  "updatedAt": "2026-12-28T11:31:36.450Z"
 }
