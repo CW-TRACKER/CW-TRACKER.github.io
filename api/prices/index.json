@@ -82,8 +82,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.90926221617192,
-      "buy": 90.10871464402788,
-      "sell": 82.50666128997908,
+      "buy": 88.7982324989924,
+      "sell": 81.52414556786623,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.953675118446952,
+      "spot": 13.969199205845372,
       "buy": 14.635359892673362,
       "sell": 13.415731667785135,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T13:34:36.606Z"
+  "updatedAt": "2026-12-28T13:35:37.191Z"
 }
