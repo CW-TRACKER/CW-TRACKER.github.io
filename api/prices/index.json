@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6957401495536657,
+      "spot": 2.695858441563519,
       "buy": 2.8233790982394074,
       "sell": 2.5890351253346835,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.39402364468782,
+      "spot": 37.39753366951422,
       "buy": 39.16671995892697,
       "sell": 35.91565962964638,
       "recommendation": "HOLD"
@@ -137,7 +137,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 119.7460269545743,
+      "spot": 119.75957600881257,
       "buy": 127.22612655481758,
       "sell": 115.01434987818497,
       "recommendation": "BUY"
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.859242933307215,
+      "spot": 54.81677696211978,
       "buy": 58.242779094364444,
       "sell": 52.644869524029815,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T01:12:34.544Z"
+  "updatedAt": "2026-12-28T01:13:36.524Z"
 }
