@@ -19,20 +19,20 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.580685130548448,
-      "buy": 12.906170053563187,
+      "buy": 12.916517007841732,
       "sell": 12.082176349831316,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.037748819898451,
+      "spot": 6.0376289025805,
       "buy": 6.412963859353168,
       "sell": 5.798388079674017,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006185027142979164,
+      "spot": 0.006185126993990978,
       "buy": 0.006569611280833289,
       "sell": 0.005940041339408122,
       "recommendation": "HOLD"
@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.806205165952916,
+      "spot": 7.784816398099553,
       "buy": 8.153131286277944,
       "sell": 7.476344112181541,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 56.20267669250005,
-      "buy": 59.71553400411613,
-      "sell": 53.975860890307565,
+      "buy": 60.00532314293787,
+      "sell": 54.23775476193288,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -292,8 +292,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.550070842457814,
-      "buy": 23.955416223684455,
-      "sell": 21.656564454238787,
+      "buy": 23.94155763995998,
+      "sell": 21.644036714536714,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 84.78190100313087,
+      "spot": 84.30909303291838,
       "buy": 89.62366187739059,
       "sell": 80.96917321438379,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T13:17:34.057Z"
+  "updatedAt": "2026-12-28T13:18:35.741Z"
 }
