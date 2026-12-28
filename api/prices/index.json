@@ -95,9 +95,9 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.076968579201012,
-      "buy": 14.759275565977601,
-      "sell": 13.529300014752286,
+      "spot": 14.087452553030593,
+      "buy": 14.788822690685679,
+      "sell": 13.559573444830248,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 968.4624078588679,
+      "spot": 964.7570297380917,
       "buy": 1026.1978935741704,
       "sell": 926.5450282691455,
       "recommendation": "BUY"
@@ -210,7 +210,7 @@
       "spot": 4699.134536720215,
       "buy": 5026.949580033641,
       "sell": 4513.330020076212,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T23:23:36.147Z"
+  "updatedAt": "2026-12-28T23:24:36.847Z"
 }
