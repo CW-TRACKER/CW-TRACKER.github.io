@@ -299,8 +299,8 @@
     "ARTICLE": {
       "symbol": "ARTICLE",
       "spot": 375.5184533626889,
-      "buy": 399.0161556503072,
-      "sell": 360.64027104314147,
+      "buy": 391.62571102926375,
+      "sell": 353.9135004875873,
       "recommendation": "HOLD"
     },
     "DIPLOMA": {
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 81.012711237021,
+      "spot": 80.19533015627715,
       "buy": 85.24884836330591,
       "sell": 77.01835833937818,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T04:28:33.566Z"
+  "updatedAt": "2026-12-28T04:29:35.809Z"
 }
