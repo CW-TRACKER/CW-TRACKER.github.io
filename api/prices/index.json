@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.70216442422238,
+      "spot": 8.059973219947972,
       "buy": 8.393314544678327,
-      "sell": 7.742907578267738,
-      "recommendation": "BUY"
+      "sell": 7.740597347275355,
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -77,7 +77,7 @@
       "spot": 37.35806129693979,
       "buy": 39.12538009558387,
       "sell": 35.877751344719925,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.011789110843408,
+      "spot": 13.917025888803494,
       "buy": 14.575617018856926,
       "sell": 13.365563831905645,
       "recommendation": "BUY"
@@ -180,8 +180,8 @@
     "CEMENT": {
       "symbol": "CEMENT",
       "spot": 972.8011093626612,
-      "buy": 1034.7604320625292,
-      "sell": 934.2705679562816,
+      "buy": 1036.2585422641623,
+      "sell": 935.6222290134119,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -214,7 +214,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7956.137584165165,
+      "spot": 7959.4992201478635,
       "buy": 8546.172866949488,
       "sell": 7645.126420847288,
       "recommendation": "BUY"
@@ -305,9 +305,9 @@
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
-      "spot": 435.69580961697864,
-      "buy": 463.78304503033917,
-      "sell": 418.44262055927686,
+      "spot": 436.64506508462694,
+      "buy": 464.79459091019095,
+      "sell": 419.3542985826965,
       "recommendation": "BUY"
     },
     "KEY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T14:44:33.880Z"
+  "updatedAt": "2026-12-28T14:45:33.903Z"
 }
