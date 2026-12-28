@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 53.829877607318295,
+      "spot": 53.946813974997276,
       "buy": 57.30831288032011,
       "sell": 51.809261651453575,
       "recommendation": "BUY"
@@ -144,7 +144,7 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 564.0805394641828,
+      "spot": 567.8566621950018,
       "buy": 595.0842050112159,
       "sell": 545.4035816992244,
       "recommendation": "BUY"
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 56.27009569438175,
-      "buy": 59.78717841957331,
-      "sell": 54.0406088016781,
+      "buy": 60.07748986483552,
+      "sell": 54.302974627302866,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T21:39:33.989Z"
+  "updatedAt": "2026-12-28T21:40:33.292Z"
 }
