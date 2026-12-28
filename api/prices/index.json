@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003309097337154485,
-      "buy": 0.003463660677846908,
-      "sell": 0.003177974355444682,
+      "spot": 0.003306250187281116,
+      "buy": 0.003462635896106765,
+      "sell": 0.00317524002388469,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -221,10 +221,10 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 8473.61241408553,
+      "spot": 8199.399813614998,
       "buy": 8824.487253519748,
       "sell": 7875.77944321155,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
@@ -292,8 +292,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.15210536836983,
-      "buy": 23.532617991084493,
-      "sell": 21.27436730342285,
+      "buy": 23.602699914745582,
+      "sell": 21.337719350292446,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T20:49:33.765Z"
+  "updatedAt": "2026-12-28T20:50:34.735Z"
 }
