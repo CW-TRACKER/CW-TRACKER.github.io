@@ -54,16 +54,16 @@
     "SAND": {
       "symbol": "SAND",
       "spot": 0.2743687355867518,
-      "buy": 0.2873501430079057,
-      "sell": 0.2634969174957282,
+      "buy": 0.28744435832307624,
+      "sell": 0.2635833113438362,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.86504802152032,
-      "buy": 8.188845793071064,
-      "sell": 7.509089869244569,
-      "recommendation": "HOLD"
+      "spot": 7.819128686387266,
+      "buy": 8.189071493061174,
+      "sell": 7.509296832661373,
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -77,11 +77,11 @@
       "spot": 37.27053709470748,
       "buy": 39.03371500706071,
       "sell": 35.79369527766833,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.70009169166138,
+      "spot": 86.08954549469557,
       "buy": 90.10113401892387,
       "sell": 82.67980573595419,
       "recommendation": "BUY"
@@ -109,9 +109,9 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 153.2621309814031,
-      "buy": 163.04852650464892,
-      "sell": 147.19202937590475,
+      "spot": 158.1788468835145,
+      "buy": 168.28345671994975,
+      "sell": 151.91406155660758,
       "recommendation": "HOLD"
     },
     "CERAMICS": {
@@ -291,9 +291,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.22581714520531,
-      "buy": 23.610929266301003,
-      "sell": 21.345158446472112,
+      "spot": 22.29078390208245,
+      "buy": 23.679949870049423,
+      "sell": 21.4075510680693,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -301,7 +301,7 @@
       "spot": 375.5184533626889,
       "buy": 399.0161556503072,
       "sell": 360.64027104314147,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T03:25:34.870Z"
+  "updatedAt": "2026-12-28T03:27:35.461Z"
 }
