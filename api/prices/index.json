@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7186335476103505,
+      "spot": 2.7185722577100218,
       "buy": 2.8471673606979007,
       "sell": 2.6108489074601344,
       "recommendation": "HOLD"
@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.005960005091937502,
+      "spot": 0.005958474924604474,
       "buy": 0.006328869899396943,
       "sell": 0.005722370358131964,
       "recommendation": "HOLD"
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.64538255819204,
+      "spot": 84.94614716529998,
       "buy": 89.09776375084195,
       "sell": 81.58168362387079,
       "recommendation": "BUY"
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 54.87193150705469,
+      "spot": 54.7926850694148,
       "buy": 58.206954969674534,
       "sell": 52.62161723302473,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T10:32:33.985Z"
+  "updatedAt": "2026-12-28T10:33:35.136Z"
 }
