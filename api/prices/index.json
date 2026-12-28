@@ -19,13 +19,13 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.528961759813566,
-      "buy": 13.121657180087631,
-      "sell": 12.03250251231694,
+      "buy": 13.121732629774506,
+      "sell": 12.032571699155218,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.109755595241372,
+      "spot": 6.111660637242666,
       "buy": 6.491597969689703,
       "sell": 5.869486310952098,
       "recommendation": "HOLD"
@@ -61,8 +61,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.90736308754715,
-      "buy": 8.281021415204565,
-      "sell": 7.594034561554521,
+      "buy": 8.277689009865279,
+      "sell": 7.590589602549541,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 52.58599931076963,
+      "spot": 53.978711056966624,
       "buy": 57.342199885012455,
       "sell": 51.83989489154199,
       "recommendation": "BUY"
@@ -124,8 +124,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 46.609075854958114,
-      "buy": 49.51037216439499,
-      "sell": 44.76223565457396,
+      "buy": 49.55011020201158,
+      "sell": 44.79816132400244,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -158,7 +158,7 @@
     },
     "STONE": {
       "symbol": "STONE",
-      "spot": 172.9071188298313,
+      "spot": 175.74938957557484,
       "buy": 186.72780102334553,
       "sell": 168.78591987988037,
       "recommendation": "BUY"
@@ -179,16 +179,16 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 1001.6420140024557,
+      "spot": 972.5189428645984,
       "buy": 1034.4600780096057,
       "sell": 933.9995750400489,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "OIL": {
       "symbol": "OIL",
       "spot": 1297.3104375998334,
-      "buy": 1379.5304405869224,
-      "sell": 1246.8230661134269,
+      "buy": 1381.1167927736765,
+      "sell": 1247.3541150804035,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -210,7 +210,7 @@
       "spot": 4730.558971530496,
       "buy": 5060.686833123736,
       "sell": 4543.513265297187,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-28T19:42:34.550Z"
+  "updatedAt": "2026-12-28T19:43:39.423Z"
 }
