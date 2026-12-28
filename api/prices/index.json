@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 978.4490542565925,
+      "spot": 981.2914896086811,
       "buy": 1043.7981191279314,
       "sell": 942.4247360003792,
       "recommendation": "BUY"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.377012817983063,
-      "buy": 12.944216580653109,
+      "buy": 12.899068042772244,
       "sell": 11.886605914242613,
       "recommendation": "HOLD"
     },
@@ -347,7 +347,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5183456991653359,
+      "spot": 0.5198124389581942,
       "buy": 0.5521359016939634,
       "sell": 0.49921498946766896,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T15:39:36.647Z"
+  "updatedAt": "2026-12-28T15:40:36.374Z"
 }
