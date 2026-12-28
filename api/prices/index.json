@@ -18,9 +18,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.459434236082934,
+      "spot": 12.459186707390632,
       "buy": 13.045366749924293,
-      "sell": 11.9657292306717,
+      "sell": 11.96549151030156,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 961.6509460346787,
+      "spot": 964.4204456545158,
       "buy": 1025.8396175663645,
       "sell": 926.2217726990166,
       "recommendation": "BUY"
@@ -207,10 +207,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4659.939783874363,
+      "spot": 4693.301431413567,
       "buy": 5020.687294748822,
       "sell": 4507.727309864703,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T14:05:36.198Z"
+  "updatedAt": "2026-12-28T14:06:36.605Z"
 }
