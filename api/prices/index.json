@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003347015535457763,
+      "spot": 0.003337888698445671,
       "buy": 0.003495770913289119,
       "sell": 0.00320562485908958,
       "recommendation": "HOLD"
@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.020208050532127,
+      "spot": 6.035001992373653,
       "buy": 6.410173640438145,
       "sell": 5.795865260638669,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T15:12:34.192Z"
+  "updatedAt": "2026-12-28T15:13:33.757Z"
 }
