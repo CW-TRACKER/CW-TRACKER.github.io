@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.68316451476096,
+      "spot": 2.6830571301710915,
       "buy": 2.809972238300738,
       "sell": 2.5767410653760363,
       "recommendation": "HOLD"
@@ -19,8 +19,8 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.613037378979826,
-      "buy": 13.209710336920732,
-      "sell": 12.113246643767331,
+      "buy": 13.20882139869858,
+      "sell": 12.112431493621319,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.911112736327845,
+      "spot": 7.872216679764691,
       "buy": 8.244667172372925,
       "sell": 7.560281175651782,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-28T23:25:36.990Z"
+  "updatedAt": "2026-12-28T23:26:38.861Z"
 }
