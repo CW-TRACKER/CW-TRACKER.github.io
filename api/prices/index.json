@@ -11,28 +11,28 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6571437230935775,
+      "spot": 2.6543564989482284,
       "buy": 2.7799139633302477,
       "sell": 2.5491776954813874,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.582233047791894,
+      "spot": 12.580541781819303,
       "buy": 13.175677403629825,
       "sell": 12.082038681280736,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.180310412893982,
+      "spot": 6.175545770432291,
       "buy": 6.559454554423149,
       "sell": 5.930839997769531,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006828161767187691,
+      "spot": 0.006811842429009749,
       "buy": 0.007235285061220013,
       "sell": 0.006541923175712133,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.713398779269679,
+      "spot": 7.714853043518762,
       "buy": 8.080526255853963,
       "sell": 7.40916069551256,
       "recommendation": "BUY"
@@ -138,8 +138,8 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 121.40486737000944,
-      "buy": 128.9741480442594,
-      "sell": 116.59445167802238,
+      "buy": 129.15469418465682,
+      "sell": 116.75765390855301,
       "recommendation": "BUY"
     },
     "GLASS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T05:32:39.278Z"
+  "updatedAt": "2026-12-29T05:33:34.931Z"
 }
