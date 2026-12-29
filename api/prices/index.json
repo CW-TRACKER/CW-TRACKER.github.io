@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003305193666838404,
+      "spot": 0.003303869116843131,
       "buy": 0.003460142200394237,
       "sell": 0.003172953303355873,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.62604057407216,
+      "spot": 37.60009478302244,
       "buy": 39.37886451349304,
       "sell": 36.11019428532446,
       "recommendation": "HOLD"
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 54.57116736203377,
+      "spot": 54.632982450804754,
       "buy": 58.0372889399769,
       "sell": 52.4682424273982,
       "recommendation": "BUY"
@@ -270,9 +270,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.407105072987504,
-      "buy": 12.852511795675497,
-      "sell": 11.915505881250164,
+      "spot": 12.276776647219014,
+      "buy": 12.857512490957797,
+      "sell": 11.790341211029931,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T15:42:35.737Z"
+  "updatedAt": "2026-12-29T15:43:36.946Z"
 }
