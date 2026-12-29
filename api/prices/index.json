@@ -12,8 +12,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.67212129598917,
-      "buy": 2.798519099510804,
-      "sell": 2.566238563171685,
+      "buy": 2.805378187901196,
+      "sell": 2.572528331623953,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.7600027162127505,
-      "buy": 8.100522412986352,
+      "buy": 8.10771815938533,
       "sell": 7.452513667357085,
       "recommendation": "HOLD"
     },
@@ -214,7 +214,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7881.261756733801,
+      "spot": 7799.875703310665,
       "buy": 8373.869098579285,
       "sell": 7491.797411798181,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T04:46:34.549Z"
+  "updatedAt": "2026-12-29T04:47:36.854Z"
 }
