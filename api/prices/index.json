@@ -215,8 +215,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 7799.875703310665,
-      "buy": 8373.869098579285,
-      "sell": 7491.797411798181,
+      "buy": 8377.89909414875,
+      "sell": 7495.383892520427,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.307845441258062,
-      "buy": 12.892799679522955,
-      "sell": 11.82017902503974,
+      "buy": 12.937574771797784,
+      "sell": 11.897493856342095,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -292,8 +292,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 22.263892822362003,
-      "buy": 23.651380816838333,
-      "sell": 21.38172547596696,
+      "buy": 23.686648104731315,
+      "sell": 21.41360607665752,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T07:31:33.899Z"
+  "updatedAt": "2026-12-29T07:32:32.937Z"
 }
