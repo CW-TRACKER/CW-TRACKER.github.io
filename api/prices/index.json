@@ -11,21 +11,21 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6826097815952665,
+      "spot": 2.6823454633830752,
       "buy": 2.809226907090831,
       "sell": 2.57605759835506,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.611605402279876,
+      "spot": 12.610473903249375,
       "buy": 13.207025585551376,
       "sell": 12.1107847454972,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.165536834523496,
+      "spot": 6.165882071027053,
       "buy": 6.549190085905717,
       "sell": 5.921559221917111,
       "recommendation": "HOLD"
@@ -89,15 +89,15 @@
     "BOLTS": {
       "symbol": "BOLTS",
       "spot": 84.22741198513569,
-      "buy": 89.59255920903563,
-      "sell": 80.89135324563257,
+      "buy": 89.62618810598964,
+      "sell": 82.11865704571342,
       "recommendation": "BUY"
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.928426273405556,
+      "spot": 13.92836854333854,
       "buy": 14.554189342197688,
-      "sell": 13.376512476383311,
+      "sell": 13.376457033869615,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -166,8 +166,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1225.4501677769529,
-      "buy": 1301.9385013592102,
-      "sell": 1176.8952021247933,
+      "buy": 1300.732051723547,
+      "sell": 1175.804753244592,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -229,8 +229,8 @@
     "HYDROGEN": {
       "symbol": "HYDROGEN",
       "spot": 17561.54253836995,
-      "buy": 18766.016475715405,
-      "sell": 16866.92737312715,
+      "buy": 18880.41795325074,
+      "sell": 16969.444545173257,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -333,10 +333,10 @@
     },
     "DYNOKEY": {
       "symbol": "DYNOKEY",
-      "spot": 3086.927716089587,
+      "spot": 3960.7056971905386,
       "buy": 4503.108818342831,
       "sell": 3807.409723569075,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "BEAM": {
       "symbol": "BEAM",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T07:01:31.790Z"
+  "updatedAt": "2026-12-29T07:02:36.932Z"
 }
