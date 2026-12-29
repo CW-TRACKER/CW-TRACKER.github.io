@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.594074893295612,
-      "buy": 7.924552573483121,
+      "buy": 7.925109236126937,
       "sell": 7.293168175903949,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T08:11:34.835Z"
+  "updatedAt": "2026-12-29T08:12:36.871Z"
 }
