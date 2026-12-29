@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.05112949604333,
+      "spot": 85.04960910861614,
       "buy": 89.20011767124026,
       "sell": 81.67951933292484,
       "recommendation": "BUY"
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 53.85725687140622,
-      "buy": 57.21316870274764,
-      "sell": 51.72325302362576,
+      "buy": 57.19764766364293,
+      "sell": 51.70922228161284,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -291,7 +291,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.31371452073213,
+      "spot": 22.227258631825244,
       "buy": 23.612460699695603,
       "sell": 21.346542818008583,
       "recommendation": "BUY"
@@ -301,7 +301,7 @@
       "spot": 344.9383649809537,
       "buy": 366.8051131580114,
       "sell": 331.2749499536789,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T08:00:35.392Z"
+  "updatedAt": "2026-12-29T08:01:37.617Z"
 }
