@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.525548155406349,
+      "spot": 7.493639805812619,
       "buy": 7.848817152060113,
       "sell": 7.19671266069288,
       "recommendation": "BUY"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.398490729413666,
+      "spot": 37.445662280648044,
       "buy": 39.21712559937874,
       "sell": 35.96188115080473,
       "recommendation": "HOLD"
@@ -123,7 +123,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 46.19166592649119,
+      "spot": 46.23362721856229,
       "buy": 49.11153698710076,
       "sell": 44.401663634633394,
       "recommendation": "BUY"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.388349949632731,
-      "buy": 12.969053052845773,
+      "buy": 12.977139501384341,
       "sell": 11.897493856342095,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T08:02:44.481Z"
+  "updatedAt": "2026-12-29T08:03:36.224Z"
 }
