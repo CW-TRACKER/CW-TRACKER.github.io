@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.31064952417147,
+      "spot": 37.30960328057827,
       "buy": 39.074629465944255,
       "sell": 35.831213470980686,
       "recommendation": "HOLD"
@@ -131,8 +131,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 273.9885948508807,
-      "buy": 291.0282133216778,
-      "sell": 263.1318839691835,
+      "buy": 290.8477715207636,
+      "sell": 262.96874045072536,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -361,10 +361,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 86.75634614494209,
+      "spot": 82.95424782189848,
       "buy": 88.18282636566863,
       "sell": 79.6679938677772,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T09:58:33.605Z"
+  "updatedAt": "2026-12-29T09:59:37.572Z"
 }
