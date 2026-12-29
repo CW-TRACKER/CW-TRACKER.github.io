@@ -291,9 +291,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.197949661796976,
-      "buy": 23.58132289257597,
-      "sell": 21.318395138193747,
+      "spot": 22.263892822362003,
+      "buy": 23.651380816838333,
+      "sell": 21.38172547596696,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -301,7 +301,7 @@
       "spot": 344.9383649809537,
       "buy": 366.8051131580114,
       "sell": 331.2749499536789,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T07:09:33.785Z"
+  "updatedAt": "2026-12-29T07:10:37.617Z"
 }
