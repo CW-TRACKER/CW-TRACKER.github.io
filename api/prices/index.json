@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003349708078685859,
+      "spot": 0.003375981025445333,
       "buy": 0.003525744418971921,
       "sell": 0.003242207777628361,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.572909806186861,
+      "spot": 7.591730474501741,
       "buy": 7.951561853363806,
       "sell": 7.29091665076886,
       "recommendation": "BUY"
@@ -130,7 +130,7 @@
     },
     "LAVA": {
       "symbol": "LAVA",
-      "spot": 273.50835789817154,
+      "spot": 273.5376285059485,
       "buy": 290.5491945658634,
       "sell": 262.698786950497,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-29T01:35:37.030Z"
+  "updatedAt": "2026-12-29T01:36:37.524Z"
 }
