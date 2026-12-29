@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.7600027162127505,
-      "buy": 8.099803365267517,
+      "buy": 8.100522412986352,
       "sell": 7.452513667357085,
       "recommendation": "HOLD"
     },
@@ -215,8 +215,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 7881.261756733801,
-      "buy": 8461.71680958344,
-      "sell": 7569.974092862969,
+      "buy": 8373.869098579285,
+      "sell": 7491.797411798181,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T04:45:34.881Z"
+  "updatedAt": "2026-12-29T04:46:34.549Z"
 }
