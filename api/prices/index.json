@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.138530935053442,
-      "buy": 14.809693244499792,
+      "buy": 14.809701664194792,
       "sell": 13.578354757569803,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T20:12:34.756Z"
+  "updatedAt": "2026-12-29T20:13:33.126Z"
 }
