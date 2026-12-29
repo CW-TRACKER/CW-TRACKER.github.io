@@ -88,7 +88,7 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 84.22741198513569,
+      "spot": 85.50531970192397,
       "buy": 89.62618810598964,
       "sell": 82.11865704571342,
       "recommendation": "BUY"
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1225.4501677769529,
+      "spot": 1224.3147321180893,
       "buy": 1300.732051723547,
       "sell": 1175.804753244592,
       "recommendation": "BUY"
@@ -228,7 +228,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 17561.54253836995,
+      "spot": 17668.277578713412,
       "buy": 18880.41795325074,
       "sell": 16969.444545173257,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T07:02:36.932Z"
+  "updatedAt": "2026-12-29T07:03:33.436Z"
 }
