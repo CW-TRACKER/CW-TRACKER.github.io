@@ -53,7 +53,7 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2717111284911353,
+      "spot": 0.2717820485826216,
       "buy": 0.284641052593108,
       "sell": 0.2610127273566827,
       "recommendation": "BUY"
@@ -82,7 +82,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.0481130934128,
-      "buy": 87.52487978084615,
+      "buy": 87.65550684312015,
       "sell": 80.71770757997288,
       "recommendation": "BUY"
     },
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.971133518765765,
+      "spot": 13.981499460597387,
       "buy": 14.648249107084826,
       "sell": 13.427544606821423,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T19:18:36.667Z"
+  "updatedAt": "2026-12-29T19:19:33.502Z"
 }
