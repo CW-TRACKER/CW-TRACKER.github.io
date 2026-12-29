@@ -4,14 +4,14 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003276185378116154,
+      "spot": 0.003271106523483793,
       "buy": 0.0034258299355168853,
       "sell": 0.003141488927754428,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6835884916433255,
+      "spot": 2.6866829864524435,
       "buy": 2.8137696107486354,
       "sell": 2.5802232472522704,
       "recommendation": "HOLD"
@@ -53,17 +53,17 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.272478688086698,
+      "spot": 0.27260549079099355,
       "buy": 0.28550346049932435,
       "sell": 0.2618035408606117,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.7708434387008305,
+      "spot": 7.758261516923752,
       "buy": 8.1254845950301,
       "sell": 7.450843347823593,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.60867490658768,
-      "buy": 39.38785057448016,
-      "sell": 36.1184344226087,
+      "buy": 39.39274248637949,
+      "sell": 36.12292026191612,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -138,15 +138,15 @@
     "OXYGEN": {
       "symbol": "OXYGEN",
       "spot": 122.1764192520245,
-      "buy": 129.79387581712544,
-      "sell": 117.33543322445189,
+      "buy": 129.77190963747984,
+      "sell": 117.31557720903915,
       "recommendation": "BUY"
     },
     "GLASS": {
       "symbol": "GLASS",
       "spot": 560.4983270712024,
       "buy": 582.9122904895999,
-      "sell": 538.289111865673,
+      "sell": 538.2476950541841,
       "recommendation": "BUY"
     },
     "GAS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T15:10:38.987Z"
+  "updatedAt": "2026-12-29T15:12:37.799Z"
 }
