@@ -26,8 +26,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.120785148122567,
-      "buy": 6.5012895955035725,
-      "sell": 5.878249262086424,
+      "buy": 6.500920066724263,
+      "sell": 5.87791514699513,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -75,15 +75,15 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.277067959214406,
-      "buy": 39.04055485540416,
-      "sell": 35.79996735751433,
+      "buy": 39.03508399661238,
+      "sell": 35.794950628861585,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 85.16438407192618,
-      "buy": 89.59651035152687,
-      "sell": 82.038017299014,
+      "buy": 90.3322027492979,
+      "sell": 83.28861876326367,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -110,8 +110,8 @@
     "SALT": {
       "symbol": "SALT",
       "spot": 159.31573104954006,
-      "buy": 169.23730070210988,
-      "sell": 153.00304846821496,
+      "buy": 166.53176540148598,
+      "sell": 150.3340138252662,
       "recommendation": "HOLD"
     },
     "CERAMICS": {
@@ -301,7 +301,7 @@
       "spot": 344.9383649809537,
       "buy": 366.8051131580114,
       "sell": 331.2749499536789,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T11:15:35.669Z"
+  "updatedAt": "2026-12-29T11:16:34.933Z"
 }
