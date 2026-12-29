@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003351206924131926,
+      "spot": 0.003333742388470372,
       "buy": 0.003487123279522925,
       "sell": 0.003201642846408287,
       "recommendation": "HOLD"
@@ -26,8 +26,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.120374700052459,
-      "buy": 6.500853630865461,
-      "sell": 5.877855077998416,
+      "buy": 6.500947060364784,
+      "sell": 5.877939553707604,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T11:00:37.399Z"
+  "updatedAt": "2026-12-29T11:01:39.401Z"
 }
