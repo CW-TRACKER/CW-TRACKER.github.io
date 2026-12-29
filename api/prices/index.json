@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.1246617786695685,
+      "spot": 6.117922369550924,
       "buy": 6.498248844884207,
       "sell": 5.875499920957526,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.736308096176152,
+      "spot": 7.7375327068158075,
       "buy": 8.103774281815546,
       "sell": 7.430935905027229,
       "recommendation": "HOLD"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.2797346212374,
-      "buy": 12.812959559283877,
+      "buy": 12.816692507753705,
       "sell": 11.793181986835101,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T19:59:37.642Z"
+  "updatedAt": "2026-12-29T20:00:38.537Z"
 }
