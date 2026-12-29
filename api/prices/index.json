@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6817929242499137,
+      "spot": 2.681780914425759,
       "buy": 2.8086356529191865,
       "sell": 2.5755154196268295,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.609625378904127,
+      "spot": 12.609554672407851,
       "buy": 13.206062866759174,
       "sell": 12.109901939082576,
       "recommendation": "HOLD"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.346126100834244,
-      "buy": 12.93290405598697,
-      "sell": 11.85694296269679,
+      "buy": 12.864869050979813,
+      "sell": 11.794574828897886,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T07:14:36.527Z"
+  "updatedAt": "2026-12-29T07:15:35.268Z"
 }
