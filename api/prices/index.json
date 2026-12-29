@@ -74,9 +74,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.31614302511716,
-      "buy": 39.08147861448447,
-      "sell": 35.83749407898898,
+      "spot": 37.31064952417147,
+      "buy": 39.074629465944255,
+      "sell": 35.831213470980686,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -361,10 +361,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 79.38124556333167,
-      "buy": 92.22627516311641,
-      "sell": 83.31949023120578,
-      "recommendation": "BUY"
+      "spot": 86.75634614494209,
+      "buy": 88.18282636566863,
+      "sell": 79.6679938677772,
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T09:55:36.234Z"
+  "updatedAt": "2026-12-29T09:58:33.605Z"
 }
