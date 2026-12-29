@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.0033163987786373,
+      "spot": 0.003323001451245361,
       "buy": 0.0034798464363543454,
       "sell": 0.003191327518842107,
       "recommendation": "HOLD"
@@ -18,7 +18,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.618912942715774,
+      "spot": 12.641757826334072,
       "buy": 13.210007617898292,
       "sell": 12.140828372013637,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.50784894147489,
+      "spot": 37.50904774740559,
       "buy": 39.28350991834659,
       "sell": 36.02275497666715,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T20:37:35.424Z"
+  "updatedAt": "2026-12-29T20:38:38.803Z"
 }
