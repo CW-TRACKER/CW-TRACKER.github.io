@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003380348583401069,
+      "spot": 0.00336780998279456,
       "buy": 0.0035271074744411927,
       "sell": 0.003234360512541477,
       "recommendation": "HOLD"
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.53305806509044,
-      "buy": 39.30865619681234,
-      "sell": 36.04581388863122,
+      "buy": 39.32572182733727,
+      "sell": 36.06146291881639,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -159,8 +159,8 @@
     "STONE": {
       "symbol": "STONE",
       "spot": 170.6883245911936,
-      "buy": 181.34983833986996,
-      "sell": 163.92537387194469,
+      "buy": 180.67304274460244,
+      "sell": 163.31369102313414,
       "recommendation": "BUY"
     },
     "STEAM": {
@@ -291,7 +291,7 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 22.23623647118368,
+      "spot": 22.197949661796976,
       "buy": 23.58132289257597,
       "sell": 21.318395138193747,
       "recommendation": "BUY"
@@ -301,7 +301,7 @@
       "spot": 344.9383649809537,
       "buy": 366.8051131580114,
       "sell": 331.2749499536789,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T06:52:34.291Z"
+  "updatedAt": "2026-12-29T06:53:37.842Z"
 }
