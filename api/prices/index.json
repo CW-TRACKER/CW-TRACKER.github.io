@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.768379791704091,
+      "spot": 7.738834106110045,
       "buy": 8.10466923032101,
-      "sell": 7.460559483757032,
-      "recommendation": "HOLD"
+      "sell": 7.432185737114103,
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -166,8 +166,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1226.6331779725886,
-      "buy": 1303.1955012167934,
-      "sell": 1178.0313406067469,
+      "buy": 1301.6855176676538,
+      "sell": 1176.6665429606378,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 57.00133078645592,
-      "buy": 60.564244210873774,
-      "sell": 54.74287292031951,
+      "buy": 60.860240837011304,
+      "sell": 55.01037584095239,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T11:49:35.117Z"
+  "updatedAt": "2026-12-29T11:50:34.767Z"
 }
