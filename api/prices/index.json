@@ -11,16 +11,16 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6783275623654434,
-      "buy": 2.8050189447794955,
-      "sell": 2.5721989064991395,
+      "spot": 2.6782556442520136,
+      "buy": 2.804943624678505,
+      "sell": 2.5721298381379825,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.589156145490865,
-      "buy": 13.18469930470552,
-      "sell": 12.090311701683046,
+      "spot": 12.588662417143391,
+      "buy": 13.184182218535815,
+      "sell": 12.089837537270252,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -75,13 +75,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.54189547417961,
-      "buy": 39.31791171576532,
-      "sell": 36.05430111653293,
+      "buy": 39.316529291331285,
+      "sell": 36.053033445721404,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.97452291317191,
+      "spot": 85.10943334445166,
       "buy": 89.26915909458117,
       "sell": 81.7385039941945,
       "recommendation": "BUY"
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.11897484305965,
+      "spot": 14.254856797711364,
       "buy": 14.7895318365909,
       "sell": 13.690348882534174,
       "recommendation": "BUY"
@@ -298,10 +298,10 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 350.4255837403057,
+      "spot": 344.9383649809537,
       "buy": 366.8051131580114,
       "sell": 331.2749499536789,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-29T00:43:33.202Z"
+  "updatedAt": "2026-12-29T00:44:35.681Z"
 }
