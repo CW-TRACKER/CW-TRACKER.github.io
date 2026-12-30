@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.50936112538994,
+      "spot": 84.12887850725383,
       "buy": 88.23991324889708,
       "sell": 80.79677724735079,
       "recommendation": "BUY"
@@ -116,9 +116,9 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 59.19880348623477,
-      "buy": 62.88797947993722,
-      "sell": 56.853154562884136,
+      "spot": 59.23371046598069,
+      "buy": 62.925064527328935,
+      "sell": 56.88667844526007,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.45536649295819,
-      "buy": 13.047348846517865,
+      "buy": 13.021509494229225,
       "sell": 11.961855131369452,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T07:06:33.991Z"
+  "updatedAt": "2026-12-30T07:07:34.679Z"
 }
