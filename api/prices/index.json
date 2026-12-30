@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 8.057899450396228,
-      "buy": 8.336047382775465,
+      "spot": 8.007458523395462,
+      "buy": 8.33710895359343,
       "sell": 7.690163752312644,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -77,13 +77,13 @@
       "spot": 38.15148731388156,
       "buy": 39.95634420430342,
       "sell": 36.63973795907828,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.06158299108773,
+      "spot": 84.13659336473037,
       "buy": 87.93636144194998,
-      "sell": 80.73064373318512,
+      "sell": 80.80268182206828,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -131,8 +131,8 @@
     "LAVA": {
       "symbol": "LAVA",
       "spot": 273.8934063232045,
-      "buy": 290.92710357989904,
-      "sell": 263.04046724148384,
+      "buy": 290.9348923783439,
+      "sell": 263.0475093568752,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.306968936203477,
-      "buy": 12.891881417403416,
-      "sell": 11.819337248084075,
+      "buy": 12.914289067979556,
+      "sell": 11.839878486759467,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -340,7 +340,7 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.027299878088786388,
+      "spot": 0.027151009964747803,
       "buy": 0.028838806258865098,
       "sell": 0.02607515138376537,
       "recommendation": "BUY"
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 92.26821844233217,
+      "spot": 90.74714312924333,
       "buy": 96.47052016513287,
       "sell": 87.15221219844643,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-30T00:55:34.242Z"
+  "updatedAt": "2026-12-30T00:56:35.576Z"
 }
