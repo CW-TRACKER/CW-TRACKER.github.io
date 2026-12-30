@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.345439596340397,
+      "spot": 6.3448598675585215,
       "buy": 6.739294507279282,
       "sell": 6.093445033220389,
       "recommendation": "HOLD"
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.907202481677141,
-      "buy": 8.274436500490365,
+      "buy": 8.274961387155393,
       "sell": 7.593880341777377,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T05:33:37.565Z"
+  "updatedAt": "2026-12-30T05:34:35.120Z"
 }
