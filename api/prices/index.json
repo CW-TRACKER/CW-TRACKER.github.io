@@ -109,10 +109,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 144.53065418057918,
+      "spot": 159.32220484810182,
       "buy": 169.24417803121563,
       "sell": 153.00926575489802,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -292,8 +292,8 @@
     "BOOK": {
       "symbol": "BOOK",
       "spot": 21.561985941294243,
-      "buy": 22.905677089971913,
-      "sell": 20.707629806304467,
+      "buy": 23.26232665856122,
+      "sell": 21.03003150540985,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -301,7 +301,7 @@
       "spot": 337.122573215967,
       "buy": 358.4891225080629,
       "sell": 323.76869783013706,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 105.32894842557974,
+      "spot": 104.48869686649199,
       "buy": 111.08567287195557,
       "sell": 100.3494746300082,
       "recommendation": "SELL"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T09:21:31.714Z"
+  "updatedAt": "2026-12-30T09:22:34.821Z"
 }
