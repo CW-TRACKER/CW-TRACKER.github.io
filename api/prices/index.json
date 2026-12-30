@@ -11,23 +11,23 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7098356613920225,
-      "buy": 2.8380174914819265,
-      "sell": 2.602458498407764,
+      "spot": 2.709646493366523,
+      "buy": 2.837819375118846,
+      "sell": 2.602276826157411,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.675101519418586,
+      "spot": 12.644896693986874,
       "buy": 13.243935580494373,
-      "sell": 12.172850822049686,
+      "sell": 12.15439486228041,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.057545180543483,
-      "buy": 6.433467430168188,
-      "sell": 5.816926822695812,
+      "spot": 6.055774292942789,
+      "buy": 6.4322371636031095,
+      "sell": 5.8158144583564635,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.397776814387434,
-      "buy": 39.166974607310244,
-      "sell": 35.915893139935505,
+      "buy": 39.14966155004118,
+      "sell": 35.900017221300786,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.278865955709788,
-      "buy": 14.819129099567583,
+      "buy": 14.821657744970063,
       "sell": 13.713129944962352,
       "recommendation": "BUY"
     },
@@ -109,10 +109,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 153.896355025464,
+      "spot": 138.13206342201346,
       "buy": 146.94049946538016,
       "sell": 132.66107064575766,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.33196587668695,
-      "buy": 12.918069226685361,
-      "sell": 11.843343782208315,
+      "buy": 12.904442591529868,
+      "sell": 11.830852158614318,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -301,7 +301,7 @@
       "spot": 343.8818991660361,
       "buy": 365.681025516206,
       "sell": 330.2603247119844,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-30T20:57:36.261Z"
+  "updatedAt": "2026-12-30T20:59:33.158Z"
 }
