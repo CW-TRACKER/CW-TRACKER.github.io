@@ -11,16 +11,16 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.675380179464458,
+      "spot": 2.675164789836899,
       "buy": 2.801706561644549,
       "sell": 2.569161458701368,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.807272675741357,
-      "buy": 13.399166089982641,
-      "sell": 12.286184401927963,
+      "spot": 12.793100096235449,
+      "buy": 13.352891979468087,
+      "sell": 12.243755466117152,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -33,8 +33,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.00747257066113071,
-      "buy": 0.00793708596900659,
-      "sell": 0.007176470052075134,
+      "buy": 0.008092604733559074,
+      "sell": 0.007317085353390516,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.0981598115323,
+      "spot": 37.10749905184247,
       "buy": 38.86296342087731,
       "sell": 35.63711759617695,
       "recommendation": "BUY"
@@ -151,7 +151,7 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 214.1726491732138,
+      "spot": 214.48451375689098,
       "buy": 227.88345086050708,
       "sell": 205.9863069375349,
       "recommendation": "BUY"
@@ -347,32 +347,32 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 1.4879544117129815,
-      "buy": 0.7602763064158796,
-      "sell": 0.6874033863178988,
-      "recommendation": "SELL"
+      "spot": 0.7157653989356801,
+      "buy": 0.7566582111166207,
+      "sell": 0.6841321235465042,
+      "recommendation": "HOLD"
     },
     "TILE": {
       "symbol": "TILE",
       "spot": 203.20370220269447,
       "buy": 211.0556441044459,
       "sell": 195.15308013767378,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 114.27985650107972,
+      "spot": 92.75647755467584,
       "buy": 98.60750903983421,
       "sell": 89.08195762395297,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
       "spot": 1139.4831083198121,
       "buy": 1213.9497666741138,
       "sell": 1094.371827423379,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-30T00:19:39.705Z"
+  "updatedAt": "2026-12-30T00:20:32.756Z"
 }
