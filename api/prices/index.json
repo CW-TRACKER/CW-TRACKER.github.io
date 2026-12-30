@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006794378754534837,
+      "spot": 0.006790177241450969,
       "buy": 0.007212273106331999,
       "sell": 0.006521116471196379,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T13:44:35.613Z"
+  "updatedAt": "2026-12-30T13:45:34.372Z"
 }
