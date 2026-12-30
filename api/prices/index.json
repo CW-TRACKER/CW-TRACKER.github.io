@@ -5,8 +5,8 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003372672092624783,
-      "buy": 0.003532199543748599,
-      "sell": 0.003239029961059168,
+      "buy": 0.0035132413585120285,
+      "sell": 0.003225885631820986,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -214,7 +214,7 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 8299.405692207312,
+      "spot": 8293.962887984004,
       "buy": 8907.296614680721,
       "sell": 7966.4020207518515,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T22:49:34.319Z"
+  "updatedAt": "2026-12-30T22:50:36.847Z"
 }
