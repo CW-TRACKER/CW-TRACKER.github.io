@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00334843402570314,
+      "spot": 0.003347001535885097,
       "buy": 0.0035053147691756206,
       "sell": 0.003214376600129105,
       "recommendation": "HOLD"
@@ -132,7 +132,7 @@
       "symbol": "LAVA",
       "spot": 273.9455622426567,
       "buy": 290.98250386466566,
-      "sell": 263.0905565075204,
+      "sell": 263.10464504439733,
       "recommendation": "BUY"
     },
     "OXYGEN": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-30T11:40:34.333Z"
+  "updatedAt": "2026-12-30T11:41:40.455Z"
 }
