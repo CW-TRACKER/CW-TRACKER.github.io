@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00338566347856845,
+      "spot": 0.003384808799330866,
       "buy": 0.003544910316918875,
       "sell": 0.003250685750762592,
       "recommendation": "HOLD"
@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.39496408716963,
+      "spot": 6.393712725557826,
       "buy": 6.791184437975905,
       "sell": 6.1403620995125525,
       "recommendation": "HOLD"
@@ -90,7 +90,7 @@
       "symbol": "BOLTS",
       "spot": 84.33127810163583,
       "buy": 86.50311313069037,
-      "sell": 80.99110635446874,
+      "sell": 79.97880565243405,
       "recommendation": "BUY"
     },
     "SEAWATER": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T04:11:35.730Z"
+  "updatedAt": "2026-12-30T04:12:37.503Z"
 }
