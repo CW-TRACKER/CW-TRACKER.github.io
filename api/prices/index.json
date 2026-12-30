@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 13.947897747296317,
+      "spot": 13.953210787741176,
       "buy": 14.618605923324488,
       "sell": 13.40037668437245,
       "recommendation": "BUY"
@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 4845.544320276399,
-      "buy": 5184.1452659057295,
-      "sell": 4653.957082296536,
+      "buy": 5111.971573769445,
+      "sell": 4589.393443386604,
       "recommendation": "HOLD"
     },
     "FIBERGLASS": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T13:17:34.348Z"
+  "updatedAt": "2026-12-30T13:18:33.582Z"
 }
