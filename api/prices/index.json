@@ -221,10 +221,10 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 8223.094320980821,
-      "buy": 8818.891665136442,
-      "sell": 7901.325761501673,
-      "recommendation": "HOLD"
+      "spot": 7905.430860917654,
+      "buy": 8506.075144367129,
+      "sell": 7593.390817076738,
+      "recommendation": "BUY"
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
@@ -270,9 +270,9 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.201284112898646,
-      "buy": 12.781161803208319,
-      "sell": 11.717839775166661,
+      "spot": 12.359783114557603,
+      "buy": 12.8914452670493,
+      "sell": 11.870058870541934,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -291,9 +291,9 @@
     },
     "BOOK": {
       "symbol": "BOOK",
-      "spot": 21.93480083790818,
-      "buy": 23.3086456288671,
-      "sell": 21.07190257979635,
+      "spot": 21.951023003375067,
+      "buy": 23.318988551352334,
+      "sell": 21.0812522958311,
       "recommendation": "BUY"
     },
     "ARTICLE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T15:04:35.355Z"
+  "updatedAt": "2026-12-30T15:05:35.546Z"
 }
