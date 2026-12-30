@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.4020223454866,
+      "spot": 37.39099861356455,
       "buy": 39.159875720718766,
       "sell": 35.90938352444164,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-30T10:27:33.302Z"
+  "updatedAt": "2026-12-30T10:28:36.648Z"
 }
