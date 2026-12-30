@@ -151,10 +151,10 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 244.54291400619138,
+      "spot": 211.60605220441573,
       "buy": 224.82473207898528,
       "sell": 203.22188953699933,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "STONE": {
       "symbol": "STONE",
@@ -194,7 +194,7 @@
     "ACID": {
       "symbol": "ACID",
       "spot": 1042.771371110031,
-      "buy": 1107.8240428256327,
+      "buy": 1092.2861557298602,
       "sell": 1001.4541550296208,
       "recommendation": "BUY"
     },
@@ -356,7 +356,7 @@
       "symbol": "TILE",
       "spot": 177.7271643887044,
       "buy": 186.5086133426628,
-      "sell": 170.68580901016716,
+      "sell": 171.15684548292535,
       "recommendation": "BUY"
     },
     "NAIL": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-30T10:55:38.443Z"
+  "updatedAt": "2026-12-30T10:56:34.797Z"
 }
