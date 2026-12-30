@@ -11,7 +11,7 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.695171021440085,
+      "spot": 2.694517748694587,
       "buy": 2.8219749857208014,
       "sell": 2.587747557365101,
       "recommendation": "HOLD"
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 55.59681177508303,
-      "buy": 59.0716980825009,
-      "sell": 53.393999898944756,
+      "buy": 59.166505927604696,
+      "sell": 53.47968174011854,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T08:48:33.485Z"
+  "updatedAt": "2026-12-30T08:49:35.496Z"
 }
