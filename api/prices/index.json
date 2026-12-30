@@ -181,7 +181,7 @@
       "symbol": "CEMENT",
       "spot": 969.4440708758883,
       "buy": 1031.1870156528646,
-      "sell": 931.0464657456971,
+      "sell": 932.3911335919361,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T03:04:37.567Z"
+  "updatedAt": "2026-12-30T03:05:35.646Z"
 }
