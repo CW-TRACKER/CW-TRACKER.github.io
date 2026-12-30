@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 37.430764960891054,
-      "buy": 39.20152346735209,
-      "sell": 35.94757413541098,
+      "buy": 39.19564352069257,
+      "sell": 35.94218227695525,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.9111668087509,
-      "buy": 62.61000364829627,
-      "sell": 56.60187184180943,
+      "buy": 62.41497098171389,
+      "sell": 56.425567452603445,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-30T19:22:33.799Z"
+  "updatedAt": "2026-12-30T19:23:38.608Z"
 }
