@@ -4,21 +4,21 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003362450228523132,
+      "spot": 0.003366127377574609,
       "buy": 0.0035253452635490463,
       "sell": 0.003232744580342552,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7101040534231746,
+      "spot": 2.7098356613920225,
       "buy": 2.8380174914819265,
       "sell": 2.602458498407764,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.67532931812125,
+      "spot": 12.675101519418586,
       "buy": 13.243935580494373,
       "sell": 12.172850822049686,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.502199868037061,
+      "spot": 7.5035832012267365,
       "buy": 7.858743939848948,
       "sell": 7.206256476683512,
       "recommendation": "BUY"
@@ -74,9 +74,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.41675216625146,
-      "buy": 39.18810562847357,
-      "sell": 35.93527009725534,
+      "spot": 37.41795326077982,
+      "buy": 39.166974607310244,
+      "sell": 35.915893139935505,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -186,9 +186,9 @@
     },
     "OIL": {
       "symbol": "OIL",
-      "spot": 1335.7539442016052,
-      "buy": 1420.4342758171867,
-      "sell": 1282.8431860225403,
+      "spot": 1327.883045977405,
+      "buy": 1404.5836502373556,
+      "sell": 1275.6464139146046,
       "recommendation": "BUY"
     },
     "ACID": {
@@ -271,13 +271,13 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.32125987464072,
-      "buy": 12.906853183410746,
-      "sell": 11.8330619637622,
+      "buy": 12.918069226685361,
+      "sell": 11.843343782208315,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 58.775451975605215,
+      "spot": 58.87243131569224,
       "buy": 62.55262830673406,
       "sell": 56.53984200500916,
       "recommendation": "BUY"
@@ -333,10 +333,10 @@
     },
     "DYNOKEY": {
       "symbol": "DYNOKEY",
-      "spot": 3284.512510901258,
+      "spot": 2358.806613181795,
       "buy": 2664.5093066038216,
       "sell": 2267.022183635582,
-      "recommendation": "SELL"
+      "recommendation": "BUY"
     },
     "BEAM": {
       "symbol": "BEAM",
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2026-12-30T20:55:33.785Z"
+  "updatedAt": "2026-12-30T20:56:33.599Z"
 }
