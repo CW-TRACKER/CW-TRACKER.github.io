@@ -102,7 +102,7 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 83.08095791156289,
+      "spot": 83.12815225894663,
       "buy": 87.10950968636885,
       "sell": 79.83476424404508,
       "recommendation": "BUY"
@@ -207,7 +207,7 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4262.724456009111,
+      "spot": 4352.375868034632,
       "buy": 4678.741299763939,
       "sell": 4180.533182454693,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T21:59:32.717Z"
+  "updatedAt": "2026-12-30T22:00:35.013Z"
 }
