@@ -74,16 +74,16 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.9527632278831,
+      "spot": 38.09116891182919,
       "buy": 39.89317205117196,
       "sell": 36.58180966581313,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 85.50859410087146,
-      "buy": 89.36046413327044,
-      "sell": 82.12185879415328,
+      "spot": 84.63789948972044,
+      "buy": 88.77420880350768,
+      "sell": 81.28564195639201,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1225.0347036927149,
+      "spot": 1219.3761449406036,
       "buy": 1295.4845909754367,
       "sell": 1171.0618364745787,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2026-12-30T04:58:33.698Z"
+  "updatedAt": "2026-12-30T04:59:34.419Z"
 }
