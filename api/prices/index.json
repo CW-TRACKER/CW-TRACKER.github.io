@@ -88,7 +88,7 @@
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 89.49596265846384,
+      "spot": 88.17897145021485,
       "buy": 92.50763846035957,
       "sell": 84.70508848607234,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T08:18:35.843Z"
+  "updatedAt": "2026-12-31T08:19:37.480Z"
 }
