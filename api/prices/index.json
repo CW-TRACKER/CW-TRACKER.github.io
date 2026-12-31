@@ -4,37 +4,37 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003358682613585289,
+      "spot": 0.003361869276116789,
       "buy": 0.0035208857538093284,
       "sell": 0.003228655206154801,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.70725419698059,
+      "spot": 2.7069436004436125,
       "buy": 2.8349886255047223,
       "sell": 2.5996810352542443,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.627820106452106,
+      "spot": 12.627577407575755,
       "buy": 13.185317359890812,
       "sell": 12.12720985201296,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.094743856397885,
+      "spot": 6.094598443072152,
       "buy": 6.473474906918946,
       "sell": 5.853100203561447,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.008700311513442777,
-      "buy": 0.009241146500612066,
-      "sell": 0.00835556167333503,
+      "spot": 0.00869998145355571,
+      "buy": 0.009240795923300132,
+      "sell": 0.008355244692070782,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T12:17:33.968Z"
+  "updatedAt": "2026-12-31T12:18:35.102Z"
 }
