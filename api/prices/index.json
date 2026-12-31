@@ -33,8 +33,8 @@
     "LUMBER": {
       "symbol": "LUMBER",
       "spot": 0.008852981870144466,
-      "buy": 0.009403307264079522,
-      "sell": 0.008502182467247918,
+      "buy": 0.009405938199776236,
+      "sell": 0.00850456127869558,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -270,14 +270,14 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.004863606249287,
+      "spot": 12.01515980302379,
       "buy": 12.586170968928156,
       "sell": 11.539089922032778,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 54.786313402539555,
+      "spot": 55.04875609276216,
       "buy": 58.48929588486943,
       "sell": 52.86765779919967,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T11:10:32.935Z"
+  "updatedAt": "2026-12-31T11:11:37.377Z"
 }
