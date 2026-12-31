@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003282050336182865,
+      "spot": 0.003285813775528133,
       "buy": 0.0034412328409620563,
       "sell": 0.003155613404938255,
       "recommendation": "HOLD"
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.25517081899292,
+      "spot": 84.25438200803718,
       "buy": 87.49354288422678,
       "sell": 80.91580309218516,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T19:37:39.596Z"
+  "updatedAt": "2026-12-31T19:38:36.732Z"
 }
