@@ -4,21 +4,21 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003361889097111687,
+      "spot": 0.003361237918840708,
       "buy": 0.003520224533321789,
       "sell": 0.003228048866410754,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.711524577363186,
+      "spot": 2.7111644141823965,
       "buy": 2.839409099126478,
       "sell": 2.6037345994240626,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.847577246839492,
+      "spot": 12.846415020759075,
       "buy": 13.437111148298307,
       "sell": 12.337376029974827,
       "recommendation": "HOLD"
@@ -39,7 +39,7 @@
     },
     "MUD": {
       "symbol": "MUD",
-      "spot": 0.00994626933339146,
+      "spot": 0.009950610420038112,
       "buy": 0.010569167118360333,
       "sell": 0.00955631748330969,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 37.06071087298296,
+      "spot": 37.06045193182726,
       "buy": 38.81369044075334,
       "sell": 35.59193471221945,
       "recommendation": "HOLD"
@@ -179,7 +179,7 @@
     },
     "CEMENT": {
       "symbol": "CEMENT",
-      "spot": 967.947945315548,
+      "spot": 965.2598146184916,
       "buy": 1026.7330818161083,
       "sell": 927.0279031941352,
       "recommendation": "BUY"
@@ -354,17 +354,17 @@
     },
     "TILE": {
       "symbol": "TILE",
-      "spot": 161.28861626455947,
+      "spot": 161.52535716400408,
       "buy": 170.78912222545176,
       "sell": 155.12585367077665,
       "recommendation": "BUY"
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 86.331482779582,
-      "buy": 91.77443667281956,
-      "sell": 82.91145573589786,
-      "recommendation": "BUY"
+      "spot": 87.67900730278542,
+      "buy": 93.2075220374175,
+      "sell": 84.20560476423819,
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T06:14:37.192Z"
+  "updatedAt": "2026-12-31T06:15:42.517Z"
 }
