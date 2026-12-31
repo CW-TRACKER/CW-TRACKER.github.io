@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003316343837588952,
+      "spot": 0.003315037892161379,
       "buy": 0.0034611131242857007,
       "sell": 0.003183679515764857,
       "recommendation": "HOLD"
@@ -18,9 +18,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.936110582815678,
+      "spot": 12.994558848109143,
       "buy": 13.298030879990954,
-      "sell": 12.423528274268083,
+      "sell": 12.479660602181053,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -96,13 +96,13 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.216637510049292,
-      "buy": 14.821031340806888,
+      "buy": 14.82111985490186,
       "sell": 13.653366883209475,
       "recommendation": "BUY"
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 81.92358591244661,
+      "spot": 81.95962464517261,
       "buy": 85.85516885275578,
       "sell": 78.7121902464343,
       "recommendation": "BUY"
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 59.010934625611405,
-      "buy": 62.699813846655076,
-      "sell": 56.67285793613088,
+      "buy": 62.63120731012243,
+      "sell": 56.61085618684065,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T02:03:33.599Z"
+  "updatedAt": "2026-12-31T02:04:33.663Z"
 }
