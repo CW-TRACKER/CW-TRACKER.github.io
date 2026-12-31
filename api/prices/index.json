@@ -18,8 +18,8 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.940334981011642,
-      "buy": 13.366834748515927,
+      "spot": 12.824638841970453,
+      "buy": 13.371584005984392,
       "sell": 12.31646273175117,
       "recommendation": "HOLD"
     },
@@ -112,7 +112,7 @@
       "spot": 149.23139892920454,
       "buy": 158.7570712242674,
       "sell": 143.3209010424629,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -361,9 +361,9 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 93.99194501840111,
-      "buy": 99.921481528743,
-      "sell": 90.2684888415196,
+      "spot": 94.15621117080904,
+      "buy": 100.27134997245878,
+      "sell": 90.58442209546212,
       "recommendation": "HOLD"
     },
     "PAINT": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T03:13:32.407Z"
+  "updatedAt": "2026-12-31T03:14:32.202Z"
 }
