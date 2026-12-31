@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.130047799081579,
+      "spot": 13.995342487053481,
       "buy": 14.662754967819929,
       "sell": 13.44083919554583,
       "recommendation": "BUY"
@@ -172,7 +172,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 529.7393944017923,
+      "spot": 530.2977434420153,
       "buy": 563.5578671215201,
       "sell": 509.2880154579693,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T12:13:35.565Z"
+  "updatedAt": "2026-12-31T12:14:34.274Z"
 }
