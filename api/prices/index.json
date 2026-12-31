@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003285447315526035,
+      "spot": 0.003285441043400487,
       "buy": 0.00344084247859508,
       "sell": 0.003155255442321122,
       "recommendation": "HOLD"
@@ -60,9 +60,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.638407449730883,
+      "spot": 7.595081706920417,
       "buy": 7.9430428196164335,
-      "sell": 7.315880305832827,
+      "sell": 7.294129404722027,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 57.481830476039526,
+      "spot": 57.4901775460755,
       "buy": 61.07274449466044,
       "sell": 55.21222847015634,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T21:26:34.025Z"
+  "updatedAt": "2026-12-31T21:27:33.283Z"
 }
