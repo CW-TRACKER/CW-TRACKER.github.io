@@ -13,7 +13,7 @@
       "symbol": "WATER",
       "spot": 2.719494623955332,
       "buy": 2.844908731817192,
-      "sell": 2.611734724981382,
+      "sell": 2.6111635832151743,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -75,13 +75,13 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.81928144339082,
-      "buy": 38.56110986981857,
-      "sell": 35.36032057331733,
+      "buy": 38.56249121867006,
+      "sell": 35.36158725796014,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.3619654205958,
+      "spot": 84.61525204874052,
       "buy": 88.75043676544256,
       "sell": 81.26389131059811,
       "recommendation": "BUY"
@@ -215,8 +215,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 8706.632730348594,
-      "buy": 9353.02670983834,
-      "sell": 8362.801904149625,
+      "buy": 9253.576084234548,
+      "sell": 8274.371573113194,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T02:51:40.691Z"
+  "updatedAt": "2026-12-31T02:52:34.961Z"
 }
