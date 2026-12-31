@@ -74,14 +74,14 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.936407729719036,
-      "buy": 38.68377754859268,
-      "sell": 35.472805745626495,
+      "spot": 36.935634819299665,
+      "buy": 38.682968070798935,
+      "sell": 35.47206346168292,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.38749725433831,
+      "spot": 84.38732959075755,
       "buy": 88.35311130662708,
       "sell": 81.0434826294758,
       "recommendation": "BUY"
@@ -271,15 +271,15 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.004863606249287,
-      "buy": 12.575384299674935,
-      "sell": 11.5292016724406,
+      "buy": 12.586170968928156,
+      "sell": 11.539089922032778,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 54.786313402539555,
-      "buy": 58.210406463920854,
-      "sell": 52.61561291017985,
+      "buy": 58.48929588486943,
+      "sell": 52.86765779919967,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T11:09:35.622Z"
+  "updatedAt": "2026-12-31T11:10:32.935Z"
 }
