@@ -62,7 +62,7 @@
       "symbol": "COPPER",
       "spot": 7.662972746323185,
       "buy": 7.589877461065279,
-      "sell": 7.367538348034983,
+      "sell": 7.402665573124005,
       "recommendation": "HOLD"
     },
     "WIRE": {
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.452662843544104,
+      "spot": 36.45113105060517,
       "buy": 38.17554183090947,
       "sell": 35.00675809261305,
       "recommendation": "HOLD"
@@ -82,8 +82,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.00518350758036,
-      "buy": 88.11007693103303,
-      "sell": 80.67798034322584,
+      "buy": 88.24201674531518,
+      "sell": 80.79870189108462,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 58.32797518949702,
+      "spot": 58.37682506116622,
       "buy": 62.01471330922261,
       "sell": 56.0637448813592,
       "recommendation": "BUY"
@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 4247.6402964100425,
-      "buy": 4565.486830839315,
-      "sell": 4079.9255265173338,
+      "buy": 4691.489505070144,
+      "sell": 4191.8564745110925,
       "recommendation": "BUY"
     },
     "FIBERGLASS": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T13:59:37.707Z"
+  "updatedAt": "2026-12-31T14:00:38.441Z"
 }
