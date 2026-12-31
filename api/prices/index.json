@@ -18,16 +18,16 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.878535796378632,
-      "buy": 13.488651851925844,
-      "sell": 12.368234814900406,
+      "spot": 12.851776418532483,
+      "buy": 13.460623761055034,
+      "sell": 12.342535743136965,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.0670440083262065,
-      "buy": 6.444207479897576,
-      "sell": 5.826637611776312,
+      "spot": 6.066321944238097,
+      "buy": 6.443440526843191,
+      "sell": 5.825944159438015,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -112,7 +112,7 @@
       "spot": 149.23139892920454,
       "buy": 158.7570712242674,
       "sell": 143.3209010424629,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T02:11:32.926Z"
+  "updatedAt": "2026-12-31T02:13:33.311Z"
 }
