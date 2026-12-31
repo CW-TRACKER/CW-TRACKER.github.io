@@ -11,14 +11,14 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.695011711284602,
+      "spot": 2.6950428273895004,
       "buy": 2.822524902547894,
       "sell": 2.5882518298384953,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.826238599906134,
+      "spot": 12.823575208194638,
       "buy": 13.431085481042428,
       "sell": 12.315451969686682,
       "recommendation": "HOLD"
@@ -61,8 +61,8 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.662482666976951,
-      "buy": 8.025167052913535,
-      "sell": 7.358859639230074,
+      "buy": 8.00843431126589,
+      "sell": 7.343516405363806,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.41000124207956,
+      "spot": 84.40952653398021,
       "buy": 88.5332941808342,
       "sell": 81.06521257107904,
       "recommendation": "BUY"
@@ -112,7 +112,7 @@
       "spot": 148.7780453329581,
       "buy": 158.27440148475725,
       "sell": 142.88549885131962,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -284,9 +284,9 @@
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 3121.035188892108,
-      "buy": 3445.81171396668,
-      "sell": 2998.779524495094,
+      "spot": 3244.777534984631,
+      "buy": 3121.6137045421065,
+      "sell": 2721.605334495722,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T03:55:36.885Z"
+  "updatedAt": "2026-12-31T03:56:37.800Z"
 }
