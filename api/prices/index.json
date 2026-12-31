@@ -81,9 +81,9 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.36069444441388,
-      "buy": 88.4832391638842,
-      "sell": 81.01941370433497,
+      "spot": 84.61397534435669,
+      "buy": 88.74909666435062,
+      "sell": 81.26266516125939,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -235,7 +235,7 @@
     },
     "DYNAMITE": {
       "symbol": "DYNAMITE",
-      "spot": 27601.4905624275,
+      "spot": 27608.384629611548,
       "buy": 29499.68117571397,
       "sell": 26516.359739485564,
       "recommendation": "BUY"
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 11.953526236016826,
+      "spot": 12.157128689721448,
       "buy": 12.696742068542072,
       "sell": 11.675433839551413,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T18:20:33.838Z"
+  "updatedAt": "2026-12-31T18:21:35.933Z"
 }
