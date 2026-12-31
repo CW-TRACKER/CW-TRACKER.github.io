@@ -4,16 +4,16 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003320260863041934,
-      "buy": 0.003478465140070093,
-      "sell": 0.003189755467622785,
+      "spot": 0.00332136453731149,
+      "buy": 0.0034759021730302072,
+      "sell": 0.003187405224688257,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.6949597478542677,
-      "buy": 2.8224378930484404,
-      "sell": 2.588172042326402,
+      "spot": 2.694953698654261,
+      "buy": 2.8224315576992693,
+      "sell": 2.588166232825695,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.007540619964082568,
+      "spot": 0.00754372834218303,
       "buy": 0.008012666959844471,
       "sell": 0.007244808109540619,
       "recommendation": "HOLD"
@@ -82,7 +82,7 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 84.41125656706468,
-      "buy": 87.79706547314537,
+      "buy": 87.92830257500961,
       "sell": 81.06646149976093,
       "recommendation": "BUY"
     },
@@ -109,10 +109,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 148.55214284807957,
+      "spot": 153.3402381291837,
       "buy": 163.13168725918877,
       "sell": 147.26704375275463,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -301,7 +301,7 @@
       "spot": 360.16977404224156,
       "buy": 383.01177808063574,
       "sell": 345.90313365064793,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -368,11 +368,11 @@
     },
     "PAINT": {
       "symbol": "PAINT",
-      "spot": 844.6596405854166,
+      "spot": 843.4707363294774,
       "buy": 898.2163305695997,
       "sell": 810.0741548585029,
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T04:50:35.559Z"
+  "updatedAt": "2026-12-31T04:51:34.476Z"
 }
