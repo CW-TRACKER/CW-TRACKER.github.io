@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003370973473207831,
+      "spot": 0.003377206403136862,
       "buy": 0.0035369483272362544,
       "sell": 0.003243384599517416,
       "recommendation": "HOLD"
@@ -19,7 +19,7 @@
     "FIRE": {
       "symbol": "FIRE",
       "spot": 12.613637329420268,
-      "buy": 13.184139205464305,
+      "buy": 13.191305550034192,
       "sell": 12.113822149124598,
       "recommendation": "HOLD"
     },
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.3974630627234,
+      "spot": 84.39714666072233,
       "buy": 88.34572072214799,
       "sell": 81.05291069821315,
       "recommendation": "BUY"
@@ -96,14 +96,14 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.130047799081579,
-      "buy": 14.63015599750767,
+      "buy": 14.635581605011593,
       "sell": 13.570480941441923,
       "recommendation": "BUY"
     },
     "HEAT": {
       "symbol": "HEAT",
       "spot": 82.45670529613184,
-      "buy": 86.26413790300263,
+      "buy": 86.27594141567205,
       "sell": 79.18957604210391,
       "recommendation": "BUY"
     },
@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 58.62728283255535,
-      "buy": 62.28079837388778,
-      "sell": 56.3042789175427,
+      "buy": 62.06098456495259,
+      "sell": 56.10557291120106,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1214.8490923900101,
+      "spot": 1214.288529754549,
       "buy": 1290.0787855481458,
       "sell": 1166.175796338487,
       "recommendation": "BUY"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.001685749581334,
-      "buy": 12.57205506204718,
-      "sell": 11.526149726119662,
+      "buy": 12.545909538421748,
+      "sell": 11.502181851673718,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T10:37:33.260Z"
+  "updatedAt": "2026-12-31T10:39:32.278Z"
 }
