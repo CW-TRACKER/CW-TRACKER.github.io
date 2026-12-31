@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00776563178792464,
+      "spot": 0.007758708966784808,
       "buy": 0.008241011367024795,
       "sell": 0.007451270127018111,
       "recommendation": "HOLD"
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.599625724917522,
-      "buy": 7.946027622396721,
+      "buy": 7.959333920889401,
       "sell": 7.298493368528529,
       "recommendation": "BUY"
     },
@@ -229,8 +229,8 @@
     "HYDROGEN": {
       "symbol": "HYDROGEN",
       "spot": 17948.377572363082,
-      "buy": 20813.47751726634,
-      "sell": 17241.378012624275,
+      "buy": 19091.77187902092,
+      "sell": 17024.45034295864,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T02:43:34.431Z"
+  "updatedAt": "2026-12-31T02:44:34.251Z"
 }
