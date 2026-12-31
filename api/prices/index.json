@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.582578986516031,
+      "spot": 7.571206932863435,
       "buy": 7.9295695421597205,
       "sell": 7.271200655345789,
       "recommendation": "HOLD"
@@ -137,7 +137,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 127.71250382296765,
+      "spot": 127.74512736406797,
       "buy": 135.70078820663275,
       "sell": 122.68339177376728,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T21:45:35.131Z"
+  "updatedAt": "2026-12-31T21:46:35.003Z"
 }
