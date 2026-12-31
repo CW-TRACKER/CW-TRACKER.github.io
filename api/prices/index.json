@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003309894242607237,
+      "spot": 0.003310064345315273,
       "buy": 0.0034666304483676135,
       "sell": 0.003178903045729261,
       "recommendation": "HOLD"
@@ -53,15 +53,15 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2735841462552301,
+      "spot": 0.2740381810404994,
       "buy": 0.2821315000633328,
-      "sell": 0.2627433751529219,
+      "sell": 0.2631794188115508,
       "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.450134743210788,
-      "buy": 7.404518340661283,
+      "buy": 7.407661714160805,
       "sell": 7.162905950818825,
       "recommendation": "BUY"
     },
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 11.918584555498123,
+      "spot": 12.005292185846587,
       "buy": 12.575833295178917,
       "sell": 11.529613271219986,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T16:32:35.794Z"
+  "updatedAt": "2026-12-31T16:33:37.679Z"
 }
