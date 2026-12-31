@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 36.690594362149376,
-      "buy": 38.42633444274545,
-      "sell": 35.23673270113288,
+      "buy": 38.410610005547625,
+      "sell": 35.22231353143037,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.163137028173699,
-      "buy": 12.693674731988532,
+      "buy": 12.696742068542072,
       "sell": 11.681204120853739,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T17:50:42.133Z"
+  "updatedAt": "2026-12-31T17:51:36.834Z"
 }
