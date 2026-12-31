@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003298141951146199,
+      "spot": 0.003311392262106546,
       "buy": 0.003468021175648692,
       "sell": 0.003180178343817738,
       "recommendation": "HOLD"
@@ -12,8 +12,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.7302988842122486,
-      "buy": 2.859448699520908,
-      "sell": 2.622110866875997,
+      "buy": 2.86003849986987,
+      "sell": 2.6226517124355473,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T18:32:34.893Z"
+  "updatedAt": "2026-12-31T18:33:36.814Z"
 }
