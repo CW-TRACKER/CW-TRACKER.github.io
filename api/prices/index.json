@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003318124118700863,
+      "spot": 0.003321771095392946,
       "buy": 0.0034788909283567106,
       "sell": 0.003190145915840282,
       "recommendation": "HOLD"
@@ -20,7 +20,7 @@
       "symbol": "FIRE",
       "spot": 12.810793199875018,
       "buy": 13.376709954847813,
-      "sell": 12.303165722893665,
+      "sell": 12.30215975618118,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -361,10 +361,10 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 83.41396737623808,
+      "spot": 88.14217150845738,
       "buy": 93.70009798181145,
       "sell": 84.65042305502584,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "PAINT": {
       "symbol": "PAINT",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T00:53:37.285Z"
+  "updatedAt": "2026-12-31T00:54:37.295Z"
 }
