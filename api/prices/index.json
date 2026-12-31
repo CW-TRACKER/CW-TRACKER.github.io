@@ -250,8 +250,8 @@
     "WETNEST": {
       "symbol": "WETNEST",
       "spot": 201.50737752489383,
-      "buy": 214.90223296288872,
-      "sell": 193.5323765790093,
+      "buy": 210.73773042496296,
+      "sell": 189.78937581775423,
       "recommendation": "BUY"
     },
     "WARMNEST": {
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.263170600728182,
+      "spot": 12.147814402364506,
       "buy": 12.725144871981117,
       "sell": 11.666488594782141,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T06:04:41.553Z"
+  "updatedAt": "2026-12-31T06:05:33.230Z"
 }
