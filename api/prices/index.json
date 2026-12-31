@@ -4,14 +4,14 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003290917949026907,
+      "spot": 0.003298475337973562,
       "buy": 0.0034544932807554422,
       "sell": 0.003167773252802955,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7334414040005246,
+      "spot": 2.7322615516829267,
       "buy": 2.861504208349892,
       "sell": 2.623995763730059,
       "recommendation": "HOLD"
@@ -172,7 +172,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 530.6841484554618,
+      "spot": 530.9639596585299,
       "buy": 564.2660540313625,
       "sell": 509.9278391152023,
       "recommendation": "BUY"
@@ -214,9 +214,9 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7499.4117249150195,
-      "buy": 8049.613921280693,
-      "sell": 7203.182612246666,
+      "spot": 7423.8538513271815,
+      "buy": 7968.089308741757,
+      "sell": 7130.6046349661765,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T18:14:39.726Z"
+  "updatedAt": "2026-12-31T18:16:39.505Z"
 }
