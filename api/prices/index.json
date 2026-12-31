@@ -173,8 +173,8 @@
     "FUEL": {
       "symbol": "FUEL",
       "spot": 528.1257309613552,
-      "buy": 561.2490233121467,
-      "sell": 507.2020485957186,
+      "buy": 561.8398359997041,
+      "sell": 507.7358293622303,
       "recommendation": "BUY"
     },
     "CEMENT": {
@@ -347,10 +347,10 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.6267440728039689,
+      "spot": 0.7086235803178415,
       "buy": 0.7526902792256127,
       "sell": 0.6805445594065745,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "TILE": {
       "symbol": "TILE",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T08:00:35.472Z"
+  "updatedAt": "2026-12-31T08:01:36.106Z"
 }
