@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003320696522637019,
-      "buy": 0.003477765528288525,
-      "sell": 0.003189113923029759,
+      "spot": 0.00332334512552183,
+      "buy": 0.003480539410141312,
+      "sell": 0.003191657575025381,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -18,14 +18,14 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.809745727077912,
+      "spot": 12.80954735654831,
       "buy": 13.376709954847813,
       "sell": 12.301969246079082,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.07256628072442,
+      "spot": 6.070542065761005,
       "buy": 6.447923003049002,
       "sell": 5.829997058877524,
       "recommendation": "HOLD"
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.242516496219382,
-      "buy": 14.820715064733028,
+      "buy": 14.820748781160315,
       "sell": 13.678220588380253,
       "recommendation": "BUY"
     },
@@ -215,8 +215,8 @@
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
       "spot": 8613.280948371583,
-      "buy": 9252.180347956659,
-      "sell": 8273.130444675182,
+      "buy": 9357.952486627815,
+      "sell": 8367.181642660476,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -270,17 +270,17 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.326928546100536,
-      "buy": 12.684429124163954,
-      "sell": 11.639965575144025,
+      "spot": 12.121990205613153,
+      "buy": 12.698090461604414,
+      "sell": 11.641687581952604,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 60.13454238850582,
-      "buy": 63.8938593179382,
-      "sell": 57.75194938722048,
-      "recommendation": "BUY"
+      "spot": 60.29524525093674,
+      "buy": 64.06463691727792,
+      "sell": 57.9062853543485,
+      "recommendation": "HOLD"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
@@ -320,8 +320,8 @@
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
       "spot": 219.32125361704598,
-      "buy": 235.24593330266325,
-      "sell": 210.65616508543943,
+      "buy": 224.43855794748532,
+      "sell": 201.0235097900039,
       "recommendation": "BUY"
     },
     "GLASSKEY": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T01:00:37.711Z"
+  "updatedAt": "2026-12-31T01:01:36.114Z"
 }
