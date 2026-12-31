@@ -18,14 +18,14 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.818050538350363,
+      "spot": 12.870750899069042,
       "buy": 13.4804978574996,
       "sell": 12.360758384174746,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.0560010388500185,
+      "spot": 6.053841143182888,
       "buy": 6.430183824807822,
       "sell": 5.813957909439117,
       "recommendation": "HOLD"
@@ -82,8 +82,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 86.06715211562486,
-      "buy": 89.65723962335933,
-      "sell": 82.65829908655934,
+      "buy": 89.05170248528654,
+      "sell": 81.53953922041104,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -112,7 +112,7 @@
       "spot": 148.7780453329581,
       "buy": 158.27440148475725,
       "sell": 142.88549885131962,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 12.322168394816106,
+      "spot": 12.303986073931545,
       "buy": 12.888756450413203,
       "sell": 11.81647257011273,
       "recommendation": "HOLD"
@@ -362,17 +362,17 @@
     "NAIL": {
       "symbol": "NAIL",
       "spot": 101.00143858845705,
-      "buy": 107.37658865356813,
-      "sell": 97.0003422556594,
+      "buy": 102.53184182162897,
+      "sell": 92.6256424112508,
       "recommendation": "SELL"
     },
     "PAINT": {
       "symbol": "PAINT",
       "spot": 817.5475856308036,
-      "buy": 871.1679123890715,
-      "sell": 785.1836425710183,
+      "buy": 870.2548869249698,
+      "sell": 784.3620385105123,
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T03:41:37.480Z"
+  "updatedAt": "2026-12-31T03:42:33.615Z"
 }
