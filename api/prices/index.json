@@ -172,7 +172,7 @@
     },
     "FUEL": {
       "symbol": "FUEL",
-      "spot": 533.7918576913635,
+      "spot": 519.2472508472198,
       "buy": 551.8112600938373,
       "sell": 498.67529540119375,
       "recommendation": "BUY"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.21914526080154,
-      "buy": 12.79987383955818,
-      "sell": 11.734993244375472,
+      "buy": 12.816494515178698,
+      "sell": 11.750229543581172,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T02:01:35.469Z"
+  "updatedAt": "2026-12-31T02:02:33.274Z"
 }
