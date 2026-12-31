@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003365227236268857,
+      "spot": 0.003365469467988984,
       "buy": 0.003524656234827205,
       "sell": 0.003232112740424227,
       "recommendation": "HOLD"
@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1217.3764340961816,
+      "spot": 1214.8490923900101,
       "buy": 1290.674406761483,
       "sell": 1166.7141490684353,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T07:16:37.438Z"
+  "updatedAt": "2026-12-31T07:17:39.469Z"
 }
