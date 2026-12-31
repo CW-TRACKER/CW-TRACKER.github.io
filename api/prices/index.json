@@ -18,7 +18,7 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.665457783634762,
+      "spot": 12.66941429708339,
       "buy": 13.269615587541036,
       "sell": 12.1673994881933,
       "recommendation": "HOLD"
@@ -81,14 +81,14 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.10411887741262,
+      "spot": 84.10075110304716,
       "buy": 88.13584458739223,
       "sell": 80.76825980938487,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 85.46527916142028,
+      "spot": 85.01636399640581,
       "buy": 89.63975682830139,
       "sell": 81.66672353237743,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T15:10:36.858Z"
+  "updatedAt": "2026-12-31T15:11:36.092Z"
 }
