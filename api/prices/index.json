@@ -62,7 +62,7 @@
       "symbol": "COPPER",
       "spot": 7.503252109821211,
       "buy": 7.040193147920849,
-      "sell": 7.2139754681555015,
+      "sell": 7.2361083174942475,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -285,8 +285,8 @@
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
       "spot": 3178.464313123301,
-      "buy": 3510.4729405030084,
-      "sell": 3053.97214333256,
+      "buy": 3653.8229860620454,
+      "sell": 3176.2273839408467,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T15:33:37.686Z"
+  "updatedAt": "2026-12-31T15:34:36.645Z"
 }
