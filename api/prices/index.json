@@ -60,10 +60,10 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.373470872321128,
+      "spot": 7.696939576653285,
       "buy": 7.7224710510049785,
-      "sell": 7.081299777340396,
-      "recommendation": "BUY"
+      "sell": 7.400195645695517,
+      "recommendation": "HOLD"
     },
     "WIRE": {
       "symbol": "WIRE",
@@ -77,7 +77,7 @@
       "spot": 36.48307166068817,
       "buy": 38.2089935895656,
       "sell": 35.03743306011,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T13:17:37.401Z"
+  "updatedAt": "2026-12-31T13:18:33.541Z"
 }
