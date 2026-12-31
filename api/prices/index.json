@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.662972746323185,
+      "spot": 7.699508546789899,
       "buy": 7.589877461065279,
       "sell": 7.402665573124005,
       "recommendation": "HOLD"
@@ -77,11 +77,11 @@
       "spot": 36.45113105060517,
       "buy": 38.17554183090947,
       "sell": 35.00675809261305,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.00518350758036,
+      "spot": 84.13088250563491,
       "buy": 88.24201674531518,
       "sell": 80.79870189108462,
       "recommendation": "BUY"
@@ -207,7 +207,7 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4247.6402964100425,
+      "spot": 4364.1637353776405,
       "buy": 4691.489505070144,
       "sell": 4191.8564745110925,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T14:00:38.441Z"
+  "updatedAt": "2026-12-31T14:01:38.215Z"
 }
