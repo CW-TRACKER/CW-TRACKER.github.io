@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.1144475305544095,
+      "spot": 6.11581019808297,
       "buy": 6.496005345420987,
       "sell": 5.873471443949334,
       "recommendation": "HOLD"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.125745590708222,
-      "buy": 12.689407904944549,
+      "buy": 12.69002097407882,
       "sell": 11.64529417443054,
       "recommendation": "HOLD"
     },
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2026-12-31T21:58:38.198Z"
+  "updatedAt": "2026-12-31T22:00:42.671Z"
 }
