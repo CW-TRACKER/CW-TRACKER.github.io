@@ -20,7 +20,7 @@
       "symbol": "FIRE",
       "spot": 12.908562278683844,
       "buy": 13.069238721167102,
-      "sell": 12.397071536334533,
+      "sell": 12.360989528029336,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.73913143167368,
+      "spot": 56.58931920876367,
       "buy": 60.11567980328715,
       "sell": 54.347064321762886,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T01:06:34.108Z"
+  "updatedAt": "2027-01-01T01:07:36.590Z"
 }
