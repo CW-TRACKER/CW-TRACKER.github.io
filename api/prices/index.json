@@ -46,14 +46,14 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09454579410771882,
+      "spot": 0.09481244687267408,
       "buy": 0.09725589343606784,
-      "sell": 0.09079941714675208,
+      "sell": 0.09105550379644867,
       "recommendation": "HOLD"
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2664422439581642,
+      "spot": 0.2663992360676234,
       "buy": 0.2779483182629401,
       "sell": 0.2558431670043774,
       "recommendation": "BUY"
@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.235958179868,
+      "spot": 84.74253503886827,
       "buy": 88.88404030111941,
       "sell": 81.38613413972311,
       "recommendation": "BUY"
@@ -207,10 +207,10 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4072.1062599202132,
+      "spot": 4584.910082783836,
       "buy": 4905.636444893046,
       "sell": 4403.76755442709,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
@@ -238,7 +238,7 @@
       "spot": 30797.852755220098,
       "buy": 32918.667444848674,
       "sell": 29579.793809284052,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "NEST": {
       "symbol": "NEST",
@@ -361,7 +361,7 @@
     },
     "NAIL": {
       "symbol": "NAIL",
-      "spot": 70.83529127732979,
+      "spot": 73.97200861023377,
       "buy": 78.63086596264723,
       "sell": 71.04154825857862,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T15:09:34.958Z"
+  "updatedAt": "2027-01-01T15:10:38.153Z"
 }
