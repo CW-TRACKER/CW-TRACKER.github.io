@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.377229171228802,
+      "spot": 7.377421566371571,
       "buy": 7.726608801754378,
       "sell": 7.085093927299981,
       "recommendation": "BUY"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.447998701112326,
+      "spot": 36.44005078039934,
       "buy": 38.159039924523825,
       "sell": 34.99613771374178,
       "recommendation": "HOLD"
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 60.19286043224509,
+      "spot": 60.15412077203812,
       "buy": 63.91466509770015,
       "sell": 57.77075209366011,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T08:41:38.243Z"
+  "updatedAt": "2027-01-01T08:42:38.069Z"
 }
