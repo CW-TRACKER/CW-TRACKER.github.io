@@ -200,7 +200,7 @@
     },
     "SULFUR": {
       "symbol": "SULFUR",
-      "spot": 2567.4456151494637,
+      "spot": 2564.3892889088456,
       "buy": 2725.7237266842358,
       "sell": 2462.860059912528,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T10:28:34.575Z"
+  "updatedAt": "2027-01-01T10:29:34.420Z"
 }
