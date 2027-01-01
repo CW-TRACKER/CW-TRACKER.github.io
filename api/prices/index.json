@@ -4,21 +4,21 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003265730013756301,
+      "spot": 0.003269255141580338,
       "buy": 0.003423890983074486,
       "sell": 0.003139710906857222,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7417993539782946,
+      "spot": 2.741526239964456,
       "buy": 2.8712071503474936,
       "sell": 2.632893339125483,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.982591924270434,
+      "spot": 12.982338926200399,
       "buy": 13.578029943648907,
       "sell": 12.467913953915856,
       "recommendation": "HOLD"
@@ -74,7 +74,7 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 35.146167198044516,
+      "spot": 35.3993321726029,
       "buy": 36.87504424782787,
       "sell": 33.99665539499067,
       "recommendation": "HOLD"
@@ -221,10 +221,10 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 8279.199734991302,
+      "spot": 7871.144482023432,
       "buy": 8468.945352328128,
       "sell": 7560.455163428609,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
@@ -263,7 +263,7 @@
     },
     "DYNONEST": {
       "symbol": "DYNONEST",
-      "spot": 783.5883604905837,
+      "spot": 818.6058596662671,
       "buy": 885.8934560026053,
       "sell": 786.3496627017066,
       "recommendation": "BUY"
@@ -285,8 +285,8 @@
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
       "spot": 3113.160121843979,
-      "buy": 3436.947643734454,
-      "sell": 2991.2111696055754,
+      "buy": 3518.60468840888,
+      "sell": 3060.9110579958674,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T19:00:33.518Z"
+  "updatedAt": "2027-01-01T19:01:35.196Z"
 }
