@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.64737268234506,
+      "spot": 84.90194671677321,
       "buy": 88.97645964152201,
       "sell": 81.5392334261647,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T16:20:34.604Z"
+  "updatedAt": "2027-01-01T16:21:33.997Z"
 }
