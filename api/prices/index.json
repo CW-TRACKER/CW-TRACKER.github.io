@@ -11,23 +11,23 @@
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.743314636273746,
+      "spot": 2.7430412958255643,
       "buy": 2.872793873909818,
       "sell": 2.6343483609614515,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.985780333708597,
+      "spot": 12.98525728655932,
       "buy": 13.578029943648907,
       "sell": 12.470716674315582,
       "recommendation": "HOLD"
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.014757378616136,
+      "spot": 6.00920128494895,
       "buy": 6.382768815909803,
-      "sell": 5.7710869031416685,
+      "sell": 5.772857888344937,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.146571231651413,
-      "buy": 7.4908376802128505,
+      "buy": 7.486420637498534,
       "sell": 6.863459632408294,
       "recommendation": "BUY"
     },
@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 83.90466377499597,
       "buy": 87.17637755044206,
-      "sell": 80.57994539218893,
+      "sell": 80.57933398781924,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -186,7 +186,7 @@
     },
     "OIL": {
       "symbol": "OIL",
-      "spot": 1333.5703817012748,
+      "spot": 1335.1242960996703,
       "buy": 1419.7643228597944,
       "sell": 1282.238474654331,
       "recommendation": "BUY"
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.098756837054482,
+      "spot": 10.186655056711157,
       "buy": 10.637920009012408,
       "sell": 9.783032914479417,
       "recommendation": "BUY"
@@ -280,7 +280,7 @@
       "spot": 51.33595276501371,
       "buy": 54.54384879155532,
       "sell": 49.301953553349314,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T18:55:38.066Z"
+  "updatedAt": "2027-01-01T18:56:36.028Z"
 }
