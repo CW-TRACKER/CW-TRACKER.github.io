@@ -347,10 +347,10 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.7024934565841757,
-      "buy": 0.746178873582181,
-      "sell": 0.6746573393856914,
-      "recommendation": "HOLD"
+      "spot": 0.5727026885786076,
+      "buy": 0.6083155981213344,
+      "sell": 0.5500094814700673,
+      "recommendation": "BUY"
     },
     "TILE": {
       "symbol": "TILE",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T00:13:40.978Z"
+  "updatedAt": "2027-01-01T00:14:38.680Z"
 }
