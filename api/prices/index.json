@@ -236,8 +236,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 27750.97795382761,
-      "buy": 29652.49870937506,
-      "sell": 26653.317979798147,
+      "buy": 29655.08606195632,
+      "sell": 26655.63679194999,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T13:09:33.181Z"
+  "updatedAt": "2027-01-01T13:11:33.846Z"
 }
