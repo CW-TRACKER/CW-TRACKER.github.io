@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 83.85529549776248,
       "buy": 87.87616023277869,
-      "sell": 80.53253332948226,
+      "sell": 80.5310061804192,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.25770150551724,
+      "spot": 56.28195227304048,
       "buy": 59.789136003627306,
       "sell": 54.05187601258443,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T20:28:38.511Z"
+  "updatedAt": "2027-01-01T20:29:35.432Z"
 }
