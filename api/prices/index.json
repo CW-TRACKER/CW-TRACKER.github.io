@@ -12,8 +12,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.7235731227034248,
-      "buy": 2.852404784883673,
-      "sell": 2.61565161338649,
+      "buy": 2.854392251262433,
+      "sell": 2.6174741154784296,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -74,9 +74,9 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.24014467917408,
-      "buy": 37.95627351365316,
-      "sell": 34.80415148583375,
+      "spot": 36.18528760636558,
+      "buy": 37.89881723036519,
+      "sell": 34.751468073377296,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -109,10 +109,10 @@
     },
     "SALT": {
       "symbol": "SALT",
-      "spot": 157.9838054036948,
+      "spot": 147.8569582726008,
       "buy": 157.2937575930991,
       "sell": 142.0008840593106,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 3856.930845622042,
-      "buy": 4143.25829260624,
-      "sell": 3704.617844903591,
+      "buy": 4324.988504910498,
+      "sell": 3866.2101462347746,
       "recommendation": "BUY"
     },
     "FIBERGLASS": {
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 61.074053926106295,
+      "spot": 61.01467838160835,
       "buy": 64.82917392779817,
       "sell": 58.59721524092924,
       "recommendation": "HOLD"
@@ -301,7 +301,7 @@
       "spot": 362.91858491749304,
       "buy": 385.93665846580836,
       "sell": 348.54308123524487,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "DIPLOMA": {
       "symbol": "DIPLOMA",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T12:47:40.651Z"
+  "updatedAt": "2027-01-01T12:48:35.177Z"
 }
