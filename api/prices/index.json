@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003297130448241543,
+      "spot": 0.003296685721260118,
       "buy": 0.00345261902988476,
       "sell": 0.003166054549820495,
       "recommendation": "HOLD"
@@ -61,7 +61,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "spot": 7.018221268301956,
-      "buy": 7.342371481593979,
+      "buy": 7.356249555884343,
       "sell": 6.7401936247255065,
       "recommendation": "BUY"
     },
@@ -180,8 +180,8 @@
     "CEMENT": {
       "symbol": "CEMENT",
       "spot": 919.01784554421,
-      "buy": 977.5121852145589,
-      "sell": 882.6171002869169,
+      "buy": 976.1872516643065,
+      "sell": 881.4216136321537,
       "recommendation": "BUY"
     },
     "OIL": {
@@ -222,8 +222,8 @@
     "ENERGY": {
       "symbol": "ENERGY",
       "spot": 7466.639220788091,
-      "buy": 8031.013350812434,
-      "sell": 7171.886842618571,
+      "buy": 8330.890607563175,
+      "sell": 7437.982836753211,
       "recommendation": "BUY"
     },
     "HYDROGEN": {
@@ -236,8 +236,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 30176.10821888701,
-      "buy": 32252.047337060252,
-      "sell": 28982.616458405046,
+      "buy": 32401.432040786476,
+      "sell": 29116.44446578463,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -340,10 +340,10 @@
     },
     "BEAM": {
       "symbol": "BEAM",
-      "spot": 0.02419005477517462,
+      "spot": 0.021224671677719808,
       "buy": 0.02254406572424117,
       "sell": 0.02038364419303121,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     },
     "BRICK": {
       "symbol": "BRICK",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T14:33:36.306Z"
+  "updatedAt": "2027-01-01T14:34:38.670Z"
 }
