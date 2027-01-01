@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 56.48497121320992,
-      "buy": 60.00482143312958,
-      "sell": 54.24685084767804,
+      "buy": 60.02209962744955,
+      "sell": 54.26246994815213,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -236,8 +236,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 27748.45240392624,
-      "buy": 29649.792042149387,
-      "sell": 26650.892235671676,
+      "buy": 29652.49870937506,
+      "sell": 26653.317979798147,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T05:44:33.259Z"
+  "updatedAt": "2027-01-01T05:45:34.363Z"
 }
