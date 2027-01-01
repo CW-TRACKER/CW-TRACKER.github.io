@@ -137,7 +137,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 128.24199119655097,
+      "spot": 128.29765248284954,
       "buy": 136.28775512365473,
       "sell": 123.21402415688463,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T04:57:35.760Z"
+  "updatedAt": "2027-01-01T04:58:34.759Z"
 }
