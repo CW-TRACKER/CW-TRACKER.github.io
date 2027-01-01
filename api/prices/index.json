@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00328117007528705,
+      "spot": 0.00327736292606785,
       "buy": 0.003426993041463234,
       "sell": 0.003147497420193085,
       "recommendation": "HOLD"
@@ -26,8 +26,8 @@
     "DUST": {
       "symbol": "DUST",
       "spot": 6.1155509934709835,
-      "buy": 6.495730026684279,
-      "sell": 5.873222510305794,
+      "buy": 6.496735373340781,
+      "sell": 5.874131509850042,
       "recommendation": "HOLD"
     },
     "LUMBER": {
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.3701858030506875,
+      "spot": 7.36996761029238,
       "buy": 7.714452313548042,
       "sell": 7.077935330153858,
       "recommendation": "BUY"
@@ -83,7 +83,7 @@
       "symbol": "SCREWS",
       "spot": 84.0944013406262,
       "buy": 88.18076682681748,
-      "sell": 80.76216165595547,
+      "sell": 80.76095304166437,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T04:24:39.233Z"
+  "updatedAt": "2027-01-01T04:25:35.442Z"
 }
