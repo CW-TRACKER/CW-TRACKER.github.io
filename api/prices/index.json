@@ -4,14 +4,14 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003264797937643545,
+      "spot": 0.003259293677663017,
       "buy": 0.003413458341778839,
       "sell": 0.003130144165947838,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.712406117599452,
+      "spot": 2.710513614138852,
       "buy": 2.838727513866655,
       "sell": 2.6031095873051844,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T02:37:33.624Z"
+  "updatedAt": "2027-01-01T02:38:33.020Z"
 }
