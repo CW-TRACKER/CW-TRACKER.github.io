@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 50.49115350357985,
-      "buy": 53.646123598799754,
-      "sell": 48.49062484327977,
+      "buy": 53.48826426383978,
+      "sell": 48.34795747171486,
       "recommendation": "BUY"
     },
     "STEAMWRAP": {
@@ -298,9 +298,9 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 329.248428777151,
-      "buy": 349.72721854690343,
-      "sell": 315.8597918306821,
+      "spot": 328.1674834641799,
+      "buy": 348.1975442653446,
+      "sell": 314.47901903642935,
       "recommendation": "HOLD"
     },
     "DIPLOMA": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T16:58:33.103Z"
+  "updatedAt": "2027-01-01T16:59:34.498Z"
 }
