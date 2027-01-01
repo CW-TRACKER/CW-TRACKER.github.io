@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.059812635399838,
-      "buy": 12.543922722448672,
+      "buy": 12.624857073279722,
       "sell": 11.581944298975518,
       "recommendation": "HOLD"
     },
@@ -347,7 +347,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5412422725448696,
+      "spot": 0.5396518852478074,
       "buy": 0.5732092296208268,
       "sell": 0.5182683045408801,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T10:26:33.398Z"
+  "updatedAt": "2027-01-01T10:27:36.673Z"
 }
