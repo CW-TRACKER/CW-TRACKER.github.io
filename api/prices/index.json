@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00327211166855011,
+      "spot": 0.00327200513351829,
       "buy": 0.0034267710497023927,
       "sell": 0.003142351930364964,
       "recommendation": "HOLD"
@@ -25,14 +25,14 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.023538151234084,
+      "spot": 6.023252411370294,
       "buy": 6.397693466362943,
       "sell": 5.784581254447518,
       "recommendation": "HOLD"
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006923396562364879,
+      "spot": 0.006922530716330893,
       "buy": 0.00735285402665509,
       "sell": 0.006648225439622481,
       "recommendation": "HOLD"
@@ -60,7 +60,7 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.117449364952089,
+      "spot": 7.129305823179265,
       "buy": 7.472733037264037,
       "sell": 6.846878107590697,
       "recommendation": "BUY"
@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 55.969368146997965,
+      "spot": 55.992469817707985,
       "buy": 59.48159268594193,
       "sell": 53.7738635590937,
       "recommendation": "BUY"
@@ -124,8 +124,8 @@
     "ALGAE": {
       "symbol": "ALGAE",
       "spot": 49.62601176330794,
-      "buy": 52.715344069204,
-      "sell": 47.65963104535208,
+      "buy": 52.629173367746986,
+      "sell": 47.58172786430381,
       "recommendation": "BUY"
     },
     "LAVA": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T18:03:38.105Z"
+  "updatedAt": "2027-01-01T18:04:36.235Z"
 }
