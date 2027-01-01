@@ -117,8 +117,8 @@
     "CERAMICS": {
       "symbol": "CERAMICS",
       "spot": 56.30621872445651,
-      "buy": 59.81491645101414,
-      "sell": 54.07518096801956,
+      "buy": 59.823513638984565,
+      "sell": 54.08295263595898,
       "recommendation": "BUY"
     },
     "ALGAE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-01T20:55:33.165Z"
+  "updatedAt": "2027-01-01T20:57:35.695Z"
 }
