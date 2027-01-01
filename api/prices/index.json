@@ -74,14 +74,14 @@
     },
     "STEEL": {
       "symbol": "STEEL",
-      "spot": 36.820475531562145,
+      "spot": 36.82095353330168,
       "buy": 38.56286106839895,
       "sell": 35.36192640688054,
       "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 84.0960531406026,
+      "spot": 84.56346423258397,
       "buy": 88.69607736433898,
       "sell": 81.2141541928496,
       "recommendation": "BUY"
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.148335775929635,
-      "buy": 14.81973956757837,
+      "buy": 14.819781708969503,
       "sell": 13.58777114728521,
       "recommendation": "BUY"
     },
@@ -298,7 +298,7 @@
     },
     "ARTICLE": {
       "symbol": "ARTICLE",
-      "spot": 352.21717379498176,
+      "spot": 351.817860100511,
       "buy": 374.1250210937182,
       "sell": 337.88198840559767,
       "recommendation": "HOLD"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T03:41:39.766Z"
+  "updatedAt": "2027-01-01T03:42:36.162Z"
 }
