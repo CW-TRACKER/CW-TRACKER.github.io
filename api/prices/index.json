@@ -284,9 +284,9 @@
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
-      "spot": 3493.004089251088,
-      "buy": 3865.2288123462567,
-      "sell": 3356.2686991625073,
+      "spot": 3639.7665598115095,
+      "buy": 4031.098249251009,
+      "sell": 3497.3220118856357,
       "recommendation": "BUY"
     },
     "BOOK": {
@@ -319,7 +319,7 @@
     },
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
-      "spot": 251.60194968262306,
+      "spot": 246.5740938723704,
       "buy": 264.63413749318005,
       "sell": 236.83400808138066,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T08:06:34.383Z"
+  "updatedAt": "2027-01-01T08:07:35.083Z"
 }
