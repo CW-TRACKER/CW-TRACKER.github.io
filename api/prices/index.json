@@ -123,7 +123,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 49.660594578646254,
+      "spot": 49.68587285700635,
       "buy": 52.778934336758155,
       "sell": 47.71712023370436,
       "recommendation": "BUY"
@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 59.97431845470782,
-      "buy": 63.72359078513865,
-      "sell": 57.59807337529645,
+      "buy": 63.85109820739965,
+      "sell": 57.71330509145459,
       "recommendation": "HOLD"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T11:29:37.925Z"
+  "updatedAt": "2027-01-01T11:30:35.692Z"
 }
