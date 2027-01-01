@@ -116,7 +116,7 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.7240154839291,
+      "spot": 56.74856842620024,
       "buy": 60.284864779196255,
       "sell": 54.500003698217675,
       "recommendation": "BUY"
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.212541897345744,
+      "spot": 10.314213709744095,
       "buy": 10.758607156464803,
       "sell": 9.905537509297114,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-01T23:34:34.765Z"
+  "updatedAt": "2027-01-01T23:35:36.165Z"
 }
