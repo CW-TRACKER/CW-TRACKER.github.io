@@ -123,7 +123,7 @@
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 49.580673837983745,
+      "spot": 49.59328007035274,
       "buy": 52.68057328803232,
       "sell": 47.62819629627298,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T10:49:32.795Z"
+  "updatedAt": "2027-01-01T10:50:34.325Z"
 }
