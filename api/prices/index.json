@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003300723471739864,
+      "spot": 0.003302871750904168,
       "buy": 0.0034590976440591827,
       "sell": 0.003171995457870885,
       "recommendation": "HOLD"
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 12.202083015086457,
-      "buy": 12.781998764257455,
-      "sell": 11.718607023953505,
+      "buy": 12.790287661667694,
+      "sell": 11.726205521071334,
       "recommendation": "HOLD"
     },
     "SANDWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T06:36:33.047Z"
+  "updatedAt": "2027-01-01T06:37:34.881Z"
 }
