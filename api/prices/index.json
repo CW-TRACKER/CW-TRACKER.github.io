@@ -5,13 +5,13 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003254367326209106,
-      "buy": 0.003395567574193036,
+      "buy": 0.0033968322381492154,
       "sell": 0.003125413020978002,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.7976883793609133,
+      "spot": 2.7975092336425584,
       "buy": 2.9298383460495594,
       "sell": 2.6866580090317758,
       "recommendation": "HOLD"
@@ -229,8 +229,8 @@
     "HYDROGEN": {
       "symbol": "HYDROGEN",
       "spot": 17667.119104346362,
-      "buy": 18879.176252499277,
-      "sell": 16968.331850264974,
+      "buy": 18878.006786393355,
+      "sell": 16967.2838849226,
       "recommendation": "BUY"
     },
     "DYNAMITE": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-01T22:07:37.511Z"
+  "updatedAt": "2027-01-01T22:08:38.194Z"
 }
