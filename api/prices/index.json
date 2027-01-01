@@ -214,9 +214,9 @@
     },
     "FIBERGLASS": {
       "symbol": "FIBERGLASS",
-      "spot": 7630.21951278014,
-      "buy": 8190.766789774484,
-      "sell": 7328.8316922673175,
+      "spot": 7777.994772578194,
+      "buy": 8350.25218477853,
+      "sell": 7470.779346008524,
       "recommendation": "BUY"
     },
     "ENERGY": {
@@ -228,7 +228,7 @@
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
-      "spot": 18935.332806684557,
+      "spot": 21385.067065908206,
       "buy": 22739.400615428633,
       "sell": 20537.964392499387,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T01:45:36.354Z"
+  "updatedAt": "2027-01-01T01:46:33.989Z"
 }
