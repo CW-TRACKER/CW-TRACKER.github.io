@@ -60,9 +60,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.21449743249925,
+      "spot": 7.1835496976148985,
       "buy": 7.521057759290718,
-      "sell": 6.92862371207837,
+      "sell": 6.898902276430205,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -96,7 +96,7 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 13.95363794317368,
-      "buy": 14.610512458074666,
+      "buy": 14.615927140997579,
       "sell": 13.400725133992378,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-01T06:32:33.609Z"
+  "updatedAt": "2027-01-01T06:33:35.113Z"
 }
