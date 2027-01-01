@@ -4,23 +4,23 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003276128894777933,
-      "buy": 0.0034310898649765414,
-      "sell": 0.003146312287585189,
+      "spot": 0.003260407270106949,
+      "buy": 0.003404251673014197,
+      "sell": 0.003131213632099086,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.75033611653401,
+      "spot": 2.7488648660139554,
       "buy": 2.8726298608331073,
-      "sell": 2.641354124704625,
+      "sell": 2.639941172424821,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 12.992666293113082,
-      "buy": 13.322522887392624,
-      "sell": 12.477843037241293,
+      "spot": 12.928629552020421,
+      "buy": 13.541120656211291,
+      "sell": 12.4163436697139,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -76,7 +76,7 @@
       "symbol": "STEEL",
       "spot": 34.108024087120796,
       "buy": 35.48431186046631,
-      "sell": 32.75651692736695,
+      "sell": 32.59281185628547,
       "recommendation": "HOLD"
     },
     "SCREWS": {
@@ -221,10 +221,10 @@
     },
     "ENERGY": {
       "symbol": "ENERGY",
-      "spot": 8262.563508819707,
+      "spot": 8382.575581890105,
       "buy": 8973.579503814786,
       "sell": 8051.739986358126,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "HYDROGEN": {
       "symbol": "HYDROGEN",
@@ -264,13 +264,13 @@
     "DYNONEST": {
       "symbol": "DYNONEST",
       "spot": 586.9254963461138,
-      "buy": 633.3458202260883,
-      "sell": 563.7785698071519,
+      "buy": 687.0586451847561,
+      "sell": 611.1964773665724,
       "recommendation": "BUY"
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.051333754455197,
+      "spot": 9.42436971700374,
       "buy": 9.872013926461104,
       "sell": 9.050950481406979,
       "recommendation": "BUY"
@@ -280,7 +280,7 @@
       "spot": 50.131498529852834,
       "buy": 53.26393759472073,
       "sell": 48.14521924294982,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
@@ -319,7 +319,7 @@
     },
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
-      "spot": 148.11594393046994,
+      "spot": 191.67871417029778,
       "buy": 205.46496783503025,
       "sell": 184.10429579342724,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-01T14:44:34.935Z"
+  "updatedAt": "2027-01-01T14:45:34.827Z"
 }
