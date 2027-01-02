@@ -165,7 +165,7 @@
     },
     "STEAM": {
       "symbol": "STEAM",
-      "spot": 1176.4877369433013,
+      "spot": 1104.298450644507,
       "buy": 1174.7004298294369,
       "sell": 1060.56034026505,
       "recommendation": "BUY"
@@ -235,7 +235,7 @@
     },
     "DYNAMITE": {
       "symbol": "DYNAMITE",
-      "spot": 28180.982835049133,
+      "spot": 27855.481034907014,
       "buy": 29764.49709361858,
       "sell": 26753.691273567216,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T01:49:35.505Z"
+  "updatedAt": "2027-01-02T01:50:41.478Z"
 }
