@@ -12,8 +12,8 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.824374060470269,
-      "buy": 2.9579739789787047,
-      "sell": 2.712458318233848,
+      "buy": 2.9572943820975577,
+      "sell": 2.71183512949777,
       "recommendation": "HOLD"
     },
     "FIRE": {
@@ -40,8 +40,8 @@
     "MUD": {
       "symbol": "MUD",
       "spot": 0.009689137501897503,
-      "buy": 0.010291440339260324,
-      "sell": 0.009305205429504764,
+      "buy": 0.010291739359518614,
+      "sell": 0.00930547579447079,
       "recommendation": "HOLD"
     },
     "CLAY": {
@@ -53,14 +53,14 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.26368129652330957,
+      "spot": 0.2665896247991454,
       "buy": 0.27920292130456653,
       "sell": 0.2560260521549639,
       "recommendation": "BUY"
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.368463264852722,
+      "spot": 7.3689120595993485,
       "buy": 7.717357944040409,
       "sell": 7.076921605079923,
       "recommendation": "BUY"
@@ -151,7 +151,7 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 222.34834806084442,
+      "spot": 222.41426901408875,
       "buy": 236.30983529149233,
       "sell": 213.601887170819,
       "recommendation": "BUY"
@@ -243,8 +243,8 @@
     "NEST": {
       "symbol": "NEST",
       "spot": 15.158636609169257,
-      "buy": 16.104699215658933,
-      "sell": 14.558017919180225,
+      "buy": 18.57594829955762,
+      "sell": 16.79164383353035,
       "recommendation": "BUY"
     },
     "WETNEST": {
@@ -277,10 +277,10 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 52.69052553316007,
+      "spot": 71.82355875595061,
       "buy": 76.31511317531356,
       "sell": 68.97785161871714,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T05:52:35.374Z"
+  "updatedAt": "2027-01-02T05:53:35.822Z"
 }
