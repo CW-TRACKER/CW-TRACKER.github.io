@@ -278,8 +278,8 @@
     "SANDWRAP": {
       "symbol": "SANDWRAP",
       "spot": 62.04827538414186,
-      "buy": 65.92688904926793,
-      "sell": 59.58985446847626,
+      "buy": 65.71850284708941,
+      "sell": 59.40152909632217,
       "recommendation": "SELL"
     },
     "STEAMWRAP": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T06:51:33.745Z"
+  "updatedAt": "2027-01-02T06:52:35.333Z"
 }
