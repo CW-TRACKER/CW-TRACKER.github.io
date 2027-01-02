@@ -5,13 +5,13 @@
     "EARTH": {
       "symbol": "EARTH",
       "spot": 0.003265545405809045,
-      "buy": 0.0034200057767013897,
-      "sell": 0.003136148169365379,
+      "buy": 0.0034123467759344596,
+      "sell": 0.003129124859253184,
       "recommendation": "HOLD"
     },
     "WATER": {
       "symbol": "WATER",
-      "spot": 2.821394069315404,
+      "spot": 2.821147850609311,
       "buy": 2.9545951573821205,
       "sell": 2.709359946801751,
       "recommendation": "HOLD"
@@ -25,7 +25,7 @@
     },
     "DUST": {
       "symbol": "DUST",
-      "spot": 6.01749444644415,
+      "spot": 6.015265650638573,
       "buy": 6.389210191397284,
       "sell": 5.776910968707258,
       "recommendation": "HOLD"
@@ -46,7 +46,7 @@
     },
     "CLAY": {
       "symbol": "CLAY",
-      "spot": 0.09528965870464756,
+      "spot": 0.09283649263390341,
       "buy": 0.0972283477013906,
       "sell": 0.089157854482263,
       "recommendation": "HOLD"
@@ -56,7 +56,7 @@
       "spot": 0.2653986915473997,
       "buy": 0.27795563277413604,
       "sell": 0.25488230935729134,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T08:07:33.158Z"
+  "updatedAt": "2027-01-02T08:08:34.598Z"
 }
