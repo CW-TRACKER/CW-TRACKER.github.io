@@ -81,7 +81,7 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 83.3866524164273,
+      "spot": 83.63706593394258,
       "buy": 87.72368399975515,
       "sell": 80.32443956607167,
       "recommendation": "BUY"
@@ -96,8 +96,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.164403211762151,
-      "buy": 14.839911009683895,
-      "sell": 13.60320201861897,
+      "buy": 14.841941501010504,
+      "sell": 13.6050629529114,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T06:01:36.356Z"
+  "updatedAt": "2027-01-02T06:02:36.888Z"
 }
