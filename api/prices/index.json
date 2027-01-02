@@ -18,9 +18,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.033695669214373,
-      "buy": 13.64991234321664,
-      "sell": 12.517235687221378,
+      "spot": 13.046061701083907,
+      "buy": 13.664120549168409,
+      "sell": 12.529122720950744,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -60,9 +60,9 @@
     },
     "COPPER": {
       "symbol": "COPPER",
-      "spot": 7.354942571905201,
-      "buy": 7.6666868808727715,
-      "sell": 7.063505650701837,
+      "spot": 7.217934836321433,
+      "buy": 7.541733544793352,
+      "sell": 6.931924909303274,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -77,13 +77,13 @@
       "spot": 34.6089870512113,
       "buy": 36.24856266841642,
       "sell": 33.23763535160059,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 83.38150368436266,
-      "buy": 87.45543536834967,
-      "sell": 80.07899713651155,
+      "spot": 83.75524271755452,
+      "buy": 87.8477275144203,
+      "sell": 80.43793675839076,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -112,7 +112,7 @@
       "spot": 150.83463430488473,
       "buy": 160.46399376902647,
       "sell": 144.8606533936516,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T08:15:37.238Z"
+  "updatedAt": "2027-01-02T08:16:34.640Z"
 }
