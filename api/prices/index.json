@@ -53,9 +53,9 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.2665746472125801,
-      "buy": 0.27918723497428055,
-      "sell": 0.2560116680517911,
+      "spot": 0.2653986915473997,
+      "buy": 0.27795563277413604,
+      "sell": 0.25488230935729134,
       "recommendation": "BUY"
     },
     "COPPER": {
@@ -271,16 +271,16 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 10.990663956625053,
-      "buy": 11.496837918233442,
+      "buy": 11.512879335619571,
       "sell": 10.555185866202818,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 61.891512449673996,
-      "buy": 65.76029977614448,
-      "sell": 59.439302348795614,
-      "recommendation": "SELL"
+      "spot": 57.32985718683272,
+      "buy": 60.72766535308145,
+      "sell": 54.89110369822596,
+      "recommendation": "HOLD"
     },
     "STEAMWRAP": {
       "symbol": "STEAMWRAP",
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T07:36:34.491Z"
+  "updatedAt": "2027-01-02T07:39:32.907Z"
 }
