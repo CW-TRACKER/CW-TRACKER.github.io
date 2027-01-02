@@ -32,9 +32,9 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006821944225949771,
-      "buy": 0.007246014804731494,
-      "sell": 0.006551624688856396,
+      "spot": 0.006804975282517776,
+      "buy": 0.007227991025379138,
+      "sell": 0.00653532813979723,
       "recommendation": "HOLD"
     },
     "MUD": {
@@ -145,7 +145,7 @@
     "GLASS": {
       "symbol": "GLASS",
       "spot": 574.4036398871727,
-      "buy": 601.0964035666066,
+      "buy": 601.19271144109,
       "sell": 551.6919715795098,
       "recommendation": "BUY"
     },
@@ -271,8 +271,8 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 10.587299780033531,
-      "buy": 11.022757256232454,
-      "sell": 10.167779456888221,
+      "buy": 11.122007351680336,
+      "sell": 10.196863681274307,
       "recommendation": "BUY"
     },
     "SANDWRAP": {
@@ -319,7 +319,7 @@
     },
     "CERAMICKEY": {
       "symbol": "CERAMICKEY",
-      "spot": 225.32031797813346,
+      "spot": 172.16837517819908,
       "buy": 184.46297436217532,
       "sell": 165.36395494264846,
       "recommendation": "BUY"
@@ -336,7 +336,7 @@
       "spot": 3165.79718066024,
       "buy": 3611.7987224696694,
       "sell": 3042.9637615280885,
-      "recommendation": "HOLD"
+      "recommendation": "SELL"
     },
     "BEAM": {
       "symbol": "BEAM",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T06:09:33.546Z"
+  "updatedAt": "2027-01-02T06:10:34.582Z"
 }
