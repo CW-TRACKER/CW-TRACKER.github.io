@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.00322054674853466,
+      "spot": 0.00323575126078065,
       "buy": 0.0033888023678417907,
       "sell": 0.003107534617330163,
       "recommendation": "HOLD"
@@ -42,7 +42,7 @@
       "spot": 0.009181693405231754,
       "buy": 0.009752452150725472,
       "sell": 0.008817868805082575,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CLAY": {
       "symbol": "CLAY",
@@ -374,5 +374,5 @@
       "recommendation": "SELL"
     }
   },
-  "updatedAt": "2027-01-02T14:30:34.922Z"
+  "updatedAt": "2027-01-02T14:31:42.875Z"
 }
