@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.006926483344665757,
+      "spot": 0.007015228051125453,
       "buy": 0.0074513136778002285,
       "sell": 0.006737249642545443,
       "recommendation": "HOLD"
@@ -116,14 +116,14 @@
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
-      "spot": 56.460924018833694,
+      "spot": 56.509704423743244,
       "buy": 60.031097771131584,
       "sell": 54.27060406821026,
       "recommendation": "BUY"
     },
     "ALGAE": {
       "symbol": "ALGAE",
-      "spot": 47.16508339332418,
+      "spot": 47.24289060139725,
       "buy": 50.18375208697014,
       "sell": 45.37093735314434,
       "recommendation": "BUY"
@@ -158,7 +158,7 @@
     },
     "STONE": {
       "symbol": "STONE",
-      "spot": 166.7270879653594,
+      "spot": 167.0072855790567,
       "buy": 177.4383328468163,
       "sell": 160.3901775587488,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T08:01:36.892Z"
+  "updatedAt": "2027-01-02T08:02:37.526Z"
 }
