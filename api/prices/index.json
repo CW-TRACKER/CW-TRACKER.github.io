@@ -62,7 +62,7 @@
       "symbol": "COPPER",
       "spot": 7.217934836321433,
       "buy": 7.541733544793352,
-      "sell": 6.931924909303274,
+      "sell": 6.927592835544049,
       "recommendation": "BUY"
     },
     "WIRE": {
@@ -81,21 +81,21 @@
     },
     "SCREWS": {
       "symbol": "SCREWS",
-      "spot": 83.75524271755452,
+      "spot": 83.61931987599473,
       "buy": 87.70505697900526,
       "sell": 80.30739622077604,
       "recommendation": "BUY"
     },
     "BOLTS": {
       "symbol": "BOLTS",
-      "spot": 87.4845839664019,
+      "spot": 87.23528297375495,
       "buy": 90.57895094021444,
       "sell": 83.7801158315096,
       "recommendation": "BUY"
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.16634091454115,
+      "spot": 14.129600564691016,
       "buy": 14.80344182145266,
       "sell": 13.569778193349826,
       "recommendation": "BUY"
@@ -112,7 +112,7 @@
       "spot": 150.83463430488473,
       "buy": 160.46399376902647,
       "sell": 144.8606533936516,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -242,7 +242,7 @@
     },
     "NEST": {
       "symbol": "NEST",
-      "spot": 17.48441124777078,
+      "spot": 17.365888912429863,
       "buy": 18.450011000355612,
       "sell": 16.67781741402077,
       "recommendation": "BUY"
@@ -313,8 +313,8 @@
     "KEY": {
       "symbol": "KEY",
       "spot": 97.68745419102196,
-      "buy": 104.08503696657574,
-      "sell": 93.82023304944808,
+      "buy": 103.76966651874376,
+      "sell": 93.53640199231634,
       "recommendation": "BUY"
     },
     "CERAMICKEY": {
@@ -341,15 +341,15 @@
     "BEAM": {
       "symbol": "BEAM",
       "spot": 0.021454670530076395,
-      "buy": 0.02278836204973303,
-      "sell": 0.02060452934230775,
+      "buy": 0.02277877577131364,
+      "sell": 0.020595861729237202,
       "recommendation": "BUY"
     },
     "BRICK": {
       "symbol": "BRICK",
       "spot": 0.49381892885900747,
-      "buy": 0.5245257393199068,
-      "sell": 0.4742514629169968,
+      "buy": 0.5244504414734764,
+      "sell": 0.47418338277337974,
       "recommendation": "BUY"
     },
     "TILE": {
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T08:22:37.681Z"
+  "updatedAt": "2027-01-02T08:23:37.175Z"
 }
