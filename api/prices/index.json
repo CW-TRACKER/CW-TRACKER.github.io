@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003214620113353445,
+      "spot": 0.003238687037318968,
       "buy": 0.003391877006686314,
       "sell": 0.003110354063723501,
       "recommendation": "HOLD"
@@ -32,7 +32,7 @@
     },
     "LUMBER": {
       "symbol": "LUMBER",
-      "spot": 0.00711819572297768,
+      "spot": 0.007275876933815504,
       "buy": 0.007728165207874949,
       "sell": 0.006987570313424595,
       "recommendation": "HOLD"
@@ -42,7 +42,7 @@
       "spot": 0.009219608312283453,
       "buy": 0.009792723950517574,
       "sell": 0.008854281333948758,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CLAY": {
       "symbol": "CLAY",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T12:31:33.302Z"
+  "updatedAt": "2027-01-02T12:32:33.694Z"
 }
