@@ -207,7 +207,7 @@
     },
     "PLASTICS": {
       "symbol": "PLASTICS",
-      "spot": 4650.270640504192,
+      "spot": 4717.144059007932,
       "buy": 5046.2844440811095,
       "sell": 4530.6282079238445,
       "recommendation": "BUY"
@@ -347,7 +347,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.5037312304926026,
+      "spot": 0.5041287417040101,
       "buy": 0.5354767431985304,
       "sell": 0.4841527528628628,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T02:10:39.976Z"
+  "updatedAt": "2027-01-02T02:12:35.498Z"
 }
