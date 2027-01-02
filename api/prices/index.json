@@ -12,13 +12,13 @@
     "WATER": {
       "symbol": "WATER",
       "spot": 2.814411763347858,
-      "buy": 2.9475404281409188,
-      "sell": 2.702890776712492,
+      "buy": 2.9656837776891383,
+      "sell": 2.719528185437704,
       "recommendation": "HOLD"
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.02196913327921,
+      "spot": 13.286499045214047,
       "buy": 13.34549174647554,
       "sell": 12.760025698343698,
       "recommendation": "HOLD"
@@ -103,7 +103,7 @@
     "HEAT": {
       "symbol": "HEAT",
       "spot": 84.25838355612709,
-      "buy": 87.96019339169912,
+      "buy": 87.96495387860863,
       "sell": 80.92022168782707,
       "recommendation": "BUY"
     },
@@ -112,7 +112,7 @@
       "spot": 152.7664101707796,
       "buy": 162.52073326607155,
       "sell": 146.71593739552995,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -151,7 +151,7 @@
     },
     "GAS": {
       "symbol": "GAS",
-      "spot": 222.7172721612213,
+      "spot": 220.50183288575528,
       "buy": 234.27761990927615,
       "sell": 211.76522123977816,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T13:21:34.290Z"
+  "updatedAt": "2027-01-02T13:22:34.591Z"
 }
