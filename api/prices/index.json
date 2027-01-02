@@ -4,9 +4,9 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003228012460986943,
-      "buy": 0.00338069752261772,
-      "sell": 0.003100102467477356,
+      "spot": 0.00322802752569673,
+      "buy": 0.003380713299888671,
+      "sell": 0.00310011693524802,
       "recommendation": "HOLD"
     },
     "WATER": {
@@ -53,10 +53,10 @@
     },
     "SAND": {
       "symbol": "SAND",
-      "spot": 0.26212782927684175,
+      "spot": 0.26461783051958676,
       "buy": 0.2771378212238312,
       "sell": 0.254132389767058,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "COPPER": {
       "symbol": "COPPER",
@@ -75,8 +75,8 @@
     "STEEL": {
       "symbol": "STEEL",
       "spot": 34.838437270502645,
-      "buy": 36.48815217215216,
-      "sell": 33.45798543827485,
+      "buy": 36.49351571623099,
+      "sell": 33.46290344208445,
       "recommendation": "BUY"
     },
     "SCREWS": {
@@ -166,8 +166,8 @@
     "STEAM": {
       "symbol": "STEAM",
       "spot": 1131.5700924906125,
-      "buy": 1203.7328177341842,
-      "sell": 1086.7520780514537,
+      "buy": 1201.9659194253047,
+      "sell": 1085.1580807810385,
       "recommendation": "BUY"
     },
     "FUEL": {
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T12:09:33.379Z"
+  "updatedAt": "2027-01-02T12:10:37.254Z"
 }
