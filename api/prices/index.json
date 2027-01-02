@@ -18,9 +18,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.048601107658323,
+      "spot": 13.036241012802618,
       "buy": 13.652476720697669,
-      "sell": 12.519680171631135,
+      "sell": 12.519337900708356,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -82,8 +82,8 @@
     "SCREWS": {
       "symbol": "SCREWS",
       "spot": 83.63706593394258,
-      "buy": 87.72368399975515,
-      "sell": 80.32443956607167,
+      "buy": 87.62236713736989,
+      "sell": 80.23173664857818,
       "recommendation": "BUY"
     },
     "BOLTS": {
@@ -102,9 +102,9 @@
     },
     "HEAT": {
       "symbol": "HEAT",
-      "spot": 83.64174987229073,
-      "buy": 87.79789919556546,
-      "sell": 80.4654868135155,
+      "spot": 83.64574211936977,
+      "buy": 87.65204366443768,
+      "sell": 80.33184989126927,
       "recommendation": "BUY"
     },
     "SALT": {
@@ -112,7 +112,7 @@
       "spot": 150.83463430488473,
       "buy": 160.46399376902647,
       "sell": 144.8606533936516,
-      "recommendation": "BUY"
+      "recommendation": "HOLD"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -137,7 +137,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 124.94160068984885,
+      "spot": 125.16343179116357,
       "buy": 132.9627347354552,
       "sell": 120.20409478383688,
       "recommendation": "BUY"
@@ -208,8 +208,8 @@
     "PLASTICS": {
       "symbol": "PLASTICS",
       "spot": 4605.95077324372,
-      "buy": 4926.91467033823,
-      "sell": 4423.826869691463,
+      "buy": 4893.299886498109,
+      "sell": 4388.746866515908,
       "recommendation": "HOLD"
     },
     "FIBERGLASS": {
@@ -277,7 +277,7 @@
     },
     "SANDWRAP": {
       "symbol": "SANDWRAP",
-      "spot": 62.624245013845886,
+      "spot": 61.54229889149153,
       "buy": 65.3891969078918,
       "sell": 59.10392434040303,
       "recommendation": "SELL"
@@ -347,7 +347,7 @@
     },
     "BRICK": {
       "symbol": "BRICK",
-      "spot": 0.4996081275615228,
+      "spot": 0.5050857256866469,
       "buy": 0.5364932443814324,
       "sell": 0.48507181667581517,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T06:28:33.873Z"
+  "updatedAt": "2027-01-02T06:29:34.257Z"
 }
