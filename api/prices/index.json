@@ -67,7 +67,7 @@
     },
     "WIRE": {
       "symbol": "WIRE",
-      "spot": 9.388018789857215,
+      "spot": 9.404833478055403,
       "buy": 9.990204595044878,
       "sell": 9.032175289044918,
       "recommendation": "BUY"
@@ -271,7 +271,7 @@
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
       "spot": 10.82419733521907,
-      "buy": 11.296899925805628,
+      "buy": 11.319880829343887,
       "sell": 10.395289994734267,
       "recommendation": "BUY"
     },
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T06:38:35.021Z"
+  "updatedAt": "2027-01-02T06:39:37.574Z"
 }
