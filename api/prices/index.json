@@ -18,9 +18,9 @@
     },
     "FIRE": {
       "symbol": "FIRE",
-      "spot": 13.007363907862906,
-      "buy": 13.616866049041022,
-      "sell": 12.491947321280728,
+      "spot": 13.032698064073154,
+      "buy": 13.650123306605922,
+      "sell": 12.5162886008294,
       "recommendation": "HOLD"
     },
     "DUST": {
@@ -95,7 +95,7 @@
     },
     "SEAWATER": {
       "symbol": "SEAWATER",
-      "spot": 14.063733686514933,
+      "spot": 14.147815622576942,
       "buy": 14.82252911284448,
       "sell": 13.587271601525295,
       "recommendation": "BUY"
@@ -112,7 +112,7 @@
       "spot": 150.35741564469365,
       "buy": 159.95590935966575,
       "sell": 144.40233105020553,
-      "recommendation": "HOLD"
+      "recommendation": "BUY"
     },
     "CERAMICS": {
       "symbol": "CERAMICS",
@@ -374,5 +374,5 @@
       "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T03:53:35.203Z"
+  "updatedAt": "2027-01-02T03:54:32.979Z"
 }
