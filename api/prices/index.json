@@ -4,7 +4,7 @@
   "resources": {
     "EARTH": {
       "symbol": "EARTH",
-      "spot": 0.003240651997974986,
+      "spot": 0.003242813158814582,
       "buy": 0.00339619829383543,
       "sell": 0.003114316687655345,
       "recommendation": "HOLD"
@@ -159,8 +159,8 @@
     "STONE": {
       "symbol": "STONE",
       "spot": 167.29237600841512,
-      "buy": 177.7412718857474,
-      "sell": 160.6639727032595,
+      "buy": 177.3572383065369,
+      "sell": 160.31688460710453,
       "recommendation": "BUY"
     },
     "STEAM": {
@@ -236,8 +236,8 @@
     "DYNAMITE": {
       "symbol": "DYNAMITE",
       "spot": 27394.000242322792,
-      "buy": 29269.931669230948,
-      "sell": 26310.447589627005,
+      "buy": 29445.4070043301,
+      "sell": 26467.717351100986,
       "recommendation": "BUY"
     },
     "NEST": {
@@ -368,11 +368,11 @@
     },
     "PAINT": {
       "symbol": "PAINT",
-      "spot": 942.5362570859756,
+      "spot": 927.9354465194083,
       "buy": 988.1633586029294,
       "sell": 891.1945505498444,
-      "recommendation": "SELL"
+      "recommendation": "HOLD"
     }
   },
-  "updatedAt": "2027-01-02T14:06:37.835Z"
+  "updatedAt": "2027-01-02T14:07:36.760Z"
 }
