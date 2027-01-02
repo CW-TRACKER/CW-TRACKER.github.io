@@ -144,7 +144,7 @@
     },
     "GLASS": {
       "symbol": "GLASS",
-      "spot": 574.4036398871727,
+      "spot": 566.500885694854,
       "buy": 597.5256847941331,
       "sell": 544.1013552817619,
       "recommendation": "BUY"
@@ -270,7 +270,7 @@
     },
     "PAPERWRAP": {
       "symbol": "PAPERWRAP",
-      "spot": 10.990312806546576,
+      "spot": 10.923372640564878,
       "buy": 11.442383526720139,
       "sell": 10.49056072124615,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T06:43:33.707Z"
+  "updatedAt": "2027-01-02T06:44:34.977Z"
 }
