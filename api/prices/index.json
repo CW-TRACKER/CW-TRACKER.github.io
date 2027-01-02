@@ -96,8 +96,8 @@
     "SEAWATER": {
       "symbol": "SEAWATER",
       "spot": 14.129600564691016,
-      "buy": 14.80344182145266,
-      "sell": 13.569778193349826,
+      "buy": 14.82001798450336,
+      "sell": 13.584970165173154,
       "recommendation": "BUY"
     },
     "HEAT": {
@@ -137,7 +137,7 @@
     },
     "OXYGEN": {
       "symbol": "OXYGEN",
-      "spot": 125.2503937189736,
+      "spot": 125.46361164432948,
       "buy": 133.2770557926237,
       "sell": 120.4922767117562,
       "recommendation": "BUY"
@@ -374,5 +374,5 @@
       "recommendation": "BUY"
     }
   },
-  "updatedAt": "2027-01-02T09:40:33.871Z"
+  "updatedAt": "2027-01-02T09:41:33.215Z"
 }
